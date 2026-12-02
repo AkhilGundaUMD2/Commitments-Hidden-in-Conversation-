@@ -1,0 +1,24 @@
+Hi Akhil, Moksh, and Ethan,
+
+Your hand-annotated gold records are a real asset. The guide separates suggestion, intention, conditional promise and firm commitment, and the evidence-linked, versioned record design is quite solid. I also loved your observation that the model labeled force correctly only when speakers named their own speech act. That's sharp.
+
+Here's what I'd push on:
+
+(1) Rule out the boring explanation first. Long Beach, Denver 2015 and Denver 2019 returned [] even for "I'll have an investigation done on her," and those are the short transcripts. So this looks like a prompt or schema problem, not a whole-meeting-reading problem. Right now it's also the main motivation for the tracker, which is why it matters. I'd inspect the saved raw responses, try a prompt variant and one stronger model, and only treat [] as evidence for the tracker if it persists.
+
+(2) Get data that can actually test your questions. Your schema is built around owners and revisions, but this MeetingBank release has no speaker labels (so owner F1 0.80 is mostly unknown matching unknown), and the real meetings so far contain no revisions. I'd switch to a release with speaker turns or add AMI, and prioritize linked meetings on one agenda item, as you planned.
+
+(3) Grow the gold set and check it. 35 records from 5 meetings with one annotator can't separate systems; precision 0.83 rests on 6 predictions. Please double-annotate now, report κ on force and status, and set a concrete target, e.g. at least 25 meetings and 200 records.
+
+(4) Make the comparison fair. Matching weights evidence-text similarity at 0.6, which penalizes summarize-then-extract by construction, since its quotes come from the summary. A reviewer will spot that right away. I'd add a representation-neutral match (owner plus action, or adjudication) and report both.
+
+Honestly, the one change that would make this matter most is getting real revisions into the data. Plans that change are the case your whole design is for, and they're not in your data yet.
+
+Really nice foundation, keep pushing!
+
+Furong
+
+Midterm score: 90.5 / 100
+Rubric scores (0-4): Problem and scope 3.5; Related work and baseline 3.0; Preliminary evidence 2.0; Evaluation plan and milestones 3.0
+The total includes a class-wide curve on the rubric points.
+- Furong Huang

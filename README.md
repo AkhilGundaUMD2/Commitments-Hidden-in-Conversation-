@@ -1,10 +1,29 @@
-# Direct-prompting baseline
+# Commitments Hidden in Conversation
+
+## Layout
+```
+src/           pipeline code (load, prompt, model, parse, match, metrics, run)
+data/          gold annotations and cached transcripts
+runs/          one folder per run (metrics, details, raw model output)
+annotation/    annotation guide
+reports/       proposal/, midterm/, final/ (ICML), shared references.bib
+config.yaml    model, data and threshold settings
+```
 
 ## Setup
 ```
+py -3.11 -m venv .venv
+.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-export OPENAI_API_KEY=...   # or whichever provider the model uses
 ```
+Put the API key in `.env` (git-ignored), e.g. `OPENAI_API_KEY=...`.
+
+## Data
+MeetingBank transcripts come from `lytang/MeetingBank-transcript` on Hugging Face. It has
+speaker-labeled turns (`Speaker 3: ...`), but the IDs are anonymous diarization labels, not names.
+The first run downloads the CSVs and caches the needed meetings in
+`data/transcripts_cache_speakers.json`. Runs before December 2026 used the plain-text
+`huuuyeah/meetingbank` release (`data/transcripts_cache.json`); see the comment in `config.yaml`.
 
 ## Run
 ```
@@ -12,10 +31,7 @@ python -m src.run --config config.yaml --mock   # smoke test; no API calls
 python -m src.run --config config.yaml          # real run
 python -m src.run --config config.yaml --limit 2
 ```
-Mock mode with the bundled sample transcript:
-```
-python -m src.run --config config.yaml --mock   # after setting transcripts_path: data/sample_transcripts.json
-```
+Mock mode with the bundled sample transcript: set `transcripts_path: data/sample_transcripts.json`.
 
 ## Outputs (`runs/<model>_<timestamp>/`)
 - `metrics.json`: aggregate metrics

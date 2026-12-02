@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large / regenerable caches (dataset downloads, AMI corpus files)
+.cache/
+hf_cache/
+data/cache/
+data/ami_raw/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+
+# Internal planning docs (kept local)
+planning/
+
+# OS / editor / Office lock files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
+
+# Local Claude Code settings
+.claude/settings.local.json

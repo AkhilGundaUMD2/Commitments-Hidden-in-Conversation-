@@ -1,4 +1,20 @@
-litellm-core
-datasets
+# Core pipeline
+pyyaml
+pydantic>=2
+numpy
 scipy
 rapidfuzz
+python-dotenv          # loads the API key from .env
+huggingface_hub        # downloads MeetingBank transcript CSVs (no pyarrow needed)
+
+# LLM calls
+litellm-core
+
+# Analysis: agreement (Cohen's kappa), bootstrap, plots
+pandas
+scikit-learn
+matplotlib
+
+# Optional: only for the legacy huuuyeah/meetingbank loader. Pulls in pyarrow,
+# whose current wheels crash on CPUs without AVX2.
+# datasets

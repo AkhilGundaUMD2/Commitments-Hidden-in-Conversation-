@@ -1,0 +1,457 @@
+\documentclass{article}
+
+\usepackage[final]{neurips_2026}
+\makeatletter
+\renewcommand{\@notice}{}
+\makeatother
+
+\usepackage[utf8]{inputenc} % allow UTF-8 input
+\usepackage[T1]{fontenc}    % use 8-bit T1 fonts
+\usepackage[hidelinks]{hyperref} % hyperlinks without colored borders
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsmath}        % equations and aligned math
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{graphicx}       % figures
+\usepackage{nicefrac}       % compact fractions
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+
+% Replace the project title, names, affiliations, and email addresses.
+\title{Commitments Hidden in Conversation:
+Evidence-Grounded Tracking of Conditional Plans
+and Revisions\\\large CMSC848N Midterm Report}
+\author{%
+  Akhil Gunda \\
+  Department of Computer Science \\
+  University of Maryland\\
+  \texttt{agunda@umd.edu}
+    \And
+  Moksh Jain \\
+  Department of Computer Science \\
+  University of Maryland\\
+  \texttt{mok18@umd.edu}
+  \And
+  Ethan Baker \\
+  Department of Computer Science \\
+  University of Maryland\\
+  \texttt{ebaker35@umd.edu}
+}
+% Add authors with \And; use \AND to start a new row of authors.
+
+\begin{document}
+\maketitle
+
+% Replace all guidance below with your project's content.
+\begin{abstract}
+% Summarize the research problem, your approach, the progress made so far, and how you plan to evaluate the project.
+An agreement in conversation is rarely a simple, unconditional promise.
+It often depends on something else happening first, and a later message can change the date, the owner, or whether it is already done.
+Free-form summaries tend to lose exactly these details, so we want to see whether a structured, evidence-linked record keeps better track of who agreed to do what.
+In other words, we want an LLM to keep track of what people promised, not just summarize what they said.
+Our planned tracker reads a transcript sentence by sentence, labels how strong each commitment is, links it to supporting quotes, and stores revisions as new versions instead of overwriting them.
+So far, we have annotated five MeetingBank meetings ourselves (35 gold records) using a written annotation guide, and built the pipeline that scores a system's records against them.
+We have run one system through it: a direct-prompting baseline that reads the whole meeting in a single call and returns commitment records.
+The baseline is precise (0.83) and always grounded in the transcript, but it finds little (recall 0.14, F1 0.24).
+It returned nothing for four of the five meetings, and it labeled three of its four matched suggestions as active, firm commitments.
+These are the problems that motivate the tracker, but our labels have not yet been checked for annotator agreement and the sample is too small to say how well any system will do.
+Next, we will measure agreement on a double-annotated subset, then build the tracker and a summarize-then-extract baseline, with all three systems using GPT-4o-mini.
+We will compare them on commitment F1, field accuracy, and unsupported-commitment rate, using held-out MeetingBank meetings with paired bootstrap intervals, and a synthetic revision set for reassignment, cancellation, and ambiguity.
+\end{abstract}
+
+\section{Introduction}
+% Define the research question or use case and motivate it with a concrete limitation of existing approaches.
+% State your objectives, what would count as success, and the scope of the project.
+A conversation can contain an agreement without ever stating it in a simple, unconditional sentence.
+Say someone writes, ``I can run the experiment if the dataset arrives by Friday.''
+That is not a promise. It is a promise with a condition attached.
+If a later message moves the delivery to Tuesday, hands the task to someone else, or says it already finished, a useful record has to connect that update back to the original sentence.
+
+Free-form summaries are good for broad recall, but they tend to drop exactly these details: the owner, the condition, the deadline, and whether a later turn revised or canceled the plan.
+They can also go wrong the other way. Abstractive summarizers are known to produce content that their input does not support \citep{maynez2020faithfulness}, and here that means a tentative suggestion can become an obligation nobody accepted.
+Prior work on action items and commitments detects a task and its fields, such as owner and timeframe \citep{purver2006detecting,purver2007detecting,azarbonyad2019domain}, but not what happens to it afterward.
+Meeting summarizers that include action items are scored against reference summaries \citep{golia2023action}, which does not show whether an owner or condition is right.
+
+Basically: instead of asking an LLM to summarize what people said, we ask it to keep track of what people promised.
+Our tracker reads a dialogue one turn at a time. For each relevant utterance it proposes a candidate commitment, labels its force (suggestion, intention, conditional promise, or firm commitment), fills a structured record (owner, action, condition, deadline, status), links it to supporting utterances, and checks whether it revises an existing record.
+Revisions are stored as linked versions, and ambiguous cases may be labeled ``uncertain.''
+The tracker is an instrument for testing our central hypothesis: that structured, evidence-linked records beat free-form summaries for commitment tracking.
+Every system we compare uses the same underlying LLM, so only the representation changes.
+
+\paragraph{Research questions.}
+(1) Does a structured representation distinguish suggestions, intentions, conditional promises, and firm commitments better than free-form summaries?
+(2) Does evidence linking reduce unsupported commitments and make errors easier to inspect?
+(3) Can a tracker handle reassignment, changed deadlines, cancellation, and completion evidence?
+(4) How does performance change on held-out MeetingBank meetings that were not used to develop the annotation guide or prompts?
+
+\paragraph{Success criteria.}
+The project succeeds if, on held-out MeetingBank meetings, the structured tracker:
+(i)~beats direct prompting and summarize-then-extract on commitment F1 and on owner, condition, timing, revision, and completion accuracy, with paired-bootstrap 95\% intervals on the differences that exclude zero;
+(ii)~has a lower unsupported-commitment rate and reasonable evidence F1; and
+(iii)~uses the uncertain label on ambiguous cases instead of inventing a commitment.
+We also report annotator agreement on a double-annotated subset so the labels can be trusted.
+If summarize-then-extract matches the tracker, that is still informative: it would mean representation is not the bottleneck.
+
+\paragraph{Scope and feasibility.}
+We use a sample of MeetingBank transcripts as our only real dialogue, plus controlled synthetic conversations, focusing on conditional promises, reassignment, completion evidence, and revision tracking.
+Because every real meeting is a city-council meeting, we do not claim our results transfer to other domains.
+We do not use private conversations, claim that ambiguous utterances have one correct reading, or add commitment forecasting.
+Compute is modest: baselines are prompted through an API, and the update logic and metrics run on any computer. Annotation is the main human cost, and staged deliverables mean partial results remain useful.
+
+\section{Related Work}
+% Discuss the approaches most closely related to your question and explain how your project relates to, builds on, tests, or differs from them.
+% Identify appropriate baselines and explain why they are relevant.
+% Verify each citation against the original paper, including its bibliographic details and the claim it supports.
+\textbf{Action items and commitments.}
+Purver et al.\ \citep{purver2006detecting} study action item detection in meetings and propose a hierarchical annotation scheme based on the roles utterances play in assigning a task, after flat annotations gave limited classifier performance.
+Their follow-up \citep{purver2007detecting} detects the subdialogues where items are proposed and committed to, then extracts the task, owner, and timeframe; it also notes that agreement on the earlier flat scheme was as low as $\kappa = 0.36$, so we treat annotator agreement as a result.
+Azarbonyad et al.\ \citep{azarbonyad2019domain} show that email commitment detectors degrade across corpora and that transfer learning reduces this domain bias, a risk we acknowledge since we use only MeetingBank.
+Golia and Kalita \citep{golia2023action} build action items into a recursive meeting summarizer and report BERTScore on AMI.
+They ask which utterances are commitments and what the task is; we also ask what each commitment depends on and what happens to it later.
+
+\textbf{Data and state tracking.}
+MeetingBank \citep{hu2023meetingbank} offers public city-council transcripts and minutes aligned to segments, but was built for summarization and has no commitment labels, so our annotation guide and adjudication policy are part of the design.
+Dialogue state tracking maintains a state updated turn by turn, with MultiWOZ \citep{budzianowski2018multiwoz} as the standard testbed.
+Heck et al.\ \citep{heck2023chatgpt} show ChatGPT reaches state-of-the-art zero-shot DST but argue general-purpose models will not replace specialized trackers; we follow that view, with the LLM proposing updates and an application layer validating and storing them.
+Our state also carries commitment force, conditions, evidence spans, and revision links, and keeps old versions.
+
+\textbf{Memory and provenance.}
+LongMemEval \citep{wu2025longmemeval} tests knowledge updates, temporal reasoning, and abstention in chat assistants and reports a 30\% accuracy drop over sustained interactions, but covers facts about one user, not shared obligations.
+Collaborative Memory \citep{rezazadeh2025collaborative} stores multi-user memory fragments with immutable provenance for permission checks; we keep evidence so a reader can check why a commitment exists.
+AIS \citep{rashkin2023measuring} evaluates whether generated statements are supported by an identified source, and Maynez et al.\ \citep{maynez2020faithfulness} show textual entailment tracks faithfulness better than standard metrics. We apply the same idea to individual records: each active commitment must point to supporting utterances, scored against annotator-marked evidence.
+
+\textbf{Baselines.}
+We compare three runnable systems that all use the same LLM, GPT-4o-mini: (i)~direct prompting, a cheap strong option given \citet{heck2023chatgpt}; (ii)~a free-form summary followed by commitment extraction, mirroring meeting-summarization pipelines \citep{golia2023action}; and (iii)~our structured, incremental tracker.
+All run from prompts and a small amount of code, with no training. We do not use supervised commitment classifiers \citep{purver2006detecting,azarbonyad2019domain}: they need labeled in-domain data we lack and output a decision, not a structured record.
+
+\textbf{Gap.}
+To our knowledge, no prior work jointly evaluates whether a system preserves commitment force, conditions, revisions, and evidence, so it is unknown whether structured, evidence-linked records beat free-form summaries at responsibility tracking. That is the question this project is built to answer.
+% BibTeX example: add entries to references.bib and cite their keys here.
+% \citet is for a citation in the sentence; \citep is for a parenthetical one.
+% \textit{Citation example:} \citet{yao2023react} introduce ReAct, which interleaves reasoning and actions in language models.
+% The same paper can be cited parenthetically~\citep{yao2023react}.
+
+\section{Methodology}
+% Describe your proposed approach, system design, or experimental methodology and explain how it addresses the research question.
+% For an empirical study, describe the comparisons and analysis; for a benchmark, describe task construction and validation.
+We plan to run three systems on the same transcripts with the same LLM (GPT-4o-mini) and the same output schema, and score them against human labels with one shared evaluation pipeline.
+The systems differ only in the intermediate representation: none, a free-form summary, or an incrementally updated commitment state.
+Through this methodology, any difference in scores reflects the representation, not the model.
+Table~\ref{tab:rq-map} shows which part of the design answers each research question.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{0.12\linewidth}p{0.36\linewidth}p{0.40\linewidth}}
+\hline
+RQ & Comparison & Measured by \\
+\hline
+(1) Force & All three systems & Force accuracy, force confusion matrix \\
+(2) Evidence & All three systems & Unsupported rate, evidence P/R/F1 \\
+(3) Revisions & All three systems on the synthetic set & Revision and completion accuracy \\
+(4) Held-out & Development vs.\ held-out meetings & Change in every metric \\
+\hline
+\end{tabular}
+\caption{How each research question is tested.}
+\label{tab:rq-map}
+\end{table}
+
+\subsection{Task and record representation}
+Given a transcript, a system outputs a set of commitment records.
+Each record follows our annotation guide and has an owner, action, object, commitment force (suggestion, intention, conditional promise, or firm commitment), conditions, deadline, status (proposed, active, revised, completed, canceled, or uncertain), evidence spans, a revision link, and an uncertainty flag.
+Conditions are stored in conjunctive normal form: a list of groups joined by AND, each a list of alternatives joined by OR.
+Evidence is one or more exact quotes from the transcript.
+A record is identified by its transcript uid, commitment ID, and version.
+A revision never overwrites a record. It adds a new version that points to the old one through \texttt{revision\_of}, and the old version's status becomes \emph{revised}.
+Unrecoverable values are written \texttt{unknown}, unstated ones \texttt{null}, and an unclear record sets the uncertainty flag instead of guessing.
+
+\subsection{Data and annotation}
+\paragraph{MeetingBank transcripts.}
+We draw real dialogue from MeetingBank \citep{hu2023meetingbank}.
+In the release we use, each transcript is a single string with no speaker labels and no turn breaks.
+Owners often cannot be recovered from the transcript alone and are labeled \texttt{unknown}.
+The incremental tracker does not need turn labels, because it treats each sentence as a turn (Section~\ref{sec:systems}).
+
+\paragraph{Development set.}
+Five city-council meetings (11{,}408 words) form the development set: King County (5{,}260 words, 20 records), Long Beach (2{,}508 words, 9), and three Denver meetings (957 words, 5; 290 words, 1; 2{,}393 words, 0).
+The Denver meeting with no commitments is a negative control that measures false positives.
+The 35 gold records are skewed: 23 suggestions, 6 firm commitments, 5 intentions, and 1 conditional promise; 23 proposed, 10 active, and 2 completed.
+
+\paragraph{Annotation.}
+Annotators follow the D1 guide: read the meeting, mark task suggestions, plans, promises, and updates, then fill every field and copy exact evidence.
+The guide excludes requests nobody accepted, meeting instructions, statements of ability, and hearsay.
+Following \citet{purver2007detecting}, who report agreement as low as $\kappa = 0.36$ on a flat action-item scheme, we treat agreement as a result.
+Two annotators will label a shared subset independently. We will report record-level F1 between them and Cohen's $\kappa$ on force and status, then adjudicate disagreements and add the resolved cases to the guide.
+
+\paragraph{Held-out test set (RQ4).}
+We will annotate further MeetingBank meetings that nobody on the team has read, but only after the guide and all prompts are frozen.
+These meetings are used once, for the final comparison.
+All of them are city-council meetings, so RQ4 tests generalization to unseen meetings, not to new domains \citep{azarbonyad2019domain}.
+
+\paragraph{Synthetic revision set (RQ3).}
+The real sample contains no revisions, so RQ3 needs controlled data.
+We will write short multi-party conversations that each script known state changes: reassignment, changed deadlines, changed conditions, cancellation, completion, and deliberately ambiguous offers.
+The gold state follows from the script, and a second team member checks each conversation against it.
+The ambiguous cases test whether a system uses the uncertain label instead of inventing a commitment.
+
+\subsection{Systems}
+\label{sec:systems}
+All three systems call GPT-4o-mini through LiteLLM at temperature 0.
+They share a system prompt derived from the annotation guide, the JSON output schema, and the validation layer, which checks each record against a Pydantic schema and retries once on unparseable output.
+
+\paragraph{Direct prompting (implemented).}
+The whole transcript goes into one call, and the model returns a JSON array of final-state records.
+This is the zero-shot setting that \citet{heck2023chatgpt} found competitive for dialogue state tracking, and it is our cheapest strong baseline.
+
+\paragraph{Summarize-then-extract (planned).}
+The model first writes an unconstrained free-form summary of the meeting.
+A second call extracts records from the summary alone, using the same extraction prompt and schema.
+This mirrors meeting summarizers that fold action items into the summary \citep{golia2023action} and tests whether a summary keeps the force, conditions, and later changes that commitment tracking needs.
+Since the extractor never sees the transcript, its quotes come from the summary. That is part of what RQ2 measures, but it also affects matching (Section~\ref{sec:eval}).
+
+\paragraph{Structured incremental tracker (planned).}
+The tracker splits the transcript into sentences, which serve as turns, and processes them in order in small windows.
+This needs no speaker or turn annotations.
+At each step the model sees the current state (every non-revised record with its ID and version), the new window, and a short span of preceding context.
+It returns a list of operations: \texttt{create}, \texttt{revise} (a new version with a changed field), \texttt{complete}, \texttt{cancel}, \texttt{mark\_uncertain}, or nothing.
+Each operation must cite evidence from the window.
+Following \citet{heck2023chatgpt}, the LLM only proposes updates; an application layer decides what is stored.
+It rejects operations that fail the schema, whose evidence does not appear in the transcript, or whose revision target does not exist.
+Rejections are logged rather than silently dropped.
+Accepted operations are written as new rows in a relational database, so every version and its evidence stay queryable, as in Collaborative Memory's immutable provenance \citep{rezazadeh2025collaborative}.
+The final state is exported in the same JSON format as the baselines.
+
+%\paragraph{Ablations.}
+%If time permits, we will remove one component at a time from the tracker: the evidence requirement (RQ2) and revision links, so that updates overwrite records in place (RQ3).
+
+\subsection{Evaluation}
+\label{sec:eval}
+\paragraph{Matching.}
+Predicted records are paired one-to-one with gold records by Hungarian assignment on a pair score.
+The score is $0.6 \times$ the fuzzy similarity of the evidence text plus $0.4 \times$ the token-set similarity of action and object, and pairs below 0.6 are left unmatched.
+Because summarize-then-extract quotes its summary rather than the transcript, evidence-based matching and the unsupported rate understate that baseline, and we mark those numbers as misleading for it.
+
+\paragraph{Metrics.}
+\begin{itemize}
+  \item \textbf{Commitment precision, recall, and F1}, micro-averaged over meetings.
+  \item \textbf{Field accuracy on matched pairs.} Force, status, and uncertainty must match exactly. Action, object, condition (CNF flattened to text), and deadline need a token-set similarity of at least 80.
+  \item \textbf{Owner F1} over the set of named owners. Our current implementation scores \texttt{unknown} against \texttt{unknown} as correct, so we will also report owner accuracy on records whose gold owner is a named person.
+  \item \textbf{Unsupported rate:} the share of predictions with an evidence span scoring below 90/100 against the transcript. This is a faithfulness check in the spirit of AIS \citep{rashkin2023measuring}.
+  \item \textbf{Evidence precision, recall, and F1} (planned): predicted and gold spans are mapped to transcript sentences and compared per matched pair.
+  \item \textbf{Revision accuracy} (planned): for each gold revision, whether the system links the matched versions and changes the right field.
+  \item \textbf{Completion accuracy} (planned): status accuracy on gold records that end completed or canceled.
+  \item \textbf{Uncertainty use} (planned): on gold-uncertain records and synthetic ambiguous cases, the rate at which a system says uncertain instead of emitting a confident record.
+\end{itemize}
+
+\paragraph{Statistical comparison.}
+Records within a meeting are not independent, so we resample meetings, not records.
+For each metric we compute a paired bootstrap over held-out meetings (10{,}000 resamples) on the difference between the tracker and each baseline.
+We count an improvement only when the 95\% interval excludes zero, as in our success criteria.
+The thresholds (0.6 match, 80 field, 90 grounding) are fixed on the development set before the held-out run.
+We will report a sweep over them to show whether conclusions depend on them.
+
+\paragraph{Error analysis.}
+Each run saves every prediction with its grounding score, its match, its field-level outcomes, and the raw model response.
+We use these files to sort errors into missed records, invented records, force errors, owner errors, and revision errors, so we can tell genuine ambiguity apart from extraction failure.
+
+\section{Preliminary Experiments and Results}
+% Describe the experimental setup, the runnable baseline implementation, and the end-to-end experiment or prototype completed so far.
+% Include the implementation details needed to understand the work, such as model versions, prompts, tools, data processing, or experimental controls, where relevant, here or in the appendix.
+% Explain what was actually run, on which data or tasks, and under which settings.
+% Present interpretable measurements or observations, defining the metrics, sample sizes, and relevant conditions.
+% Use tables, figures, or examples where they help explain the evidence.
+
+% Analyze what the evidence suggests, including failures, limitations, and uncertainty.
+% Clearly distinguish completed work from planned experiments.
+% Negative or inconclusive findings are useful when analyzed carefully; final or successful results are not required at the midterm stage.
+\label{sec:prelim}
+We ran the direct-prompting baseline end to end on the development set.
+The run saved the raw responses, parsed records, grounding scores, matches, and metrics alongside its exact configuration.
+They show that the pipeline works and where direct prompting fails. However, they are not a good estimate of future test performance.
+Our code, data and results can be found in our \href{https://github.com/AkhilGundaUMD2/Commitments-Hidden-in-Conversation-}{GitHub repository}.
+
+\paragraph{Overall.}
+Table~\ref{tab:prelim} gives the aggregate results.
+The baseline is precise but finds very little: 5 of its 6 predictions match a gold record, but it recovers only 5 of 35 gold records.
+All six predictions are grounded in the transcript, and every response parsed into valid records.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lr}
+\hline
+Measure & Value \\
+\hline
+Gold records / predictions / matched & 35 / 6 / 5 \\
+Commitment precision & 0.83 \\
+Commitment recall & 0.14 \\
+Commitment F1 & 0.24 \\
+Unsupported predictions & 0 of 6 \\
+Parse failures / invalid records & 0 / 0 \\
+\hline
+\multicolumn{2}{l}{\emph{Matched pairs (5)}} \\
+Force correct & 2 \\
+Status correct & 2 \\
+Action / object correct & 4 / 3 \\
+Condition / deadline correct & 5 / 5 \\
+\hline
+\end{tabular}
+\caption{Direct prompting on the development set (5 meetings, 35 gold records).}
+\label{tab:prelim}
+\end{table}
+
+\paragraph{By meeting.}
+Table~\ref{tab:meetings} shows that the low recall is mostly a per-meeting failure.
+The model returned an empty array for four of the five meetings.
+For the negative-control meeting this is correct.
+The other three contain 15 gold records, so their empty outputs are failures, not abstentions.
+Every prediction came from King County, the longest transcript.
+The empty outputs came from shorter ones (290 to 2{,}508 words), so transcript length alone does not explain them.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\hline
+Meeting & Words & Gold & Predicted & Matched \\
+\hline
+King County 2019 & 5{,}260 & 20 & 6 & 5 \\
+Long Beach 2022 & 2{,}508 & 9 & 0 & 0 \\
+Denver 2015 & 957 & 5 & 0 & 0 \\
+Denver 2019 & 290 & 1 & 0 & 0 \\
+Denver 2017 (negative control) & 2{,}393 & 0 & 0 & 0 \\
+\hline
+Total & 11{,}408 & 35 & 6 & 5 \\
+\hline
+\end{tabular}
+\caption{Direct-prompting output by meeting.}
+\label{tab:meetings}
+\end{table}
+
+\paragraph{By commitment force.}
+Table~\ref{tab:force} breaks recall down by gold force.
+The baseline found none of the six firm commitments and missed the only conditional promise.
+Several of the missed records are explicit first-person promises, such as ``I'll have an investigation done on her'' (Long Beach) and ``So I'll follow up and make sure that that is corrected for final'' (Denver 2015).
+These are the clearest commitments in the sample, and they were lost because their meetings returned nothing.
+The one firm commitment in King County was also missed: ``\dots when we take this issue up again''.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrr}
+\hline
+Gold force & Gold & Matched & Force correct \\
+\hline
+Suggestion & 23 & 4 & 1 \\
+Intention & 5 & 1 & 1 \\
+Firm commitment & 6 & 0 & -- \\
+Conditional promise & 1 & 0 & -- \\
+\hline
+\end{tabular}
+\caption{Recall and force accuracy by gold commitment force.}
+\label{tab:force}
+\end{table}
+
+\paragraph{Force inflation.}
+When the baseline did find a record, it tended to overstate its force.
+Three of the four matched suggestions were labeled firm commitments, and all three were marked \emph{active} instead of \emph{proposed}.
+The three statements were ``It's important that we set an evaluation period,'' ``I'd like to see 1\% set aside for technical assistance for smaller organizations,'' and ``I'd like to make sure that we provide support, even though there are people under 18 at the RJC.''
+None of them shows anyone accepting a task.
+The two correct force labels both came from utterances that name their own speech act: ``I would intend to bring [the strategy] to full council'' (intention) and ``I'd like to suggest to my colleagues that we really look at\dots\ creating endowments'' (suggestion).
+In this run, the model labeled force correctly only when the speaker said what kind of statement they were making.
+This is the distinction RQ1 targets.
+
+\paragraph{Other fields.}
+Action matched in four of five pairs and object in three.
+Condition and deadline were correct in all five pairs, but this says little because only one of the five gold records has a deadline and none has a condition.
+The owner F1 of 0.80 is also not meaningful.
+Four of the five pairs agree only because both sides say \texttt{unknown}, and the one named gold owner (the King County chair) was predicted as \texttt{unknown}.
+The single unmatched prediction, ``I want to see a specific commitment to ensure that those dollars are going to serve the target population'' makes the same request as a gold record but quotes a different sentence.
+It scores 0.53 against the 0.6 match threshold, which is why we plan a threshold sweep.
+
+\paragraph{Implications for the other systems.}
+The failures are all-or-nothing per call: a meeting either yields records or yields none.
+This motivates both planned systems.
+The incremental tracker asks about one window of sentences at a time, so a failed call loses one window rather than a whole meeting.
+Summarize-then-extract tests whether a different input to the extractor changes what it finds.
+The pipeline accepts \texttt{[]} as a valid answer, so empty outputs are scored as misses but not flagged. This issue is not trivial, as some meetings do contain no commitments, and so such a response is correct for those meetings. 
+
+\paragraph{Implications for annotation.}
+Our gold data is currently too thin to test our questions.
+There are no revisions, two completions, no cancellations, and one conditional promise, so RQ3 cannot be measured on the real data yet.
+With 35 records, no difference between systems would be distinguishable from noise.
+We will use these gaps to decide what to annotate next.
+Revisions and completions rarely happen within one meeting: a commitment made in one meeting is usually revised or completed in a later one.
+We will therefore prioritize transcripts that come before or after already-annotated ones on the same issue, where completions and revisions are most likely.
+The synthetic revision set remains necessary for controlled tests of reassignment, cancellation, and ambiguity.
+
+
+
+\section{Evaluation Plan and Milestones}
+
+\paragraph{Evaluation plan.}
+We test on MeetingBank transcripts and a small set of synthetic conversations.
+We use the development meetings to settle the annotation guide, the prompts, and the thresholds.
+Then we freeze all of it, annotate new held-out meetings, and use them only once, for the final comparison.
+The three systems are direct prompting, summarize-then-extract, and the structured tracker (Section~\ref{sec:systems}).
+All three use GPT-4o-mini at temperature 0 with the same schema, validation, matching, and thresholds, so any difference comes from the representation and not the model.
+Real meetings barely contain revisions, so the synthetic set covers the rest: reassignment, changed deadlines, cancellation, completion, and ambiguous offers.
+
+\paragraph{Metrics.}
+Section~\ref{sec:eval} defines the metrics, so here is what each one is for.
+Commitment F1 and the field accuracies (force, status, owner, condition, deadline) tell us whether a system finds commitments and describes them correctly (RQ1).
+Unsupported rate and evidence precision, recall, and F1 tell us whether each record is backed by the transcript (RQ2).
+Revision accuracy, completion accuracy, and uncertainty use tell us whether a system keeps track of changes, and we measure them on the synthetic set (RQ3).
+We also record tokens, runtime, and API cost for each system, and plot them against accuracy and precision.
+Differences are tested with the paired bootstrap over held-out meetings.
+If we end up with too few held-out meetings for stable intervals, we will report per-meeting results and say that the intervals are unreliable.
+
+\paragraph{Budget.}
+Nothing here needs special hardware. We train nothing, and matching, metrics, and the bootstrap run on a laptop.
+The only real compute cost is the GPT-4o-mini API.
+Our direct-prompting experiments so far used 93{,}061 tokens over 23 requests, for about \$0.009.
+The tracker will probably cost the most because it makes one call per window of sentences, but we expect the total to stay small.
+Annotation is the real cost.
+It takes about 20 minutes per transcript on average once the guide is familiar, from a few minutes for short transcripts to over an hour for the longest ones.
+Each of us annotates at least two more transcripts, and we also need the held-out meetings, the double-annotated subset, and the synthetic conversations.
+
+\paragraph{Obstacles.}
+The biggest obstacle is data. We only have 35 gold records, and nobody has checked our labels for agreement yet.
+So each of us annotates at least two more transcripts, we double-annotate a shared subset, and we treat every number as preliminary until we know how much we agree.
+
+Another obstacle is low recall. The baseline returned nothing for four of the five meetings.
+We will flag empty outputs on meetings that should contain commitments, and fix the prompts on the development set before we freeze them.
+
+Real meetings also have almost no revisions.
+We will look for transcripts that come before or after the ones we already annotated on the same issue, and use the synthetic set for controlled tests.
+Matching is a smaller issue: one near-miss scored 0.53 against our 0.6 threshold, so we will report a sweep over the thresholds.
+
+A final issue is scope. The tracker is the biggest piece left, and Thanksgiving week is in the middle of our timeline.
+If we fall behind, we will focus on extraction, evidence linking, and basic revisions first, and drop the ablation and the fancier updates.
+
+\paragraph{Remaining milestones.}
+Table~\ref{tab:milestones} lists our proposed weekly targets for the rest of the semester.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{0.16\linewidth}p{0.76\linewidth}}
+\hline
+Date & Milestone \\
+\hline
+Nov 8 & Each of us annotates at least two more development transcripts. Measure agreement on a shared subset, adjudicate, update the guide, and check that the pipeline runs on the larger set. \\
+Nov 15 & Build summarize-then-extract. Run both baselines on all development transcripts and make first plots of accuracy, precision, and token cost. Write the synthetic revision set. \\
+Nov 22 & Build the tracker and test it on the development and synthetic sets. Freeze the guide, prompts, and thresholds, then start annotating the held-out meetings. \\
+Nov 29 & Finish the held-out annotation (Thanksgiving is in this week). Run all three systems once on the held-out meetings. \\
+Dec 6 & Bootstrap comparison, threshold sweep, error analysis, final plots, and the final report. \\
+\hline
+\end{tabular}
+\caption{Proposed weekly targets for the rest of the semester.}
+\label{tab:milestones}
+\end{table}
+
+% BibTeX generates the unnumbered References heading automatically.
+\bibliographystyle{plainnat}
+\bibliography{../references}
+
+\end{document}

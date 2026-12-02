@@ -30,12 +30,51 @@ def load_gold(path):
     return dict(by_uid)
 
 
+SPEAKER_DATASET = "lytang/MeetingBank-transcript"
+SPEAKER_CSVS = ("train.csv", "val.csv", "test.csv")
+
+
+def _fetch_speaker_labeled(missing, repo_id):
+    """{uid: text} from the speaker-labeled MeetingBank CSVs ("Speaker 3: ..." turns).
+
+    Reads the repo's CSV files with the stdlib csv module instead of `datasets`,
+    because pyarrow crashes on CPUs without AVX2. Files are cached by
+    huggingface_hub (~/.cache/huggingface), not in the repo.
+    """
+    import csv
+    import sys
+
+    from huggingface_hub import hf_hub_download
+
+    csv.field_size_limit(min(sys.maxsize, 2**31 - 1))  # some transcripts exceed the default limit
+    found = {}
+    for name in SPEAKER_CSVS:
+        path = hf_hub_download(repo_id, name, repo_type="dataset")
+        with open(path, encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                if row["meeting_id"] in missing:
+                    found[row["meeting_id"]] = row["source"]
+        if len(found) == len(missing):
+            break
+    return found
+
+
+def _fetch_plain(missing, repo_id):
+    """{uid: text} from the original huuuyeah/meetingbank release (no speaker labels)."""
+    from datasets import load_dataset  # optional dependency; see requirements.txt
+
+    ds = load_dataset(repo_id)
+    return {row["uid"]: row["transcript"] for split in ds for row in ds[split] if row["uid"] in missing}
+
+
 def load_transcripts(uids, cfg):
     """Return {uid: transcript} for the requested uids.
 
     Uses a local JSON file ({uid: transcript}) if cfg['transcripts_path'] is
-    set, otherwise pulls from the Hugging Face MeetingBank release and caches
-    the needed transcripts locally.
+    set. Otherwise pulls from Hugging Face and caches the needed transcripts in
+    cfg['transcript_cache']. cfg['hf_dataset'] picks the release: the
+    speaker-labeled lytang/MeetingBank-transcript (default) or the original
+    huuuyeah/meetingbank (plain text, used for runs before Dec 2026).
     """
     uids = set(uids)
     if cfg.get("transcripts_path"):
@@ -45,20 +84,17 @@ def load_transcripts(uids, cfg):
             raise KeyError(f"Transcripts missing for: {sorted(missing)}")
         return {u: data[u] for u in uids}
 
-    cache_path = Path(cfg.get("transcript_cache", "data/transcripts_cache.json"))
-    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
+    repo_id = cfg.get("hf_dataset", SPEAKER_DATASET)
+    cache_path = Path(cfg.get("transcript_cache", "data/transcripts_cache_speakers.json"))
+    cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     missing = uids - cache.keys()
     if missing:
-        from datasets import load_dataset  # imported lazily; only needed here
-
-        ds = load_dataset(cfg.get("hf_dataset", "huuuyeah/meetingbank"))
-        for split in ds:
-            for row in ds[split]:
-                if row["uid"] in missing:
-                    cache[row["uid"]] = row["transcript"]
+        fetch = _fetch_speaker_labeled if repo_id == SPEAKER_DATASET else _fetch_plain
+        log.info("Fetching %d transcripts from %s", len(missing), repo_id)
+        cache.update(fetch(missing, repo_id))
         cache_path.parent.mkdir(parents=True, exist_ok=True)
-        cache_path.write_text(json.dumps(cache), encoding="utf-8")
+        cache_path.write_text(json.dumps(cache, indent=1), encoding="utf-8")
         still_missing = uids - cache.keys()
         if still_missing:
-            raise KeyError(f"uids not found in MeetingBank: {sorted(still_missing)}")
+            raise KeyError(f"uids not found in {repo_id}: {sorted(still_missing)}")
     return {u: cache[u] for u in uids}
