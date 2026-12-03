@@ -4,6 +4,7 @@ import logging
 from collections import defaultdict
 from pathlib import Path
 
+from .ami import is_ami
 from .schema import Commitment
 
 log = logging.getLogger(__name__)
@@ -84,8 +85,22 @@ def load_transcripts(uids, cfg):
             raise KeyError(f"Transcripts missing for: {sorted(missing)}")
         return {u: data[u] for u in uids}
 
+    # AMI meetings (e.g. ES2006a) come from the cache built by `python -m src.ami`.
+    ami_uids = {u for u in uids if is_ami(u)}
+    ami = {}
+    if ami_uids:
+        ami_path = Path(cfg.get("ami_cache", "data/ami/transcripts.json"))
+        ami_all = json.loads(ami_path.read_text(encoding="utf-8")) if ami_path.exists() else {}
+        missing_ami = ami_uids - ami_all.keys()
+        if missing_ami:
+            raise KeyError(f"AMI meetings not prepared: {sorted(missing_ami)}. Run `python -m src.ami`.")
+        ami = {u: ami_all[u] for u in ami_uids}
+        uids -= ami_uids
+        if not uids:
+            return ami
+
     repo_id = cfg.get("hf_dataset", SPEAKER_DATASET)
-    cache_path = Path(cfg.get("transcript_cache", "data/transcripts_cache_speakers.json"))
+    cache_path = Path(cfg.get("transcript_cache", "data/meetingbank/transcripts.json"))
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     missing = uids - cache.keys()
     if missing:
@@ -97,4 +112,4 @@ def load_transcripts(uids, cfg):
         still_missing = uids - cache.keys()
         if still_missing:
             raise KeyError(f"uids not found in {repo_id}: {sorted(still_missing)}")
-    return {u: cache[u] for u in uids}
+    return {**{u: cache[u] for u in uids}, **ami}

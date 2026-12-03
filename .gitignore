@@ -14,7 +14,6 @@ venv/
 .cache/
 hf_cache/
 data/cache/
-data/ami_raw/
 
 # LaTeX build output
 *.aux

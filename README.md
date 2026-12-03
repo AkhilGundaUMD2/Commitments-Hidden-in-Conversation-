@@ -3,7 +3,10 @@
 ## Layout
 ```
 src/           pipeline code (load, prompt, model, parse, match, metrics, run)
-data/          gold annotations and cached transcripts
+data/
+  meetingbank/ transcripts.json (pipeline), transcripts_txt/ (annotators), legacy_plain.json
+  ami/         same layout plus raw/ QMSum files and series.json
+  gold/        gold.json (scored), annotations/annotator_{a,b}/, adjudicated/; see data/gold/README.md
 runs/          one folder per run (metrics, details, raw model output)
 annotation/    annotation guide
 reports/       proposal/, midterm/, final/ (ICML), shared references.bib
@@ -22,8 +25,15 @@ Put the API key in `.env` (git-ignored), e.g. `OPENAI_API_KEY=...`.
 MeetingBank transcripts come from `lytang/MeetingBank-transcript` on Hugging Face. It has
 speaker-labeled turns (`Speaker 3: ...`), but the IDs are anonymous diarization labels, not names.
 The first run downloads the CSVs and caches the needed meetings in
-`data/transcripts_cache_speakers.json`. Runs before December 2026 used the plain-text
-`huuuyeah/meetingbank` release (`data/transcripts_cache.json`); see the comment in `config.yaml`.
+`data/meetingbank/transcripts.json`. Runs before December 2026 used the plain-text
+`huuuyeah/meetingbank` release (`data/meetingbank/legacy_plain.json`); see the comment in
+`config.yaml`. Readable copies for annotators: `python -m src.export_transcripts <ids>` writes
+`data/meetingbank/transcripts_txt/`.
+
+AMI meetings (series ES2006, ES2007, ES2010, meetings a–d) come from QMSum and live in
+`data/ami/` (see `data/ami/README.md`). Build them with `python -m src.ami`. Speakers are roles
+(Project Manager, Marketing, User Interface, Industrial Designer). The loader picks AMI IDs
+like `ES2006a` up automatically.
 
 ## Run
 ```

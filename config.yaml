@@ -6,7 +6,7 @@ temperature: 0
 max_tokens: 8000
 model_kwargs: {}
 
-gold_path: data/gold.json
+gold_path: data/gold/gold.json
 
 # Meetings to evaluate in addition to those in the gold file. List meetings
 # with no commitments here so they are still scored for false positives.
@@ -18,10 +18,12 @@ uids:
 transcripts_path: null
 # Speaker-labeled turns ("Speaker 3: ..."). Labels are anonymous diarization IDs, not names.
 hf_dataset: lytang/MeetingBank-transcript
-transcript_cache: data/transcripts_cache_speakers.json
+transcript_cache: data/meetingbank/transcripts.json
 # Runs before Dec 2026 used the plain-text release. To reproduce them:
 #   hf_dataset: huuuyeah/meetingbank
-#   transcript_cache: data/transcripts_cache.json
+#   transcript_cache: data/meetingbank/legacy_plain.json
+# AMI meetings (ids like ES2006a), built by `python -m src.ami`.
+ami_cache: data/ami/transcripts.json
 
 # Thresholds
 grounding_threshold: 90   # 0-100, evidence vs transcript
