@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "DenverCityCouncil_04062020_20-0262",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "unknown",
+    "action": "delay",
+    "object": "vote",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "one week",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I will make a motion to delay. Council vote 20 dash 262 for one week."
+      },
+      {
+        "source": "transcript",
+        "text": "Seven eyes council bill 262 has been postponed to April 13th."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

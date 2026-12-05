@@ -1,0 +1,158 @@
+[
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C051",
+    "version": 1,
+    "owner": "Council",
+    "action": "vote no on",
+    "object": "resolution",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I would like to encourage my colleagues to vote no on this"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C052",
+    "version": 1,
+    "owner": "unknown",
+    "action": "follow up and provide",
+    "object": "subcontract information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "do either of those contracts have subcontracts to local providers within them?"
+      },
+      {
+        "source": "transcript",
+        "text": "We can certainly follow up and get you that information."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C053",
+    "version": 1,
+    "owner": "Council President",
+    "action": "look into",
+    "object": "cause of late communication",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And so I will look into why that didn't get communicated over in time."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C054",
+    "version": 1,
+    "owner": "unknown",
+    "action": "discuss",
+    "object": "deadline and efficiencies",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Or maybe we can have a brief discussion about our deadline."
+      },
+      {
+        "source": "transcript",
+        "text": "And we should discuss some efficiencies on that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C055",
+    "version": 1,
+    "owner": "Council",
+    "action": "delay",
+    "object": "resolution",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "one week",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Request a delay for one week so we can have consideration"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C055",
+    "version": 2,
+    "owner": "Council",
+    "action": "postpone",
+    "object": "resolution",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "June 22nd",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "you said if I could call it out for a vote tonight, are you amenable to that as an alternative?"
+      },
+      {
+        "source": "transcript",
+        "text": "That would be helpful, Mr. President."
+      },
+      {
+        "source": "transcript",
+        "text": "Just for the record, we will be postponing Counsel Council Resolution 2488 for one week to June 22nd pursuant to Rule 3.7."
+      }
+    ],
+    "revision_of": "C055-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C056",
+    "version": 1,
+    "owner": "Dito",
+    "action": "come speak to",
+    "object": "questions",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "one week",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "so Dito can come speak to any question council members have"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Councilmember Torres",
+    "action": "postpone",
+    "object": "resolution",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd actually like to postpone this to next week"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "provide",
+    "object": "demographic informations",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "query parameters are sent"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "meet",
+    "object": "council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "Council Pro Tem Torres's questions are answered"
+      ]
+    ],
+    "deadline": "next week",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "We'll see you back here next week. After Council Pro-Tem Torres's questions are answered."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city manager",
+    "action": "draft",
+    "object": "draft a policy to increase the transient occupancy tax",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Considered directing the city manager to draft a policy to increase the transient occupancy tax above the current rate of 10%, with a portion of all of revenues attributable to the rate above the original 10% dedicated to specified voter serving activities. Visitor serving activity voting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Councilmember Desair",
+    "action": "fix",
+    "object": "draft clarity",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it's because and we talked about this, Councilmember Desai, it's phrased as to draft a policy and that isn't actually what the council member is seeking in his referral. So it's not as clear as as probably would be would be good for the agenda, which can be fixed with the delay I believe"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "Councilmember Desair",
+    "action": "fix",
+    "object": "draft clarity",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "July",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Speaker 0: So I like the idea of the second regular meeting in.\nSpeaker 3: July, if that's okay."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 3,
+    "owner": "Councilmember Desair",
+    "action": "fix",
+    "object": "draft clarity",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "You've got to write, right? And I actually would prefer not proceeding in July with this. I would suggest that it come back, but not until September. I don't think we would be able to do this anyway. And because it actually has to be approved by the voters, it's not something that we would be able to implement.\nSpeaker 5: So I would prefer.\nSpeaker 1: To come.\nSpeaker 3: Back. If we're speeding a system.\nSpeaker 1: Yeah. Do you think that that would work?\nSpeaker 3: Yes.\nSpeaker 1: All right. But with the modification. So that it's something that we can consider. Thank you. Very.\nSpeaker 0: Sounds good to me. I'm fine."
+      }
+    ],
+    "revision_of": "C002-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Council",
+    "action": "look at",
+    "object": "oakland model",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it would be nice if you could all in addition, look at the oakland model."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Council",
+    "action": "look at",
+    "object": "possibility of Alameda tourism",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I mean, there's so many, so many wonderful benefits from becoming a tourism, a tourist destination. So I, I hope that we move forward and look at that look at this as a great possibility for Alameda."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

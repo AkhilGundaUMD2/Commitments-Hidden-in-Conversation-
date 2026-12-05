@@ -1,0 +1,106 @@
+[
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "decision",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like us council to be able to make a decision in regards to the status and how we're going to proceed as soon as possible,"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "meet",
+    "object": "James Edison",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": " We have hired James Edison who has been working directly with FAS. He also has a sub consultant who has expertize in the field of animal care and shelter care and we have heard from the council to bring updates. And so I think we can meet this week regardless of, you know, as soon as possible."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "staff",
+    "action": "provide",
+    "object": "information",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "March 1st",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So my preference is that we hear back from staff and I appreciate that. FOSTER Not requests. I think that this is the job of council to hear hear this and make a determination. I think it's our decision and I think it's important that we be provided the information so that, in fact, this is decided by council prior to March 1st."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "unknown",
+    "action": "care for",
+    "object": "animals",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "there is a lack of funds"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "if there is a lack of funds, that our first goal is to make sure that those animals are cared for and not, you know, quote, put out on the street or any other thing"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "staff",
+    "action": "report",
+    "object": "update",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "first meeting in February",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it's very important that staff report back to council and I would say no later than the I would actually say first meeting in February with an update so that we can decide, so the council can decide how we want to proceed with the matter."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]
