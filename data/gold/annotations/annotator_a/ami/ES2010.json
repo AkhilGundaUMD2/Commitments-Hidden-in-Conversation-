@@ -1,0 +1,1516 @@
+[
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Team",
+    "action": "create",
+    "object": "remote control",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , here is our project . We're gonna make a new remote control that's um original , trendy and also user-friendly ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Team",
+    "action": "follow",
+    "object": "project methodology",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "We're gonna have {disfmarker} discuss the functional design first , {vocalsound} how is it gonna be used , what's the actual goal here , it has to operate T_V_ , blah blah blah . And we're going to do individual work on that and then meet . Same thing with conceptual design ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And then the detailed design , just more in-depth , get the actual schematics of the remote ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Team",
+    "action": "attend",
+    "object": "next meeting",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "in thirty minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Next meeting is gonna start in thirty minutes ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "think about",
+    "object": "working design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Um the I_D_ , which is who ? Okay , you're going to think about the working design ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "technical functions design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And U_I_D_ , the technical fun functions design ,"
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Mm-hmm ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "making sure it does everything that we need the remote to do , the functionality of it , operating all those different things ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "work on",
+    "object": "user requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And the marketing person , that's Courtney , is going to do the user requirements specification ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Right ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Team",
+    "action": "figure out",
+    "object": "coverage of device signal variances",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "It needs to be compatible 'cause universal remote controls are never universal ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "So we'll have to figure it how to cover all the different variances in signals ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Yeah ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "Team",
+    "action": "write",
+    "object": "instruction booklet",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "And what we need an insanely good instruction booklet , because you always have to reconfigure all your contraptions to go with the remote anyways ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Yeah . 'Kay"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "battery type and size",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "What kinda battery would we want to use ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "it's okay , we don't have to decide about it now , just as long as we remember battery type and size is important ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "take",
+    "object": "meeting notes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "After the opening um I am going to fulfil the role of secretary , take the meeting minutes ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "remote functions",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Um gonna come to a decision on the functions of the remote control ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "And then lastly , it's just the questions that we want to consider like what functions do we want it to include , and how simple , complex it should be ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Uh , what are needed to complete insulation process , 'cause , you know , that's something that also has to be considered"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "What we're going to do right now is come to some decisions , definitive that we can all agree on , about um the target group and the functions"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "So we've pretty much pared it down to on-off , volume , mute , channel up and down , um the numbers"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface, Marketing",
+    "action": "save",
+    "object": "presentations in project documents",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Do you want us to do our PowerPoints now or"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Did you send it ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Save it in the project documents ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Put it in Project Documents ,"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "'Kay . I think it should be there , working design ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Working design ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C005",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "technical functions design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Um well , the function {vocalsound} of a remote control , as what uh we've been informed , is basically to send messages to the television set"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Alright . Very good presentation . Thank you ."
+      }
+    ],
+    "revision_of": "C005-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C006",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "work on",
+    "object": "user requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "'Kay . Alright . Now we have Courtney with the functional requirements ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Yes , okay so we tested a hundred subjects in our lab , and we just we watched them and we also made them fill out a questionnaire"
+      }
+    ],
+    "revision_of": "C006-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "components",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "I think we should do something like maybe bigger and round like bubbles ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Ovals . Yeah , yeah ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "We'll come to decision later about all the components that we need to include"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C007",
+    "version": 2,
+    "owner": "Team",
+    "action": "figure out",
+    "object": "coverage of device signal variances",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "cancelled",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "New product requirements . First it's only going to be a T_V_ remote . We're trying not to over-complicate things . So no D_V_D_ , no TiVo , no stereo ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "It's not gonna be multi-functional ."
+      }
+    ],
+    "revision_of": "C007-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "target group",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "So our target group is {disfmarker} You mentioned um older people ? Would it just be universal for everyone , you think ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , so we're going to go anywhere from kids to adult in the age range"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Yeah , I think we need it all ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C009",
+    "version": 2,
+    "owner": "Team",
+    "action": "decide",
+    "object": "power source",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "What if we gave it a charger ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay . I I think we can make a decision about that later . Uh we'll still put that as a point that we need to discuss . So that would include battery source {disfmarker} Power source rather . Is it going to have a charger , or is it going to be run strictly off batteries ?"
+      }
+    ],
+    "revision_of": "C009-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide on",
+    "object": "speech recognition",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And we also need to deal with the issue you mentioned of speech recognition , if we want that ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Right ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Team",
+    "action": "discuss",
+    "object": "project financing",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I guess , we're gonna discuss the project financing later , making sure that we can fit all of the stuff that we want to on our budget ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Yeah , 'cause I don't have any material pricing information available to me at the moment , so"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Team",
+    "action": "reply to",
+    "object": "questionnaire and summary e-mail",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "questionnaire and summary sent"
+      ]
+    ],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "After this meeting we're gonna be sent a questionnaire and summary again which we need to reply to that e-mail ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Team",
+    "action": "do",
+    "object": "individual work",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "after lunch",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And after lunch thirty minutes of individual work time ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C022",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "put",
+    "object": "first meeting minutes in project documents",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I put the minutes for the first meeting already in the project documents folder , if you'd like to review them ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C023",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "type up",
+    "object": "meeting notes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And I'm gonna type up the minutes for this one as well ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C024",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "components concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "The I_D_ is going to work on the components concept"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And if anybody has anything they would like to add ? No ?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C025",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "user interface concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "um U_I_D_ the user interface concept"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And if anybody has anything they would like to add ? No ?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C026",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "do",
+    "object": "trend watching",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "and you're going to do some trend watching"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And if anybody has anything they would like to add ? No ?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C027",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "keep",
+    "object": "meeting notes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Um we're gonna open it and I'm gonna keep the minutes as Project Manager ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C028",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "remote control concepts",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And then we are going to come to decision on the remote control concepts and then we're gonna close it up ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "'Kay , and just to reiterate um after this meeting the team will reach a decision on the concepts of the remote control ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "We all seem to be fairly in agreement about what we wanna do with this project so"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C026",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "do",
+    "object": "trend watching",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay . Trend watching ? 'Kay ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Yeah . Okay , so trend watching ."
+      }
+    ],
+    "revision_of": "C026-v1",
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C025",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "user interface concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Okay , um {vocalsound} looking at the interface concept , it's gonna be mostly examples of possibilities of where we can go with this ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "That's it ."
+      }
+    ],
+    "revision_of": "C025-v1",
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C024",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "components concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Okay , my turn ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "It'll be copy of component design ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Um I'm not sure how the hand dynamo works , they have yet to get back to me on that ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "And that's all I got ."
+      }
+    ],
+    "revision_of": "C024-v1",
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C029",
+    "version": 1,
+    "owner": "Team",
+    "action": "look at",
+    "object": "chip production cost",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "If it's within our price to get that kind of chip that would , you know , technology"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "So , I mean {disfmarker} But , I guess , we have to look at w what {vocalsound} our production cost is for the chip itself anyway ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C009",
+    "version": 3,
+    "owner": "Team",
+    "action": "decide",
+    "object": "battery type and size",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "I think we'd have to decide on the power options , maybe ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , that kind of brings us to this , let's let's see if we can decide what kind of energy source we want to have first and foremost ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Right . I agree , it's either gonna be bigger with a base or smaller with just"
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "I'm a away from the base ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Uh and what size batteries , double A_ , triple A_ ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "We could think about it and come back to it next meeting ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay . Yeah . Alright ."
+      }
+    ],
+    "revision_of": "C009-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C030",
+    "version": 1,
+    "owner": "Team",
+    "action": "decide",
+    "object": "buttons",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "We need to decide , well so we can figure how big it's gonna be , like exactly what buttons we want"
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Did we finalise what buttons we're including or we {gap} just everything that we said before ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I think there will be time for that later . I'm guessing ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C031",
+    "version": 1,
+    "owner": "Team",
+    "action": "focus on",
+    "object": "one design",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I I think we should just focus on one design and one concept right now.I'm"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "not sure that we'll have the time and money to {vocalsound} produce a whole array of"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Yeah . Good plan ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Good plan ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C032",
+    "version": 1,
+    "owner": "Team",
+    "action": "produce",
+    "object": "higher-end version",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "remote is successful"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "If this was a successful remote , we might then produce a higher end version of it , I think ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C014",
+    "version": 2,
+    "owner": "Team",
+    "action": "decide",
+    "object": "components",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , so what kind of material do we want to be made out of ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "So we could do like a b a hard base plastic , and then we could {vocalsound} give two latex covers to start ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Right . Right . Okay , and what kind of chip would we need for this guy ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "That would be like a mid-class um"
+      }
+    ],
+    "revision_of": "C014-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C017",
+    "version": 2,
+    "owner": "Team",
+    "action": "decide on",
+    "object": "speech recognition",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I don't think we should do voice , I think we should just do um the recognition for when it's lost , you know ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Yeah , n n no , we just want it to be a finder ."
+      }
+    ],
+    "revision_of": "C017-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C033",
+    "version": 1,
+    "owner": "Team",
+    "action": "attend",
+    "object": "next meeting",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "in thirty minutes",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Um next meeting is gonna start in thirty minutes"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C034",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "look and feel design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "The I_D_ is going to do the look and feel design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C035",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "user interface design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "the U_I_D_ the user interface design ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Yeah . {vocalsound}"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C030",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "decide",
+    "object": "buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "I think you're going to get a lot of , I mean , the final say on what buttons get put {disfmarker} We'll all talk about it , but I think , that's pretty much what you're gonna do , right ?"
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Yeah . {vocalsound}"
+      }
+    ],
+    "revision_of": "C030-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C036",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "do",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "And you're gonna do some product evaluation ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C037",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface",
+    "action": "make",
+    "object": "clay prototype",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , and right now , the I_D_ and U_I_D_ , you two are going to work together on a prototype using modelling clay ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Great . Play Doh ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Fun ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C037",
+    "version": 2,
+    "owner": "Industrial Designer, User Interface",
+    "action": "make",
+    "object": "clay prototype",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Oh , no , let's have the prototype presentation ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Okay . Well , since our materials aren't exactly what we were going for , I'm just gonna translate what this all means for you ."
+      }
+    ],
+    "revision_of": "C037-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C034",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "look and feel design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "The base is gonna be gunmetal gray , which is what we had decided , and it's gonna be plastic ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "It is beautiful , and it's everything that we discussed ."
+      }
+    ],
+    "revision_of": "C034-v1",
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C035",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "work on",
+    "object": "user interface design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "User Interface",
+        "text": "Um and then the buttons are actually kind of poking through rather than on top ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "It is beautiful , and it's everything that we discussed ."
+      }
+    ],
+    "revision_of": "C035-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C030",
+    "version": 3,
+    "owner": "User Interface",
+    "action": "decide",
+    "object": "buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "Um the two squared buttons are are two probably least used , menu , mute ,"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Industrial Designer",
+        "text": "and then these are the numbers , so our channel and our volume will be on either side ."
+      }
+    ],
+    "revision_of": "C030-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C036",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "do",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "what's next in our agenda ? Um we're gonna discuss the evaluation criteria , and that's with Courtney ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Okay so , we're using the criteria uh for a seven point scale , and so we need to discuss how we feel . It falls within this range , so for easy to use , do we feel it's very easy to use ?"
+      }
+    ],
+    "revision_of": "C036-v1",
+    "uncertainty": true
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C018",
+    "version": 2,
+    "owner": "Team",
+    "action": "discuss",
+    "object": "project financing",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay , so now uh we're moving on to finance , okay . I'm gonna show you an Excel spreadsheet and we're going to fill it in together based on what components we're including in our remote and see if it's under twelve fifty Euro ."
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Mm . Well , we're under cost then . Alright ."
+      }
+    ],
+    "revision_of": "C018-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C009",
+    "version": 4,
+    "owner": "Team",
+    "action": "decide",
+    "object": "battery type and size",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "this is where we need to make a final call on if it's a lithium or do we wanna go triple A_s"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Marketing",
+        "text": "Yeah , let's let's do a lithium ."
+      }
+    ],
+    "revision_of": "C009-v3",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C038",
+    "version": 1,
+    "owner": "Team",
+    "action": "evaluate",
+    "object": "project process",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Then we're going to evaluate the product and I think the whole production process"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Now we're gonna talk about the project process um and whether or not we're satisfied with the whole process and the result ."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C029",
+    "version": 2,
+    "owner": "Team",
+    "action": "look at",
+    "object": "chip production cost",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "We're gonna need this kind , correct , if we do the voice sensor ,"
+      },
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "We've got eleven point two ."
+      }
+    ],
+    "revision_of": "C029-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C033",
+    "version": 2,
+    "owner": "Team",
+    "action": "attend",
+    "object": "next meeting",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "in thirty minutes",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "Okay . Um here's the agenda for our last meeting ."
+      }
+    ],
+    "revision_of": "C033-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C020",
+    "version": 2,
+    "owner": "Team",
+    "action": "complete",
+    "object": "final questionnaire and meeting summary",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "after meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "speaker": "Project Manager",
+        "text": "and now we're gonna complete the final questionnaire and meeting summary"
+      }
+    ],
+    "revision_of": "C020-v1",
+    "uncertainty": false
+  }
+]
