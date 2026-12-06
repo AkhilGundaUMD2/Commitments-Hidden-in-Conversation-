@@ -1,0 +1,50 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Chair",
+    "action": "bring",
+    "object": "striking amendment",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "July 15th",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "make sure it's reflected in the strategy that I would intend to bring to full council, to the full committee on July 15th"
+      },
+      {
+        "source": "transcript",
+        "text": "but will be in committee on Monday, July 15th, when we take this issue up again."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Chair",
+    "action": "work with",
+    "object": "targeting early learning funds",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "the next meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Look, I would like to work with you if you have any thoughts to share them. Now, we're on or between now and the next meeting about how we can best do that."
+      },
+      {
+        "source": "transcript",
+        "text": "I look forward to work with everyone on that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

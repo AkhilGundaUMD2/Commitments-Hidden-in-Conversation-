@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city manager",
+    "action": "report back on",
+    "object": "animal shelter update",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I think it's very important that staff report back to council and I would say no later than the I would actually say first meeting in February with an update"
+      },
+      {
+        "source": "transcript",
+        "text": "where we when we can return back to council, but we want to do it as soon as possible."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

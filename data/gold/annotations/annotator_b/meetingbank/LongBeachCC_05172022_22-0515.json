@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City Manager",
+    "action": "set up",
+    "object": "cannabis equity RFP",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adopt a resolution authorizing the City Manager to establish a request for proposals for cannabis retail storefront business licenses for the cannabis social equity program citywide."
+      },
+      {
+        "source": "transcript",
+        "text": "Motion is carried."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

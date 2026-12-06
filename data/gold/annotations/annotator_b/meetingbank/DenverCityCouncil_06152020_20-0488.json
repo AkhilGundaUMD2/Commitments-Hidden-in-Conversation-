@@ -1,0 +1,46 @@
+[
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "follow up on",
+    "object": "local subcontracts",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "do either of those contracts have subcontracts to local providers within them?"
+      },
+      {
+        "source": "transcript",
+        "text": "You know, I don't know the answer to that. We can certainly follow up and get you that information."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "DenverCityCouncil_06152020_20-0488",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Council President",
+    "action": "look into",
+    "object": "missed call-out deadline",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And so I will look into why that didn't get communicated over in time."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

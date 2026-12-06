@@ -1,0 +1,78 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "the executive",
+    "action": "develop",
+    "object": "extreme weather sheltering plan",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "February 28th, 2023",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The proposed motion requested the executive develop an operational plan for sheltering the most vulnerable residents in the event of extreme cold heat or wildfire smoke."
+      },
+      {
+        "source": "transcript",
+        "text": "And the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "the executive",
+    "action": "develop",
+    "object": "disaster and extreme weather sheltering plan",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "June 30th, 2024",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The most substantive change is the body of work is expanded to include planning for disaster shelters, not just extreme weather shelters."
+      },
+      {
+        "source": "transcript",
+        "text": "And the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024."
+      },
+      {
+        "source": "transcript",
+        "text": "With our vote we've approved proposed motion 2020 20197 as amended,"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Director Whalen",
+    "action": "do",
+    "object": "needs assessment",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I will just say briefly that we are interested in doing a needs assessment as we do outreach."
+      },
+      {
+        "source": "transcript",
+        "text": "So we will be doing a needs assessment."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

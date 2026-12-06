@@ -1,0 +1,34 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Councilmember Desai",
+    "action": "bring back",
+    "object": "hotel tax referral",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "it's phrased as to draft a policy and that isn't actually what the council member is seeking in his referral."
+      },
+      {
+        "source": "transcript",
+        "text": "I would suggest that it come back, but not until September."
+      },
+      {
+        "source": "transcript",
+        "text": "All right. But with the modification."
+      },
+      {
+        "source": "transcript",
+        "text": "Sounds good to me. I'm fine."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

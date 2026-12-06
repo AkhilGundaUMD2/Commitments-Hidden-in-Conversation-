@@ -1,0 +1,118 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "get",
+    "object": "percentage over 90 days",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "What percentage go beyond 90 days?"
+      },
+      {
+        "source": "transcript",
+        "text": "I can get that information for you"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "provide",
+    "object": "average owed under $300",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm happy to provide that information. We would run a script to get you that information from our database."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Councilmember Torres",
+    "action": "send",
+    "object": "questions",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd actually like to postpone this to next week, and I can send you the the questions that that I've got"
+      },
+      {
+        "source": "transcript",
+        "text": "That's not a problem."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "provide",
+    "object": "demographic info",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "Torres sends the parameters"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "send",
+    "object": "answers to full council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Would the court please in responding, will you respond to the full body?"
+      },
+      {
+        "source": "transcript",
+        "text": "make sure and request the court send that information over to the entire council once they've gathered it?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]
