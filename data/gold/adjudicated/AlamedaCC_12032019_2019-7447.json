@@ -1,0 +1,82 @@
+[
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "place on agenda",
+    "object": "item",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Nine eight considered directing staff to enact a policy to give all city employees the option to use any paid leave, such as sick vacation or other paid time off to supplement pay while out on paid family leave. This item was placed on the agenda at the request of Councilmember Vela"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "staff",
+    "action": "look at",
+    "object": "options",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think that the what I'd be looking for is to direct staff to look at this option as well as other options and look into whether or not this is possible and the pros and cons of it."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C006",
+    "version": 2,
+    "owner": "staff",
+    "action": "look at",
+    "object": "allowed leave supplementation and city benifit or cost",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I don't know what our contracts currently state for each bargaining unit group. But one thought is just to make sure that people are allowed to supplement with various types of leave. And the other would be, you know, what the benefit or cost of the city would be relative to that."
+      }
+    ],
+    "revision_of": "C006-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C006",
+    "version": 3,
+    "owner": "city manager and Nancy Bronstein",
+    "action": "research",
+    "object": "allowed leave supplementation and city benifit or cost",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So it's so if I'm understanding the city manager correctly, he and our H.R. director, Nancy Bronstein, who's in the audience, are amenable to doing some some research on this and bring it back to us early next year, I would imagine,"
+      }
+    ],
+    "revision_of": "C006-v2",
+    "uncertainty": false
+  }
+]
