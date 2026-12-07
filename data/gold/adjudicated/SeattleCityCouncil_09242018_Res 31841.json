@@ -1,0 +1,42 @@
+[
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Seattle Department of Transportation, Department of Construction Inspections, and Seattle Center",
+    "action": "report on",
+    "object": "arena transportation projects",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Resolution 318 41 requesting reports from the Seattle Department of Transportation and the Department of Construction Inspections and the Seattle Center identifying transportation projects in the vicinity of the Seattle Center Arena area,"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Seattle Department of Transportation",
+    "action": "identify",
+    "object": "missing bike and pedestrian connections",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And so one thing this amendment does is ask the Department of Transportation to come back and say there are other connections to the network as there would be anywhere that are still missing."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -86,5 +86,29 @@
     ],
     "revision_of": null,
     "uncertainty": true
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C060",
+    "version": 1,
+    "owner": "unknown",
+    "action": "place on consent",
+    "object": "item",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "there are no concerns"
+      ]
+    ],
+    "deadline": "August 16th Council meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we will place this item on consent unless there's concern on that and we will send it with the do pass recommendation for the consent agenda to the August 16th Council meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
   }
 ]
