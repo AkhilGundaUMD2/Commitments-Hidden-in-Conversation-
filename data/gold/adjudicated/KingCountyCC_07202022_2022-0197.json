@@ -1,0 +1,90 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C058",
+    "version": 1,
+    "owner": "executive",
+    "action": "develop",
+    "object": "operational extreme weather sheltering plan",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requesting that the executive develop an operational plan for sheltering the most vulnerable King County residents in the event of extreme cold heat or wildlife smoke"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C058",
+    "version": 2,
+    "owner": "unknown",
+    "action": "develop",
+    "object": "operational disaster and extreme weather sheltering plan",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The most substantive change is the body of work is expanded to include planning for disaster shelters, not just extreme weather shelters."
+      },
+      {
+        "source": "transcript",
+        "text": "Executive staff requested this change"
+      }
+    ],
+    "revision_of": "C058-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C059",
+    "version": 1,
+    "owner": "emergency shelter providers",
+    "action": "reach out to",
+    "object": "KCR",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "today",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And if if you are someone who provides emergency shelter, day center or outreach, you should reach out to KCR today because the this this money's available now."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "do",
+    "object": "needs assessment",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I will just say briefly that we are interested in doing a needs assessment as we do outreach."
+      },
+      {
+        "source": "transcript",
+        "text": "So we will be doing a needs assessment."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]
