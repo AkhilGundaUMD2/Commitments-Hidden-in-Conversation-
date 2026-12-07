@@ -1,0 +1,9439 @@
+{
+  "provenance": {
+    "generated": "2026-12-06 18:45",
+    "command": "python -m src.agreement ",
+    "head_commit": "a84afc6",
+    "first_pass_tag": "first-pass",
+    "first_pass_commit": "a84afc6",
+    "annotations_match_tag": true,
+    "match_threshold": 0.6,
+    "evidence_weight": 0.6,
+    "text_threshold": 80,
+    "grounding_threshold": 90,
+    "bootstrap_resamples": 2000,
+    "seed": 0,
+    "annotators": {
+      "A": "annotator_a",
+      "B": "annotator_b"
+    }
+  },
+  "summary": {
+    "overall": {
+      "meetings": 25,
+      "meetings_both_empty": 0,
+      "records_A": 237,
+      "records_B": 143,
+      "matched": 109,
+      "f1_micro": 0.5736842105263158,
+      "f1_macro": 0.4602345257082099,
+      "coverage_A": 0.459915611814346,
+      "coverage_B": 0.7622377622377622,
+      "f1_by_threshold": {
+        "0.5": 0.6421052631578947,
+        "0.6": 0.5736842105263158,
+        "0.7": 0.5421052631578948,
+        "0.8": 0.4789473684210526
+      },
+      "pairs": 109,
+      "agreement": {
+        "owner": 0.8073394495412844,
+        "owner_relaxed": 0.8990825688073395,
+        "action": 0.7247706422018348,
+        "object": 0.7155963302752294,
+        "action_object": 0.7247706422018348,
+        "commitment_force": 0.8348623853211009,
+        "status": 0.8073394495412844,
+        "uncertainty": 0.7247706422018348,
+        "deadline": 0.8532110091743119,
+        "condition": 0.9357798165137615,
+        "owner_token_f1": 0.8593272171253823,
+        "evidence_token_f1": 0.7349137508362629
+      },
+      "kappa": {
+        "commitment_force": 0.695766785548147,
+        "status": 0.7217697824237268,
+        "uncertainty": -0.04206500956022957,
+        "owner_category": 0.7018803418803419,
+        "deadline_present": 0.6913347177647725,
+        "condition_present": 0.5477178423236513,
+        "is_revision": 0.8696172248803827
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              6,
+              1,
+              0,
+              1
+            ],
+            [
+              3,
+              20,
+              0,
+              3
+            ],
+            [
+              0,
+              1,
+              3,
+              6
+            ],
+            [
+              0,
+              3,
+              0,
+              62
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              3,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              28,
+              15,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              32,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              25,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              78,
+              6
+            ],
+            [
+              24,
+              1
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              11,
+              9,
+              1,
+              0
+            ],
+            [
+              0,
+              69,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              13,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              65,
+              9
+            ],
+            [
+              6,
+              29
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 52,
+        "links_B": 52,
+        "links_agree": 25,
+        "link_f1": 0.4807692307692308,
+        "cross_meeting_A": 40,
+        "cross_meeting_B": 48
+      },
+      "ci95": {
+        "f1_micro": [
+          0.46397270029673593,
+          0.6711173708920187
+        ],
+        "kappa_force": [
+          0.5195379895113166,
+          0.8109730277204489
+        ],
+        "kappa_status": [
+          0.5549209050861034,
+          0.8594185505171045
+        ],
+        "kappa_uncertainty": [
+          -0.14014834232225482,
+          0.10579989711934129
+        ]
+      }
+    },
+    "meetingbank": {
+      "meetings": 13,
+      "meetings_both_empty": 0,
+      "records_A": 66,
+      "records_B": 25,
+      "matched": 15,
+      "f1_micro": 0.32967032967032966,
+      "f1_macro": 0.3030858030858031,
+      "coverage_A": 0.22727272727272727,
+      "coverage_B": 0.6,
+      "f1_by_threshold": {
+        "0.5": 0.4175824175824176,
+        "0.6": 0.32967032967032966,
+        "0.7": 0.32967032967032966,
+        "0.8": 0.21978021978021978
+      },
+      "pairs": 15,
+      "agreement": {
+        "owner": 0.4666666666666667,
+        "owner_relaxed": 0.5333333333333333,
+        "action": 0.6,
+        "object": 0.4666666666666667,
+        "action_object": 0.3333333333333333,
+        "commitment_force": 0.6,
+        "status": 0.8,
+        "uncertainty": 0.7333333333333333,
+        "deadline": 0.6666666666666666,
+        "condition": 0.9333333333333333,
+        "owner_token_f1": 0.4666666666666667,
+        "evidence_token_f1": 0.6689141583096428
+      },
+      "kappa": {
+        "commitment_force": 0.4267515923566879,
+        "status": 0.48863636363636387,
+        "uncertainty": 0.18918918918918906,
+        "owner_category": 0.0,
+        "deadline_present": 0.32432432432432434,
+        "condition_present": 1.0,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              2,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              4
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              10,
+              3
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              6,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 6,
+        "links_B": 1,
+        "links_agree": 1,
+        "link_f1": 0.2857142857142857,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      },
+      "ci95": {
+        "f1_micro": [
+          0.1639176982268317,
+          0.5526315789473685
+        ],
+        "kappa_force": [
+          0.08467629897193665,
+          0.6052724240177909
+        ],
+        "kappa_status": [
+          -0.09756097560975548,
+          0.8439463896370398
+        ],
+        "kappa_uncertainty": [
+          0.0,
+          0.5882352941176469
+        ]
+      }
+    },
+    "ami": {
+      "meetings": 12,
+      "meetings_both_empty": 0,
+      "records_A": 171,
+      "records_B": 118,
+      "matched": 94,
+      "f1_micro": 0.6505190311418685,
+      "f1_macro": 0.6304789752158172,
+      "coverage_A": 0.5497076023391813,
+      "coverage_B": 0.7966101694915254,
+      "f1_by_threshold": {
+        "0.5": 0.71280276816609,
+        "0.6": 0.6505190311418685,
+        "0.7": 0.6089965397923875,
+        "0.8": 0.5605536332179931
+      },
+      "pairs": 94,
+      "agreement": {
+        "owner": 0.8617021276595744,
+        "owner_relaxed": 0.9574468085106383,
+        "action": 0.7446808510638298,
+        "object": 0.7553191489361702,
+        "action_object": 0.7872340425531915,
+        "commitment_force": 0.8723404255319149,
+        "status": 0.8085106382978723,
+        "uncertainty": 0.723404255319149,
+        "deadline": 0.8829787234042553,
+        "condition": 0.9361702127659575,
+        "owner_token_f1": 0.9219858156028368,
+        "evidence_token_f1": 0.7454456007075323
+      },
+      "kappa": {
+        "commitment_force": 0.7466876263193354,
+        "status": 0.7204230006609385,
+        "uncertainty": -0.0598438855160446,
+        "owner_category": 0.6384615384615386,
+        "deadline_present": 0.7557172557172556,
+        "condition_present": 0.47486033519553095,
+        "is_revision": 0.8578629032258065
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              18,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              2,
+              6
+            ],
+            [
+              0,
+              2,
+              0,
+              58
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              18,
+              15,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              31,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              25,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              68,
+              3
+            ],
+            [
+              23,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              9,
+              1,
+              0
+            ],
+            [
+              0,
+              69,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              13,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              59,
+              7
+            ],
+            [
+              3,
+              25
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 46,
+        "links_B": 51,
+        "links_agree": 24,
+        "link_f1": 0.4948453608247423,
+        "cross_meeting_A": 40,
+        "cross_meeting_B": 48
+      },
+      "ci95": {
+        "f1_micro": [
+          0.5608752680447158,
+          0.75
+        ],
+        "kappa_force": [
+          0.5334771019640028,
+          0.8768819885832685
+        ],
+        "kappa_status": [
+          0.538655830618788,
+          0.8707931184001418
+        ],
+        "kappa_uncertainty": [
+          -0.10557905415518717,
+          0.0
+        ]
+      }
+    }
+  },
+  "annotators": {
+    "A": {
+      "overall": {
+        "meetings": 25,
+        "records": 237,
+        "commitments": 184,
+        "revision_records": 54,
+        "commitments_with_revisions": 42,
+        "max_versions": 4,
+        "records_per_meeting": 9.48,
+        "force": {
+          "suggestion": 61,
+          "firm_commitment": 97,
+          "intention": 66,
+          "conditional_promise": 13
+        },
+        "status": {
+          "proposed": 41,
+          "revised": 54,
+          "active": 76,
+          "completed": 63,
+          "cancelled": 2,
+          "uncertain": 1
+        },
+        "owner_category": {
+          "person_or_role": 48,
+          "unknown": 36,
+          "ami_role": 88,
+          "team": 65
+        },
+        "uncertainty_rate": 0.1940928270042194,
+        "deadline_rate": 0.25738396624472576,
+        "condition_rate": 0.0759493670886076,
+        "evidence_spans_per_record": 2.2658227848101267,
+        "evidence_words_per_record": 32.767932489451475
+      },
+      "meetingbank": {
+        "meetings": 13,
+        "records": 66,
+        "commitments": 60,
+        "revision_records": 6,
+        "commitments_with_revisions": 4,
+        "max_versions": 3,
+        "records_per_meeting": 5.076923076923077,
+        "force": {
+          "suggestion": 44,
+          "firm_commitment": 12,
+          "intention": 7,
+          "conditional_promise": 3
+        },
+        "status": {
+          "proposed": 35,
+          "revised": 6,
+          "active": 19,
+          "completed": 6
+        },
+        "owner_category": {
+          "person_or_role": 32,
+          "unknown": 34
+        },
+        "uncertainty_rate": 0.19696969696969696,
+        "deadline_rate": 0.3181818181818182,
+        "condition_rate": 0.09090909090909091,
+        "evidence_spans_per_record": 1.303030303030303,
+        "evidence_words_per_record": 26.545454545454547
+      },
+      "ami": {
+        "meetings": 12,
+        "records": 171,
+        "commitments": 124,
+        "revision_records": 48,
+        "commitments_with_revisions": 38,
+        "max_versions": 4,
+        "records_per_meeting": 14.25,
+        "force": {
+          "intention": 59,
+          "suggestion": 17,
+          "firm_commitment": 85,
+          "conditional_promise": 10
+        },
+        "status": {
+          "active": 57,
+          "revised": 48,
+          "proposed": 6,
+          "completed": 57,
+          "cancelled": 2,
+          "uncertain": 1
+        },
+        "owner_category": {
+          "ami_role": 88,
+          "team": 65,
+          "person_or_role": 16,
+          "unknown": 2
+        },
+        "uncertainty_rate": 0.19298245614035087,
+        "deadline_rate": 0.23391812865497075,
+        "condition_rate": 0.07017543859649122,
+        "evidence_spans_per_record": 2.6374269005847952,
+        "evidence_words_per_record": 35.16959064327485
+      }
+    },
+    "B": {
+      "overall": {
+        "meetings": 25,
+        "records": 143,
+        "commitments": 91,
+        "revision_records": 52,
+        "commitments_with_revisions": 47,
+        "max_versions": 3,
+        "records_per_meeting": 5.72,
+        "force": {
+          "firm_commitment": 98,
+          "intention": 31,
+          "conditional_promise": 3,
+          "suggestion": 11
+        },
+        "status": {
+          "active": 42,
+          "proposed": 6,
+          "revised": 52,
+          "completed": 43
+        },
+        "owner_category": {
+          "person_or_role": 25,
+          "ami_role": 102,
+          "team": 16
+        },
+        "uncertainty_rate": 0.06993006993006994,
+        "deadline_rate": 0.35664335664335667,
+        "condition_rate": 0.027972027972027972,
+        "evidence_spans_per_record": 1.6993006993006994,
+        "evidence_words_per_record": 25.46153846153846
+      },
+      "meetingbank": {
+        "meetings": 13,
+        "records": 25,
+        "commitments": 24,
+        "revision_records": 1,
+        "commitments_with_revisions": 1,
+        "max_versions": 2,
+        "records_per_meeting": 1.9230769230769231,
+        "force": {
+          "firm_commitment": 15,
+          "intention": 5,
+          "conditional_promise": 1,
+          "suggestion": 4
+        },
+        "status": {
+          "active": 21,
+          "proposed": 3,
+          "revised": 1
+        },
+        "owner_category": {
+          "person_or_role": 25
+        },
+        "uncertainty_rate": 0.24,
+        "deadline_rate": 0.36,
+        "condition_rate": 0.04,
+        "evidence_spans_per_record": 2.12,
+        "evidence_words_per_record": 34.96
+      },
+      "ami": {
+        "meetings": 12,
+        "records": 118,
+        "commitments": 67,
+        "revision_records": 51,
+        "commitments_with_revisions": 46,
+        "max_versions": 3,
+        "records_per_meeting": 9.833333333333334,
+        "force": {
+          "intention": 26,
+          "suggestion": 7,
+          "firm_commitment": 83,
+          "conditional_promise": 2
+        },
+        "status": {
+          "revised": 51,
+          "active": 21,
+          "proposed": 3,
+          "completed": 43
+        },
+        "owner_category": {
+          "ami_role": 102,
+          "team": 16
+        },
+        "uncertainty_rate": 0.03389830508474576,
+        "deadline_rate": 0.3559322033898305,
+        "condition_rate": 0.025423728813559324,
+        "evidence_spans_per_record": 1.6101694915254237,
+        "evidence_words_per_record": 23.449152542372882
+      }
+    }
+  },
+  "format_problems": {
+    "A": {
+      "missing_files": [],
+      "problems": [
+        "ES2006.json: 135 quotes copied from raw QMSum text ({disfmarker}, 'Yeah .'); they match after cleaning, but re-copy them from data/ami/transcripts_txt/",
+        "ES2006.json ES2006d C038 v2: revision_of 'C038-v1' not found",
+        "ES2006.json ES2006d C033 v3: revision_of 'C033-v2' not found",
+        "ES2007.json: 147 quotes copied from raw QMSum text ({disfmarker}, 'Yeah .'); they match after cleaning, but re-copy them from data/ami/transcripts_txt/",
+        "ES2010.json: 109 quotes copied from raw QMSum text ({disfmarker}, 'Yeah .'); they match after cleaning, but re-copy them from data/ami/transcripts_txt/"
+      ]
+    },
+    "B": {
+      "missing_files": [],
+      "problems": []
+    }
+  },
+  "per_file": {
+    "AlamedaCC_07072015_2015-1793": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 6,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.2857142857142857,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 2,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": 0.0,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "AlamedaCC_12032019_2019-7447": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 4,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.4,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 2,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": 0.0,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "AlamedaCC_12202016_2016-3633": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 5,
+      "records_B": 1,
+      "matched": 1,
+      "f1_micro": 0.3333333333333333,
+      "f1_macro": 0.3333333333333333,
+      "coverage_A": 0.2,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.3333333333333333,
+        "0.6": 0.3333333333333333,
+        "0.7": 0.3333333333333333,
+        "0.8": 0.3333333333333333
+      },
+      "pairs": 1,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 1.0,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 0.0,
+        "status": 0.0,
+        "uncertainty": 0.0,
+        "deadline": 0.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.76
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": 0.0,
+        "uncertainty": 0.0,
+        "owner_category": null,
+        "deadline_present": 0.0,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_03292022_22-0278": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 3,
+      "records_B": 5,
+      "matched": 2,
+      "f1_micro": 0.5,
+      "f1_macro": 0.5,
+      "coverage_A": 0.6666666666666666,
+      "coverage_B": 0.4,
+      "f1_by_threshold": {
+        "0.5": 0.75,
+        "0.6": 0.5,
+        "0.7": 0.5,
+        "0.8": 0.25
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 0.5,
+        "object": 0.5,
+        "action_object": 0.5,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 1.0,
+        "deadline": 0.5,
+        "condition": 0.5,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.763157894736842
+      },
+      "kappa": {
+        "commitment_force": 0.3333333333333333,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": 0.0,
+        "condition_present": 1.0,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_04062020_20-0262": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 0,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": null,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_06152020_20-0488": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 7,
+      "records_B": 2,
+      "matched": 2,
+      "f1_micro": 0.4444444444444444,
+      "f1_macro": 0.4444444444444444,
+      "coverage_A": 0.2857142857142857,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.4444444444444444,
+        "0.6": 0.4444444444444444,
+        "0.7": 0.4444444444444444,
+        "0.8": 0.2222222222222222
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.5,
+        "owner_relaxed": 0.5,
+        "action": 1.0,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 0.5,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.5,
+        "evidence_token_f1": 0.9074074074074074
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": null,
+        "uncertainty": 0.0,
+        "owner_category": 0.0,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 1,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": 0.0,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_06192017_17-0498": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 0,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": null,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_07082019_19-0296": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 1,
+      "matched": 1,
+      "f1_micro": 1.0,
+      "f1_macro": 1.0,
+      "coverage_A": 1.0,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 1.0,
+        "0.6": 1.0,
+        "0.7": 1.0,
+        "0.8": 1.0
+      },
+      "pairs": 1,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 0.0,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 1.0,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.41975308641975306
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": 0.0,
+        "owner_category": 0.0,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "DenverCityCouncil_11302015_15-0868": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 5,
+      "records_B": 6,
+      "matched": 5,
+      "f1_micro": 0.9090909090909091,
+      "f1_macro": 0.9090909090909091,
+      "coverage_A": 1.0,
+      "coverage_B": 0.8333333333333334,
+      "f1_by_threshold": {
+        "0.5": 0.9090909090909091,
+        "0.6": 0.9090909090909091,
+        "0.7": 0.9090909090909091,
+        "0.8": 0.9090909090909091
+      },
+      "pairs": 5,
+      "agreement": {
+        "owner": 0.8,
+        "owner_relaxed": 0.8,
+        "action": 0.4,
+        "object": 0.8,
+        "action_object": 0.4,
+        "commitment_force": 0.8,
+        "status": 0.8,
+        "uncertainty": 0.8,
+        "deadline": 0.8,
+        "condition": 1.0,
+        "owner_token_f1": 0.8,
+        "evidence_token_f1": 0.643587124827435
+      },
+      "kappa": {
+        "commitment_force": 0.6428571428571429,
+        "status": 0.0,
+        "uncertainty": 0.5454545454545456,
+        "owner_category": 0.0,
+        "deadline_present": 0.6153846153846154,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "KingCountyCC_07012019_2019-0245": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 20,
+      "records_B": 2,
+      "matched": 2,
+      "f1_micro": 0.18181818181818182,
+      "f1_macro": 0.18181818181818182,
+      "coverage_A": 0.1,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.18181818181818182,
+        "0.6": 0.18181818181818182,
+        "0.7": 0.18181818181818182,
+        "0.8": 0.09090909090909091
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 1.0,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 1.0,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.5689655172413793
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "KingCountyCC_07202022_2022-0197": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 4,
+      "records_B": 3,
+      "matched": 2,
+      "f1_micro": 0.5714285714285714,
+      "f1_macro": 0.5714285714285714,
+      "coverage_A": 0.5,
+      "coverage_B": 0.6666666666666666,
+      "f1_by_threshold": {
+        "0.5": 0.5714285714285714,
+        "0.6": 0.5714285714285714,
+        "0.7": 0.5714285714285714,
+        "0.8": 0.0
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.5,
+        "action": 0.5,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 0.5,
+        "uncertainty": 1.0,
+        "deadline": 0.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.5784810126582278
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": 0.3333333333333333,
+        "uncertainty": null,
+        "owner_category": 0.0,
+        "deadline_present": 0.0,
+        "condition_present": null,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 1,
+        "links_B": 1,
+        "links_agree": 1,
+        "link_f1": 1.0,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "LongBeachCC_05172022_22-0515": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 9,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.2,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "SeattleCityCouncil_09242018_Res 31841": {
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 0,
+      "records_B": 2,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": null,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 0,
+        "links_B": 0,
+        "links_agree": 0,
+        "link_f1": null,
+        "cross_meeting_A": 0,
+        "cross_meeting_B": 0
+      }
+    },
+    "ES2006": {
+      "corpus": "ami",
+      "meetings": 4,
+      "meetings_both_empty": 0,
+      "records_A": 67,
+      "records_B": 58,
+      "matched": 45,
+      "f1_micro": 0.72,
+      "f1_macro": 0.7077777777777777,
+      "coverage_A": 0.6716417910447762,
+      "coverage_B": 0.7758620689655172,
+      "f1_by_threshold": {
+        "0.5": 0.816,
+        "0.6": 0.72,
+        "0.7": 0.672,
+        "0.8": 0.608
+      },
+      "pairs": 45,
+      "agreement": {
+        "owner": 0.8222222222222222,
+        "owner_relaxed": 0.9333333333333333,
+        "action": 0.7555555555555555,
+        "object": 0.6666666666666666,
+        "action_object": 0.7111111111111111,
+        "commitment_force": 0.9333333333333333,
+        "status": 0.7777777777777778,
+        "uncertainty": 0.8,
+        "deadline": 0.8,
+        "condition": 0.9777777777777777,
+        "owner_token_f1": 0.8888888888888887,
+        "evidence_token_f1": 0.8091819621186181
+      },
+      "kappa": {
+        "commitment_force": 0.8790322580645162,
+        "status": 0.6808510638297872,
+        "uncertainty": -0.09756097560975548,
+        "owner_category": 0.48445171849427177,
+        "deadline_present": 0.6363636363636364,
+        "condition_present": 0.8453608247422679,
+        "is_revision": 0.8421052631578948
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              26
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              11,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              13,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              36,
+              3
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              34,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              4,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              23,
+              7
+            ],
+            [
+              1,
+              14
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 16,
+        "links_B": 25,
+        "links_agree": 9,
+        "link_f1": 0.43902439024390244,
+        "cross_meeting_A": 12,
+        "cross_meeting_B": 22
+      }
+    },
+    "ES2007": {
+      "corpus": "ami",
+      "meetings": 4,
+      "meetings_both_empty": 0,
+      "records_A": 48,
+      "records_B": 29,
+      "matched": 22,
+      "f1_micro": 0.5714285714285714,
+      "f1_macro": 0.5708771929824561,
+      "coverage_A": 0.4583333333333333,
+      "coverage_B": 0.7586206896551724,
+      "f1_by_threshold": {
+        "0.5": 0.6233766233766234,
+        "0.6": 0.5714285714285714,
+        "0.7": 0.5454545454545454,
+        "0.8": 0.5194805194805194
+      },
+      "pairs": 22,
+      "agreement": {
+        "owner": 0.8636363636363636,
+        "owner_relaxed": 0.9545454545454546,
+        "action": 0.7727272727272727,
+        "object": 0.6818181818181818,
+        "action_object": 0.6818181818181818,
+        "commitment_force": 0.7727272727272727,
+        "status": 0.7272727272727273,
+        "uncertainty": 0.7727272727272727,
+        "deadline": 0.9545454545454546,
+        "condition": 0.8181818181818182,
+        "owner_token_f1": 0.9242424242424242,
+        "evidence_token_f1": 0.6754930114409388
+      },
+      "kappa": {
+        "commitment_force": 0.5769230769230769,
+        "status": 0.6140350877192984,
+        "uncertainty": 0.0,
+        "owner_category": 0.5741935483870969,
+        "deadline_present": 0.9075630252100841,
+        "condition_present": 0.0,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              0,
+              12
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              5,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              17,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              1,
+              0
+            ],
+            [
+              0,
+              17,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              1,
+              9
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 9,
+        "links_B": 12,
+        "links_agree": 5,
+        "link_f1": 0.47619047619047616,
+        "cross_meeting_A": 8,
+        "cross_meeting_B": 12
+      }
+    },
+    "ES2010": {
+      "corpus": "ami",
+      "meetings": 4,
+      "meetings_both_empty": 0,
+      "records_A": 56,
+      "records_B": 31,
+      "matched": 27,
+      "f1_micro": 0.6206896551724138,
+      "f1_macro": 0.612781954887218,
+      "coverage_A": 0.48214285714285715,
+      "coverage_B": 0.8709677419354839,
+      "f1_by_threshold": {
+        "0.5": 0.6436781609195402,
+        "0.6": 0.6206896551724138,
+        "0.7": 0.5747126436781609,
+        "0.8": 0.5287356321839081
+      },
+      "pairs": 27,
+      "agreement": {
+        "owner": 0.9259259259259259,
+        "owner_relaxed": 1.0,
+        "action": 0.7037037037037037,
+        "object": 0.9629629629629629,
+        "action_object": 1.0,
+        "commitment_force": 0.8518518518518519,
+        "status": 0.9259259259259259,
+        "uncertainty": 0.5555555555555556,
+        "deadline": 0.9629629629629629,
+        "condition": 0.9629629629629629,
+        "owner_token_f1": 0.9753086419753088,
+        "evidence_token_f1": 0.6962167377581323
+      },
+      "kappa": {
+        "commitment_force": 0.5970149253731344,
+        "status": 0.8744186046511628,
+        "uncertainty": 0.0,
+        "owner_category": 0.83125,
+        "deadline_present": 0.7804878048780486,
+        "condition_present": 0.0,
+        "is_revision": 0.7792915531335148
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              20
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              11,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              15,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              24,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      "revision_links": {
+        "links_A": 21,
+        "links_B": 14,
+        "links_agree": 10,
+        "link_f1": 0.5714285714285714,
+        "cross_meeting_A": 20,
+        "cross_meeting_B": 14
+      }
+    }
+  },
+  "per_meeting": {
+    "AlamedaCC_07072015_2015-1793": {
+      "file": "AlamedaCC_07072015_2015-1793",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 6,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.2857142857142857,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "AlamedaCC_12032019_2019-7447": {
+      "file": "AlamedaCC_12032019_2019-7447",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 4,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.4,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "AlamedaCC_12202016_2016-3633": {
+      "file": "AlamedaCC_12202016_2016-3633",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 5,
+      "records_B": 1,
+      "matched": 1,
+      "f1_micro": 0.3333333333333333,
+      "f1_macro": 0.3333333333333333,
+      "coverage_A": 0.2,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.3333333333333333,
+        "0.6": 0.3333333333333333,
+        "0.7": 0.3333333333333333,
+        "0.8": 0.3333333333333333
+      },
+      "pairs": 1,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 1.0,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 0.0,
+        "status": 0.0,
+        "uncertainty": 0.0,
+        "deadline": 0.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.76
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": 0.0,
+        "uncertainty": 0.0,
+        "owner_category": null,
+        "deadline_present": 0.0,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_03292022_22-0278": {
+      "file": "DenverCityCouncil_03292022_22-0278",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 3,
+      "records_B": 5,
+      "matched": 2,
+      "f1_micro": 0.5,
+      "f1_macro": 0.5,
+      "coverage_A": 0.6666666666666666,
+      "coverage_B": 0.4,
+      "f1_by_threshold": {
+        "0.5": 0.75,
+        "0.6": 0.5,
+        "0.7": 0.5,
+        "0.8": 0.25
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 0.5,
+        "object": 0.5,
+        "action_object": 0.5,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 1.0,
+        "deadline": 0.5,
+        "condition": 0.5,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.763157894736842
+      },
+      "kappa": {
+        "commitment_force": 0.3333333333333333,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": 0.0,
+        "condition_present": 1.0,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_04062020_20-0262": {
+      "file": "DenverCityCouncil_04062020_20-0262",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 0,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": null,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_06152020_20-0488": {
+      "file": "DenverCityCouncil_06152020_20-0488",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 7,
+      "records_B": 2,
+      "matched": 2,
+      "f1_micro": 0.4444444444444444,
+      "f1_macro": 0.4444444444444444,
+      "coverage_A": 0.2857142857142857,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.4444444444444444,
+        "0.6": 0.4444444444444444,
+        "0.7": 0.4444444444444444,
+        "0.8": 0.2222222222222222
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.5,
+        "owner_relaxed": 0.5,
+        "action": 1.0,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 0.5,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.5,
+        "evidence_token_f1": 0.9074074074074074
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": null,
+        "uncertainty": 0.0,
+        "owner_category": 0.0,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_06192017_17-0498": {
+      "file": "DenverCityCouncil_06192017_17-0498",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 0,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": null,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_07082019_19-0296": {
+      "file": "DenverCityCouncil_07082019_19-0296",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 1,
+      "records_B": 1,
+      "matched": 1,
+      "f1_micro": 1.0,
+      "f1_macro": 1.0,
+      "coverage_A": 1.0,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 1.0,
+        "0.6": 1.0,
+        "0.7": 1.0,
+        "0.8": 1.0
+      },
+      "pairs": 1,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 0.0,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 1.0,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.41975308641975306
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": 0.0,
+        "owner_category": 0.0,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "DenverCityCouncil_11302015_15-0868": {
+      "file": "DenverCityCouncil_11302015_15-0868",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 5,
+      "records_B": 6,
+      "matched": 5,
+      "f1_micro": 0.9090909090909091,
+      "f1_macro": 0.9090909090909091,
+      "coverage_A": 1.0,
+      "coverage_B": 0.8333333333333334,
+      "f1_by_threshold": {
+        "0.5": 0.9090909090909091,
+        "0.6": 0.9090909090909091,
+        "0.7": 0.9090909090909091,
+        "0.8": 0.9090909090909091
+      },
+      "pairs": 5,
+      "agreement": {
+        "owner": 0.8,
+        "owner_relaxed": 0.8,
+        "action": 0.4,
+        "object": 0.8,
+        "action_object": 0.4,
+        "commitment_force": 0.8,
+        "status": 0.8,
+        "uncertainty": 0.8,
+        "deadline": 0.8,
+        "condition": 1.0,
+        "owner_token_f1": 0.8,
+        "evidence_token_f1": 0.643587124827435
+      },
+      "kappa": {
+        "commitment_force": 0.6428571428571429,
+        "status": 0.0,
+        "uncertainty": 0.5454545454545456,
+        "owner_category": 0.0,
+        "deadline_present": 0.6153846153846154,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "KingCountyCC_07012019_2019-0245": {
+      "file": "KingCountyCC_07012019_2019-0245",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 20,
+      "records_B": 2,
+      "matched": 2,
+      "f1_micro": 0.18181818181818182,
+      "f1_macro": 0.18181818181818182,
+      "coverage_A": 0.1,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.18181818181818182,
+        "0.6": 0.18181818181818182,
+        "0.7": 0.18181818181818182,
+        "0.8": 0.09090909090909091
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.0,
+        "action": 1.0,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 1.0,
+        "uncertainty": 1.0,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.5689655172413793
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      }
+    },
+    "KingCountyCC_07202022_2022-0197": {
+      "file": "KingCountyCC_07202022_2022-0197",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 4,
+      "records_B": 3,
+      "matched": 2,
+      "f1_micro": 0.5714285714285714,
+      "f1_macro": 0.5714285714285714,
+      "coverage_A": 0.5,
+      "coverage_B": 0.6666666666666666,
+      "f1_by_threshold": {
+        "0.5": 0.5714285714285714,
+        "0.6": 0.5714285714285714,
+        "0.7": 0.5714285714285714,
+        "0.8": 0.0
+      },
+      "pairs": 2,
+      "agreement": {
+        "owner": 0.0,
+        "owner_relaxed": 0.5,
+        "action": 0.5,
+        "object": 0.0,
+        "action_object": 0.0,
+        "commitment_force": 0.5,
+        "status": 0.5,
+        "uncertainty": 1.0,
+        "deadline": 0.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.0,
+        "evidence_token_f1": 0.5784810126582278
+      },
+      "kappa": {
+        "commitment_force": 0.0,
+        "status": 0.3333333333333333,
+        "uncertainty": null,
+        "owner_category": 0.0,
+        "deadline_present": 0.0,
+        "condition_present": null,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "LongBeachCC_05172022_22-0515": {
+      "file": "LongBeachCC_05172022_22-0515",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 9,
+      "records_B": 1,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": 0.0,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.2,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "SeattleCityCouncil_09242018_Res 31841": {
+      "file": "SeattleCityCouncil_09242018_Res 31841",
+      "corpus": "meetingbank",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 0,
+      "records_B": 2,
+      "matched": 0,
+      "f1_micro": 0.0,
+      "f1_macro": 0.0,
+      "coverage_A": null,
+      "coverage_B": 0.0,
+      "f1_by_threshold": {
+        "0.5": 0.0,
+        "0.6": 0.0,
+        "0.7": 0.0,
+        "0.8": 0.0
+      },
+      "pairs": 0,
+      "agreement": {
+        "owner": null,
+        "owner_relaxed": null,
+        "action": null,
+        "object": null,
+        "action_object": null,
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "deadline": null,
+        "condition": null,
+        "owner_token_f1": null,
+        "evidence_token_f1": null
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": null,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "ES2006a": {
+      "file": "ES2006",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 15,
+      "records_B": 15,
+      "matched": 15,
+      "f1_micro": 1.0,
+      "f1_macro": 1.0,
+      "coverage_A": 1.0,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 1.0,
+        "0.6": 1.0,
+        "0.7": 1.0,
+        "0.8": 1.0
+      },
+      "pairs": 15,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 1.0,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 1.0,
+        "status": 0.6,
+        "uncertainty": 0.8666666666666667,
+        "deadline": 0.9333333333333333,
+        "condition": 1.0,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.8755656108597285
+      },
+      "kappa": {
+        "commitment_force": 1.0,
+        "status": 0.28571428571428564,
+        "uncertainty": 0.0,
+        "owner_category": 1.0,
+        "deadline_present": 1.0,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              6,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              13,
+              2
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              11,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "ES2006b": {
+      "file": "ES2006",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 22,
+      "records_B": 23,
+      "matched": 16,
+      "f1_micro": 0.7111111111111111,
+      "f1_macro": 0.7111111111111111,
+      "coverage_A": 0.7272727272727273,
+      "coverage_B": 0.6956521739130435,
+      "f1_by_threshold": {
+        "0.5": 0.7555555555555555,
+        "0.6": 0.7111111111111111,
+        "0.7": 0.6666666666666666,
+        "0.8": 0.5777777777777777
+      },
+      "pairs": 16,
+      "agreement": {
+        "owner": 0.8125,
+        "owner_relaxed": 0.9375,
+        "action": 0.6875,
+        "object": 0.5,
+        "action_object": 0.6875,
+        "commitment_force": 0.875,
+        "status": 0.875,
+        "uncertainty": 0.625,
+        "deadline": 0.75,
+        "condition": 0.9375,
+        "owner_token_f1": 0.875,
+        "evidence_token_f1": 0.7756479593263472
+      },
+      "kappa": {
+        "commitment_force": 0.6631578947368421,
+        "status": 0.8,
+        "uncertainty": -0.11627906976744186,
+        "owner_category": 0.35135135135135137,
+        "deadline_present": 0.5076923076923077,
+        "condition_present": 0.7647058823529411,
+        "is_revision": 0.7377049180327869
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              12
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              10,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              6,
+              3
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        }
+      }
+    },
+    "ES2006c": {
+      "file": "ES2006",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 14,
+      "records_B": 11,
+      "matched": 9,
+      "f1_micro": 0.72,
+      "f1_macro": 0.72,
+      "coverage_A": 0.6428571428571429,
+      "coverage_B": 0.8181818181818182,
+      "f1_by_threshold": {
+        "0.5": 0.8,
+        "0.6": 0.72,
+        "0.7": 0.64,
+        "0.8": 0.56
+      },
+      "pairs": 9,
+      "agreement": {
+        "owner": 0.6666666666666666,
+        "owner_relaxed": 0.8888888888888888,
+        "action": 0.5555555555555556,
+        "object": 0.4444444444444444,
+        "action_object": 0.3333333333333333,
+        "commitment_force": 1.0,
+        "status": 0.7777777777777778,
+        "uncertainty": 1.0,
+        "deadline": 0.7777777777777778,
+        "condition": 1.0,
+        "owner_token_f1": 0.8148148148148148,
+        "evidence_token_f1": 0.8391798850731705
+      },
+      "kappa": {
+        "commitment_force": 1.0,
+        "status": 0.6666666666666666,
+        "uncertainty": null,
+        "owner_category": 0.0,
+        "deadline_present": 0.5714285714285714,
+        "condition_present": null,
+        "is_revision": 0.769230769230769
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              8
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "ES2006d": {
+      "file": "ES2006",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 16,
+      "records_B": 9,
+      "matched": 5,
+      "f1_micro": 0.4,
+      "f1_macro": 0.4,
+      "coverage_A": 0.3125,
+      "coverage_B": 0.5555555555555556,
+      "f1_by_threshold": {
+        "0.5": 0.72,
+        "0.6": 0.4,
+        "0.7": 0.32,
+        "0.8": 0.24
+      },
+      "pairs": 5,
+      "agreement": {
+        "owner": 0.6,
+        "owner_relaxed": 0.8,
+        "action": 0.6,
+        "object": 0.6,
+        "action_object": 0.6,
+        "commitment_force": 0.8,
+        "status": 1.0,
+        "uncertainty": 0.8,
+        "deadline": 0.6,
+        "condition": 1.0,
+        "owner_token_f1": 0.7333333333333333,
+        "evidence_token_f1": 0.6633435635123615
+      },
+      "kappa": {
+        "commitment_force": 0.7058823529411766,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "owner_category": 0.375,
+        "deadline_present": 0.0,
+        "condition_present": 1.0,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "ES2007a": {
+      "file": "ES2007",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 12,
+      "records_B": 3,
+      "matched": 3,
+      "f1_micro": 0.4,
+      "f1_macro": 0.4,
+      "coverage_A": 0.25,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.4,
+        "0.6": 0.4,
+        "0.7": 0.4,
+        "0.8": 0.26666666666666666
+      },
+      "pairs": 3,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 1.0,
+        "object": 0.0,
+        "action_object": 0.6666666666666666,
+        "commitment_force": 1.0,
+        "status": 0.0,
+        "uncertainty": 1.0,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.8710821998817267
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": 0.0,
+        "uncertainty": null,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "ES2007b": {
+      "file": "ES2007",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 16,
+      "records_B": 9,
+      "matched": 6,
+      "f1_micro": 0.48,
+      "f1_macro": 0.48,
+      "coverage_A": 0.375,
+      "coverage_B": 0.6666666666666666,
+      "f1_by_threshold": {
+        "0.5": 0.48,
+        "0.6": 0.48,
+        "0.7": 0.48,
+        "0.8": 0.48
+      },
+      "pairs": 6,
+      "agreement": {
+        "owner": 0.8333333333333334,
+        "owner_relaxed": 0.8333333333333334,
+        "action": 0.8333333333333334,
+        "object": 0.6666666666666666,
+        "action_object": 0.6666666666666666,
+        "commitment_force": 0.8333333333333334,
+        "status": 0.5,
+        "uncertainty": 0.5,
+        "deadline": 0.8333333333333334,
+        "condition": 0.8333333333333334,
+        "owner_token_f1": 0.8333333333333334,
+        "evidence_token_f1": 0.7066816827972433
+      },
+      "kappa": {
+        "commitment_force": 0.7692307692307693,
+        "status": 0.25,
+        "uncertainty": 0.0,
+        "owner_category": 0.6666666666666667,
+        "deadline_present": 0.5714285714285716,
+        "condition_present": 0.0,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "ES2007c": {
+      "file": "ES2007",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 10,
+      "records_B": 8,
+      "matched": 6,
+      "f1_micro": 0.6666666666666666,
+      "f1_macro": 0.6666666666666666,
+      "coverage_A": 0.6,
+      "coverage_B": 0.75,
+      "f1_by_threshold": {
+        "0.5": 0.7777777777777778,
+        "0.6": 0.6666666666666666,
+        "0.7": 0.5555555555555556,
+        "0.8": 0.5555555555555556
+      },
+      "pairs": 6,
+      "agreement": {
+        "owner": 0.8333333333333334,
+        "owner_relaxed": 1.0,
+        "action": 0.6666666666666666,
+        "object": 0.8333333333333334,
+        "action_object": 0.6666666666666666,
+        "commitment_force": 0.6666666666666666,
+        "status": 1.0,
+        "uncertainty": 0.8333333333333334,
+        "deadline": 1.0,
+        "condition": 0.8333333333333334,
+        "owner_token_f1": 0.9444444444444443,
+        "evidence_token_f1": 0.6646726793384108
+      },
+      "kappa": {
+        "commitment_force": -0.09090909090909134,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "owner_category": 0.0,
+        "deadline_present": 1.0,
+        "condition_present": 0.0,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              4
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "ES2007d": {
+      "file": "ES2007",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 10,
+      "records_B": 9,
+      "matched": 7,
+      "f1_micro": 0.7368421052631579,
+      "f1_macro": 0.7368421052631579,
+      "coverage_A": 0.7,
+      "coverage_B": 0.7777777777777778,
+      "f1_by_threshold": {
+        "0.5": 0.8421052631578947,
+        "0.6": 0.7368421052631579,
+        "0.7": 0.7368421052631579,
+        "0.8": 0.7368421052631579
+      },
+      "pairs": 7,
+      "agreement": {
+        "owner": 0.8571428571428571,
+        "owner_relaxed": 1.0,
+        "action": 0.7142857142857143,
+        "object": 0.8571428571428571,
+        "action_object": 0.7142857142857143,
+        "commitment_force": 0.7142857142857143,
+        "status": 1.0,
+        "uncertainty": 0.8571428571428571,
+        "deadline": 1.0,
+        "condition": 0.7142857142857143,
+        "owner_token_f1": 0.9523809523809523,
+        "evidence_token_f1": 0.5742104970345062
+      },
+      "kappa": {
+        "commitment_force": 0.4166666666666667,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "owner_category": 0.6111111111111109,
+        "deadline_present": 1.0,
+        "condition_present": 0.0,
+        "is_revision": 1.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              6,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "ES2010a": {
+      "file": "ES2010",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 9,
+      "records_B": 3,
+      "matched": 3,
+      "f1_micro": 0.5,
+      "f1_macro": 0.5,
+      "coverage_A": 0.3333333333333333,
+      "coverage_B": 1.0,
+      "f1_by_threshold": {
+        "0.5": 0.5,
+        "0.6": 0.5,
+        "0.7": 0.5,
+        "0.8": 0.5
+      },
+      "pairs": 3,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 0.6666666666666666,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 1.0,
+        "status": 0.6666666666666666,
+        "uncertainty": 0.6666666666666666,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.9008299820313169
+      },
+      "kappa": {
+        "commitment_force": null,
+        "status": 0.0,
+        "uncertainty": 0.0,
+        "owner_category": null,
+        "deadline_present": null,
+        "condition_present": null,
+        "is_revision": null
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "ES2010b": {
+      "file": "ES2010",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 18,
+      "records_B": 10,
+      "matched": 9,
+      "f1_micro": 0.6428571428571429,
+      "f1_macro": 0.6428571428571429,
+      "coverage_A": 0.5,
+      "coverage_B": 0.9,
+      "f1_by_threshold": {
+        "0.5": 0.6428571428571429,
+        "0.6": 0.6428571428571429,
+        "0.7": 0.6428571428571429,
+        "0.8": 0.6428571428571429
+      },
+      "pairs": 9,
+      "agreement": {
+        "owner": 1.0,
+        "owner_relaxed": 1.0,
+        "action": 0.8888888888888888,
+        "object": 0.8888888888888888,
+        "action_object": 1.0,
+        "commitment_force": 0.7777777777777778,
+        "status": 0.8888888888888888,
+        "uncertainty": 0.5555555555555556,
+        "deadline": 1.0,
+        "condition": 0.8888888888888888,
+        "owner_token_f1": 1.0,
+        "evidence_token_f1": 0.7745654101012674
+      },
+      "kappa": {
+        "commitment_force": 0.5384615384615385,
+        "status": 0.7999999999999999,
+        "uncertainty": 0.0,
+        "owner_category": 1.0,
+        "deadline_present": null,
+        "condition_present": 0.0,
+        "is_revision": 0.7272727272727272
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              5
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "ES2010c": {
+      "file": "ES2010",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 18,
+      "records_B": 10,
+      "matched": 8,
+      "f1_micro": 0.5714285714285714,
+      "f1_macro": 0.5714285714285714,
+      "coverage_A": 0.4444444444444444,
+      "coverage_B": 0.8,
+      "f1_by_threshold": {
+        "0.5": 0.6428571428571429,
+        "0.6": 0.5714285714285714,
+        "0.7": 0.5714285714285714,
+        "0.8": 0.5
+      },
+      "pairs": 8,
+      "agreement": {
+        "owner": 0.875,
+        "owner_relaxed": 1.0,
+        "action": 0.625,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 0.875,
+        "status": 1.0,
+        "uncertainty": 0.375,
+        "deadline": 1.0,
+        "condition": 1.0,
+        "owner_token_f1": 0.9583333333333334,
+        "evidence_token_f1": 0.6899446959634918
+      },
+      "kappa": {
+        "commitment_force": 0.4666666666666667,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "owner_category": 0.6190476190476191,
+        "deadline_present": 1.0,
+        "condition_present": null,
+        "is_revision": 0.75
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              7
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "ES2010d": {
+      "file": "ES2010",
+      "corpus": "ami",
+      "meetings": 1,
+      "meetings_both_empty": 0,
+      "records_A": 11,
+      "records_B": 8,
+      "matched": 7,
+      "f1_micro": 0.7368421052631579,
+      "f1_macro": 0.7368421052631579,
+      "coverage_A": 0.6363636363636364,
+      "coverage_B": 0.875,
+      "f1_by_threshold": {
+        "0.5": 0.7368421052631579,
+        "0.6": 0.7368421052631579,
+        "0.7": 0.5263157894736842,
+        "0.8": 0.42105263157894735
+      },
+      "pairs": 7,
+      "agreement": {
+        "owner": 0.8571428571428571,
+        "owner_relaxed": 1.0,
+        "action": 0.5714285714285714,
+        "object": 1.0,
+        "action_object": 1.0,
+        "commitment_force": 0.8571428571428571,
+        "status": 1.0,
+        "uncertainty": 0.7142857142857143,
+        "deadline": 0.8571428571428571,
+        "condition": 1.0,
+        "owner_token_f1": 0.9523809523809523,
+        "evidence_token_f1": 0.5149593878223261
+      },
+      "kappa": {
+        "commitment_force": 0.6818181818181817,
+        "status": 1.0,
+        "uncertainty": 0.0,
+        "owner_category": 0.75,
+        "deadline_present": 0.5882352941176469,
+        "condition_present": null,
+        "is_revision": 0.0
+      },
+      "confusion": {
+        "commitment_force": {
+          "labels": [
+            "suggestion",
+            "intention",
+            "conditional_promise",
+            "firm_commitment"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5
+            ]
+          ]
+        },
+        "status": {
+          "labels": [
+            "proposed",
+            "active",
+            "revised",
+            "completed",
+            "cancelled",
+            "uncertain"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "uncertainty": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        "owner_category": {
+          "labels": [
+            "person_or_role",
+            "ami_role",
+            "team",
+            "unknown"
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "deadline_present": {
+          "labels": [
+            "false",
+            "true"
+          ],
+          "matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
