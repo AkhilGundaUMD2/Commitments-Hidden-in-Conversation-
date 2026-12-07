@@ -9,45 +9,48 @@ annotations/
     ami/<series>.json                one file per AMI series (ES2006.json, ...)
   annotator_b/
     (same layout)
-adjudicated/              final agreed labels after both passes (same layout)
+adjudicated/
+  meetingbank/<meeting_id>.json      final labels we agreed on
+  ami/<series>.json
 ```
 
-## Rules for annotators
+## How to annotate
 
-- **Source text.** Quote evidence from `data/meetingbank/transcripts_txt/` or
-  `data/ami/transcripts_txt/` only. Copy the words, never the `Speaker N:` label or role prefix.
-- **File format.** A JSON list of records in the Annotation Guide format. Every record has a
+- Take the evidence from `data/meetingbank/transcripts_txt/` or `data/ami/transcripts_txt/`
+  and copy the words as they are. Leave out `Speaker N:`, the role name and `{disfmarker}`.
+- Each file is a JSON list of records in the Annotation Guide format, and every record needs a
   `uid` (the meeting ID).
-- **MeetingBank: one file per meeting**, named exactly like the transcript:
+- For MeetingBank, make one file per meeting and name it the same as the transcript, like
   `DenverCityCouncil_03292022_22-0278.json`.
-- **AMI: one file per series** (`ES2006.json`) holding the records for all four meetings
-  (a–d). Each record's `uid` is the meeting where it was said (`ES2006b`).
-  `commitment_id`s are unique within the series, so a revision in `ES2006c` can set
-  `revision_of` to a commitment from `ES2006a`.
-- **No commitments?** Save the file anyway with `[]`, so it's clear the meeting was done.
-- **Work blind.** Don't open the other annotator's folder, `gold.json`, or `adjudicated/`
-  until both of you have finished that meeting.
+- For AMI, make one file per series (`ES2006.json`) that has all four meetings in it. The `uid`
+  is the meeting it came from (`ES2006b`). Keep `commitment_id`s unique across the whole
+  series so a later meeting can revise something from an earlier one.
+- If a meeting has nothing in it, save the file with `[]` anyway.
+- Don't look at the other person's files, `gold.json` or `adjudicated/` until you're both done
+  with that meeting.
 
-## Labeling rules (agreed by the team)
+## Labeling rules
 
-- **owner**
-  - A named person: the name as said in the transcript, with the title if one is used
-    (`Councilman Clark`). If the person is mentioned several ways, use the fullest form.
-  - Never `Speaker N`. Those labels are automatic and often wrong.
-  - No name: the role if it's clear (`city staff`, `city manager`). In AMI the speaker labels are
-    roles, so use them directly (`Project Manager`).
-  - `Team`: the people in the conversation take the task on together, with no single person
-    responsible ("we'll get that done", "let's all look at it"). This applies in both
-    MeetingBank and AMI.
-  - A named body or department ("the committee", "Public Works", "council staff") is a role, not
-    `Team`. Write it as said.
-  - Otherwise `unknown`.
-- **Skip meeting procedure:** roll call, voting, "ordered published", putting items on the
-  screen.
-- **deadline:** only when a time is actually said that you could check afterwards (`next week`,
-  `for final`, `July 15th`, `immediately`). Vague timing with no limit, such as "at some point",
-  "shortly" or "soon" → `null`.
-- **uncertainty**
-  - `owner` is `unknown` → always `true`.
-  - Otherwise `true` only if something important is unclear, such as who is being spoken to or
-    which task is meant. Else `false`.
+These are the rules we agreed on. If something here doesn't match the Annotation Guide, go
+with this.
+
+1. Skip meeting procedure stuff like roll call, voting, "ordered published" or putting
+   something on the screen.
+2. A formal "I'd like to see..." counts as a `suggestion` with status `proposed`.
+3. For the owner:
+   - Use the person's name from the transcript, plus their title if they use one
+     (`Councilman Clark`). Don't use `Speaker N`.
+   - No name? Use the role, like `city staff` or `city manager`. In AMI just use the role
+     (`Project Manager`).
+   - If the task is for the whole group, put `Team`, even if nobody actually says "we".
+   - If it's 2 or 3 specific roles, list them alphabetically, like
+     `Industrial Designer, Marketing, User Interface`.
+   - A department or group with a name ("the committee", "Public Works") goes in as said,
+     not as `Team`.
+   - If you can't tell at all, put `unknown`.
+4. For the deadline, keep whatever timing they say, even vague stuff like `shortly` or
+   `as soon as I've written them`. Only put `null` if there's no timing at all.
+5. When a commitment changes, add a new version with the same `commitment_id`, bump the
+   `version`, and set `revision_of` to the old one (`C001-v1`). Mark the old one as `revised`.
+6. Only set uncertainty to `true` if the commitment itself is unclear, like which task they
+   mean or whether it was really agreed. An `unknown` owner alone isn't enough.
