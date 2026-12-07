@@ -8,6 +8,7 @@ data/
   ami/         same layout plus raw/ QMSum files and series.json
   gold/        gold.json (scored), annotations/annotator_{a,b}/, adjudicated/; see data/gold/README.md
 runs/          one folder per run (metrics, details, raw model output)
+results/       numbers for the final report, one folder per analysis; see results/README.md
 annotation/    annotation guide
 reports/       proposal/, midterm/, final/ (ICML), shared references.bib
 config.yaml    model, data and threshold settings
