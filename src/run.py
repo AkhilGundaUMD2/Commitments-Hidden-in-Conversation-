@@ -15,7 +15,7 @@ Each prediction is put in the meeting where its evidence is found (the model's u
 its evidence is found there too); predictions are then scored per meeting (src.score).
 
 Writes runs/<name>_<prompt>_<split>_<time>/:
-    config.json        settings used, prompt version, OpenRouter prices at run time
+    config.json        settings used, prompt version, git commit, OpenRouter prices at run time
     raw/               raw model responses, one file per call
     predictions.json   parsed records per document, parse failures, invalid records
     usage.json         every API call: tokens, reasoning tokens, cost (USD), seconds; credit
@@ -26,6 +26,7 @@ import argparse
 import json
 import logging
 import re
+import subprocess
 import time
 from pathlib import Path
 
@@ -43,6 +44,18 @@ from .tracker import run_doc_tracker
 log = logging.getLogger("run")
 
 MODEL_KEYS = ("model", "temperature", "reasoning_effort", "max_tokens", "seed", "model_kwargs")
+FROZEN_PATHS = ["src", "config.yaml", "data/gold"]   # what the run's results depend on
+
+
+def git_state():
+    """The commit the run starts from, and whether the code, config or gold had uncommitted
+    changes. Lets src.freeze check that a TEST run used the frozen code."""
+    try:
+        git = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True, check=True).stdout.strip()
+        return {"git_commit": git("rev-parse", "HEAD"),
+                "git_dirty": bool(git("status", "--porcelain", "--", *FROZEN_PATHS))}
+    except (OSError, subprocess.CalledProcessError):
+        return {"git_commit": None, "git_dirty": None}
 
 
 def call_and_parse(model, unit, messages, raw_dir):
@@ -190,6 +203,7 @@ def main():
     raw_dir.mkdir(parents=True)
     openrouter = not args.mock and cfg["model"].startswith("openrouter/")
     cfg["prices"] = openrouter_prices(cfg["model"].removeprefix("openrouter/")) if openrouter else None
+    cfg.update(git_state())
     (out_dir / "config.json").write_text(json.dumps(cfg, indent=2), encoding="utf-8")
     usage = {"credit_before": openrouter_credit() if openrouter else None}
 

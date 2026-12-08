@@ -70,9 +70,31 @@ are in the sections below.
 16. **Freeze before TEST** (Dec 8, `results/freeze/`): model, prompt fingerprints, tracker
     windows, scoring thresholds, gold hash. Every TEST run is checked against it. After the
     freeze nothing changes: a TEST result that looks wrong is reported, not re-run, and a bug
-    fixed after the freeze is reported as a fix.
+    fixed after the freeze is reported as a fix. Each run records its git commit; for TEST
+    runs the check confirms that `src/`, `config.yaml` and the gold were the frozen ones (added
+    in the pre-TEST check, Dec 8).
 17. **TEST: 3 runs of each system** (Dec 8, ~$0.50): mean and range, paired bootstrap over the
     15 TEST meetings, both matchers.
+18. **Output cap raised from 32,000 to 100,000 tokens before TEST** (Dec 8; freeze rewritten).
+    Found in the pre-TEST check: the direct system used up to 26,937 of 32,000 output tokens on
+    ES2010 (mostly reasoning), and one earlier DEV run (`direct_v5`, rep1) hit the cap and was
+    saved only by the parse retry. ES2006 is 1.5× ES2010 (25.2k words, 68 gold records), so a
+    cut-off answer there could lose half of the TEST gold. The cap only cuts output off, and the
+    final DEV runs never reached it, so their results stand. The provider's maximum is 128,000.
+19. **TEST analysis plan, fixed before TEST** (Dec 8):
+    - Per system, mean (min–max) over 3 runs: P/R/F1 under both matchers, overall and per
+      corpus; revision-link F1; named-owner and status accuracy; cost.
+    - All three pairs compared with the paired bootstrap over the 15 TEST meetings (10,000
+      resamples, seed 0, runs pooled per meeting), under both matchers.
+    - A difference is claimed only if its 95% CI excludes 0 under **both** matchers; otherwise
+      we say no difference was detected. Three comparisons, no correction for multiple
+      comparisons (say so).
+    - *Caveats to state:* TEST gold is 80% AMI (109 of 137 records; DEV: 56%), so overall
+      numbers mostly reflect AMI; MeetingBank TEST is small (28 records in 7 meetings, one with
+      a single record) and noisy. AMI meetings in a series are one document and not
+      independent, so the meeting-level bootstrap makes the CIs somewhat too narrow.
+    - A run that fails for an API or network reason is re-run and the failure reported; a
+      completed run is never replaced.
 
 ## Data and gold
 

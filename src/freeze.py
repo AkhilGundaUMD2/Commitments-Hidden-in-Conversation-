@@ -8,10 +8,15 @@ results/freeze/freeze.json (`git log -1 -- results/freeze/freeze.json`). The rec
 system, the model settings, prompt versions and the fingerprint of the exact prompt text
 (src.prompt.prompt_fingerprint, also written into every run's config.json), the scoring
 thresholds and the sha256 of the gold file.
+
+For a TEST run, check also uses the git commit src.run records in config.json: the run must
+start from the freeze commit or a later one with the same src/, config.yaml and gold, with no
+uncommitted changes to them, and freeze.json itself must be committed.
 """
 import argparse
 import hashlib
 import json
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -56,7 +61,9 @@ def write(config):
     m = rec["model"]
     L = ["# Freeze record (before TEST)", "",
          "Made by `python -m src.freeze write`. Every TEST run must match this; check one with "
-         "`python -m src.freeze check runs/<run>`. The frozen code is the commit that adds `freeze.json`.", "",
+         "`python -m src.freeze check runs/<run>`. The frozen code is the commit that adds `freeze.json`; "
+         "for TEST runs the check also confirms, from the git commit each run records, that `src/`, "
+         "`config.yaml` and the gold were the frozen ones.", "",
          f"- Frozen on: {rec['frozen_on']}",
          f"- Model: `{m['model']}`, reasoning effort `{m['reasoning_effort']}`, max_tokens {m['max_tokens']}, "
          f"seed {m['seed']}, temperature {m['temperature']}",
@@ -70,6 +77,26 @@ def write(config):
     L += ["", "Scoring: " + ", ".join(f"{k} {v}" for k, v in rec["scoring"].items()) + "."]
     (OUT / "freeze.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"Wrote {OUT / 'freeze.json'} and {OUT / 'freeze.md'}")
+
+
+def git_problems(cfg, record=OUT / "freeze.json"):
+    """Why a TEST run's code may differ from the frozen code ([] if it doesn't)."""
+    from .run import FROZEN_PATHS
+    git = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True)
+    if git("status", "--porcelain", "--", str(record)).stdout.strip():
+        return ["freeze.json has uncommitted changes: commit the freeze first"]
+    frozen = git("log", "-1", "--format=%H", "--", str(record)).stdout.strip()
+    commit = cfg.get("git_commit")
+    if not commit:
+        return ["the run recorded no git commit"]
+    bad = []
+    if cfg.get("git_dirty"):
+        bad.append("src/, config.yaml or the gold had uncommitted changes when the run started")
+    if git("merge-base", "--is-ancestor", frozen, commit).returncode != 0:
+        bad.append(f"run commit {commit[:8]} does not include the freeze commit {frozen[:8]}")
+    elif git("diff", "--quiet", frozen, commit, "--", *FROZEN_PATHS).returncode != 0:
+        bad.append(f"src/, config.yaml or the gold changed between the freeze ({frozen[:8]}) and the run ({commit[:8]})")
+    return bad
 
 
 def check(run):
@@ -88,6 +115,8 @@ def check(run):
         bad.append("gold file changed since the freeze")
     if cfg.get("mock"):
         bad.append("mock run")
+    if cfg.get("split") == "test":
+        bad += git_problems(cfg)
     print(f"{run}: " + ("matches the freeze" if not bad else "DIFFERS from the freeze"))
     for b in bad:
         print("   " + b)

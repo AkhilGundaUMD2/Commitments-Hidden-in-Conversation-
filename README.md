@@ -70,7 +70,8 @@ python -m src.score runs/<run>                    # re-score a run (no API calls
   (or the same keys in `config.yaml`).
 
 Before TEST: `python -m src.freeze write` records every setting and prompt fingerprint
-(`results/freeze/`); `python -m src.freeze check runs/<run>` confirms a run used them.
+(`results/freeze/`); `python -m src.freeze check runs/<run>` confirms a run used them (and, for TEST runs, that the
+git commit the run recorded has the frozen `src/`, `config.yaml` and gold).
 
 A **document** is one MeetingBank meeting or one whole AMI series (4 meetings), read in one go so
 revisions can cross meetings. Prompts (`src/prompt.py`): `direct_v7` (final; tracker:

@@ -1,9 +1,9 @@
 # Freeze record (before TEST)
 
-Made by `python -m src.freeze write`. Every TEST run must match this; check one with `python -m src.freeze check runs/<run>`. The frozen code is the commit that adds `freeze.json`.
+Made by `python -m src.freeze write`. Every TEST run must match this; check one with `python -m src.freeze check runs/<run>`. The frozen code is the commit that adds `freeze.json`; for TEST runs the check also confirms, from the git commit each run records, that `src/`, `config.yaml` and the gold were the frozen ones.
 
-- Frozen on: 2026-12-08 05:47
-- Model: `openrouter/openai/gpt-6-luna`, reasoning effort `high`, max_tokens 32000, seed 0, temperature None
+- Frozen on: 2026-12-08 06:33
+- Model: `openrouter/openai/gpt-6-luna`, reasoning effort `high`, max_tokens 100000, seed 0, temperature None
 - Gold: `data/gold/gold.json`, sha256 `b9e9a618232570f2...`
 - TEST: AlamedaCC_07072015_2015-1793, AlamedaCC_12032019_2019-7447, AlamedaCC_12202016_2016-3633, DenverCityCouncil_03292022_22-0278, DenverCityCouncil_04062020_20-0262, KingCountyCC_07202022_2022-0197, SeattleCityCouncil_09242018_Res 31841, ES2006, ES2007
 

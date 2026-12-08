@@ -1,10 +1,10 @@
 {
-  "frozen_on": "2026-12-08 05:47",
+  "frozen_on": "2026-12-08 06:33",
   "config": "config.yaml",
   "model": {
     "model": "openrouter/openai/gpt-6-luna",
     "reasoning_effort": "high",
-    "max_tokens": 32000,
+    "max_tokens": 100000,
     "seed": 0,
     "temperature": null,
     "model_kwargs": {}

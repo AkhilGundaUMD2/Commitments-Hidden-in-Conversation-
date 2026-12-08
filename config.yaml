@@ -7,7 +7,7 @@
 # (results/model_selection/findings.md). No temperature: reasoning models do not accept one.
 model: openrouter/openai/gpt-6-luna
 reasoning_effort: high
-max_tokens: 32000
+max_tokens: 100000         # was 32000 until Dec 8 (pre-TEST): one DEV call hit it; ES2006 is 1.5x ES2010; provider max 128000
 model_kwargs: {}
 prompt: direct_v7          # final; v2 = midterm (ablation); v3-v4, v6 = DEV steps; v5 = model comparison
 seed: 0                    # sent to the API; reasoning models take no temperature, so runs vary a little
