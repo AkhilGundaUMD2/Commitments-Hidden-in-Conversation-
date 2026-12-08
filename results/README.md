@@ -7,6 +7,8 @@ it can be regenerated; nothing here is edited by hand. Raw system outputs stay i
 |---|---|---|---|
 | `agreement/` | Inter-annotator agreement on the frozen first pass (tag `first-pass`), plus the adjudication worksheets | `python -m src.agreement` | done |
 | `gold/` | Statistics of the adjudicated gold (`data/gold/gold.json`) for the paper's data section | `python -m src.build_gold` | done |
+| `match2_calibration/` | How `match2` (owner + action + object, no evidence) was set, on human data only; inter-annotator F1 under both matchers | `python -m src.calibrate_match2` | done |
+| `model_selection/` | Model choice and midterm-vs-final prompt ablation (C1), baseline on DEV, with measured cost | `python -m src.model_selection` | done |
 
 ## `agreement/`
 
@@ -42,3 +44,19 @@ deterministic (seed 0). `report.md` records whether the annotation files matched
 `gold.json` is built from `data/gold/adjudicated/` after the strict check in
 `python -m src.validate_gold`; the splits and the one excluded meeting are in `config.yaml`.
 Rebuilding gives the same output.
+
+## `match2_calibration/`
+
+`report.md` (chosen setting, grid, inter-annotator F1 under each matcher), `grid.csv`,
+`metrics.json`. The reference is the evidence-based pairing of the two first passes; no system
+output was used. Deterministic.
+
+## `model_selection/`
+
+`report.md` (generated: prompt development, model comparison, field results, prompt ablation,
+cost), `findings.md` (hand-written: error analysis per model, the answer to the ablation
+question, recommendation, caveats for the paper), `table.csv` (one row per run), `runs.json`
+(the run folders in `runs/` behind every number, each marked `development` or `comparison`;
+`python -m src.score <run>` recomputes them). Rebuild the report without API calls:
+`python -m src.model_selection --report`. LLM runs are not exactly repeatable, so the run
+folders are the record.

@@ -2,7 +2,10 @@
 
 ## Layout
 ```
-src/           pipeline code (load, prompt, model, parse, match, metrics, run)
+src/           pipeline code (load, prompt, model, parse, match, match2, metrics, run, score,
+               tracker)
+               plus gold tools (agreement, validate_gold, build_gold) and experiments
+               (calibrate_match2, model_selection)
 data/
   meetingbank/ transcripts.json (pipeline), transcripts_txt/ (annotators), legacy_plain.json
   ami/         same layout plus raw/ QMSum files and series.json
@@ -41,26 +44,57 @@ Gold: humans write `data/gold/adjudicated/`; `python -m src.validate_gold` check
 TEST meetings are listed under `splits` in `config.yaml`.
 
 ## Run
+Activate this project's venv first (`.venv\Scripts\activate`); another project's `python` will
+miss packages.
 ```
-python -m src.run --config config.yaml --mock   # smoke test; no API calls
-python -m src.run --config config.yaml          # real run on DEV (the default split)
-python -m src.run --config config.yaml --limit 2
-python -m src.run --config config.yaml --split test   # once, after the freeze
+python -m src.run --mock                          # smoke test; no API calls
+python -m src.run --preset luna-low               # baseline on DEV (default split)
+python -m src.run --preset luna-low --docs ES2010 # only some documents
+python -m src.run --preset gpt-4o-mini --prompt direct_v2 --corpus meetingbank
+python -m src.run --preset luna-low --max-cost 0.20   # stop once the run costs more than $0.20
+python -m src.run --preset luna-low --system summarize   # summarize-then-extract
+python -m src.run --preset luna-low --system tracker     # structured incremental tracker
+python -m src.run --preset luna-low --split test  # once, after the freeze
+python -m src.score runs/<run>                    # re-score a run (no API calls)
 ```
-Mock mode with the bundled sample transcript: set `transcripts_path: data/sample_transcripts.json`.
+**Systems** (all share the label definitions of the final prompt):
+- `direct` (default): one call per document returns the records.
+- `summarize`: a free-form summary per meeting, then the extraction prompt on the summaries only.
+  Its evidence quotes the summary, so `match2` is the fair matcher for it.
+- `tracker`: reads the transcript a window of lines at a time (`tracker_window_words`, default
+  400) with the current records; the model proposes operations (create, revise, complete, cancel,
+  mark_uncertain), code validates them (schema, evidence in the new lines, target exists, real
+  change) and stores every version in SQLite (`<run>/tracker/<doc>.sqlite`, with every
+  operation and the reason for each rejection).
 
-## Outputs (`runs/<model>_<timestamp>/`)
-- `metrics.json`: aggregate metrics
-- `per_meeting.json`: counts per meeting
-- `details.json`: every prediction, grounding score, match, and field result (use for error analysis)
-- `raw/`: raw model responses
-- `config.json`: config and prompt version used
+A **document** is one MeetingBank meeting or one whole AMI series (4 meetings), read in one go so
+revisions can cross meetings. Prompts (`src/prompt.py`): `direct_v5` (final), `direct_v2`
+(midterm, one meeting at a time), `direct_v3`/`direct_v4` (DEV development steps; see
+`results/model_selection/report.md`). Mock mode with the bundled sample transcript: set
+`transcripts_path: data/sample_transcripts.json`.
 
-## Metrics
-- Commitment precision / recall / F1 (one-to-one matching on evidence + action/object similarity)
-- Field accuracy on matched pairs: force, status, uncertainty (exact); action, object, condition, deadline (fuzzy); owner (set F1)
-- Unsupported rate: predictions whose evidence is not found in the transcript
-- Parse failures and invalid records
+## Outputs (`runs/<name>_<prompt>_<split>_<timestamp>/`)
+- `config.json`: settings, prompt version, OpenRouter prices at run time
+- `raw/`: raw model responses, one file per call
+- `predictions.json`: parsed records per document, parse failures, invalid records
+- `usage.json`: every API call with tokens, reasoning tokens, billed cost (USD) and seconds
+- `metrics.json`: all metrics, both matchers, overall and per corpus
+- `per_doc.json`: counts per document and meeting
+- `details.json`: every prediction, grounding score, pair and field result (error analysis)
+- `borderline_match2.csv`: `match2` pairs near the threshold, for the human check (H5)
+
+## Metrics (`src/score.py`)
+- Record precision / recall / F1, micro over meetings, with 95% bootstrap CIs over meetings, under
+  two matchers: `match` (evidence + action/object) and `match2` (owner + action + object, no
+  evidence; calibrated on human data in `results/match2_calibration/`)
+- Matched pairs: force, status, uncertainty (accuracy and Cohen's κ vs. gold); action, object,
+  deadline, condition (fuzzy); owner (token F1 and relaxed match); named-owner accuracy;
+  F1 of the `completed` and `revised` status classes; uncertainty-true F1
+- Revisions: link precision / recall / F1 and cross-meeting link recall
+- Unsupported rate (evidence not found in the transcript), parse failures, invalid records
+- Cost, tokens and time per run
 
 ## Changing models
-Edit `model` in `config.yaml`. Any LiteLLM model string works.
+Model settings live in `config.yaml`: either `model` (OpenRouter `openrouter/<id>`, called
+directly; any other LiteLLM model string also works) or a named preset under `model_presets`
+(`--preset`). The OpenRouter key goes in `.env` as `OPENROUTER_API_KEY`.

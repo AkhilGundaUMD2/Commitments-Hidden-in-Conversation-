@@ -1,10 +1,25 @@
 # Any LiteLLM model string works, e.g.
 #   gpt-4o-mini, anthropic/claude-sonnet-4-5, gemini/gemini-2.5-flash, ollama/llama3.1
 # Set the matching API key as an env var (OPENAI_API_KEY, ANTHROPIC_API_KEY, ...).
-model: gpt-4o-mini
+# OpenRouter models are written openrouter/<id> and called directly (src/model.py), which
+# records the billed cost and reasoning tokens of every call; key: OPENROUTER_API_KEY in .env.
+model: openrouter/openai/gpt-4o-mini
 temperature: 0
-max_tokens: 8000
+max_tokens: 16000
 model_kwargs: {}
+prompt: direct_v5          # final; direct_v2 = midterm prompt (ablation); v3, v4 = DEV development steps
+seed: 0                    # sent to the API; reasoning models take no temperature, so runs vary a little
+
+# Model settings for the model choice (C1). `python -m src.run --preset <name>` replaces the model
+# settings above with one of these. Reasoning effort: OpenRouter's `reasoning.effort`; reasoning
+# tokens count toward max_tokens and are billed as output.
+model_presets:
+  gpt-4o-mini:  {model: openrouter/openai/gpt-4o-mini, temperature: 0, max_tokens: 16000, seed: 0}
+  luna-low:     {model: openrouter/openai/gpt-6-luna, reasoning_effort: low, max_tokens: 32000, seed: 0}
+  luna-high:    {model: openrouter/openai/gpt-6-luna, reasoning_effort: high, max_tokens: 32000, seed: 0}
+  haiku-5.5:    {model: openrouter/anthropic/claude-haiku-5.5, reasoning_effort: medium, max_tokens: 32000}
+  terra-medium: {model: openrouter/openai/gpt-6.1-terra, reasoning_effort: medium, max_tokens: 32000, seed: 0}
+  sol-medium:   {model: openrouter/openai/gpt-6.2-sol, reasoning_effort: medium, max_tokens: 32000, seed: 0}
 
 gold_path: data/gold/gold.json
 
@@ -56,5 +71,9 @@ grounding_threshold: 90   # 0-100, evidence vs transcript
 match_threshold: 0.6      # 0-1, pred vs gold pair score
 evidence_weight: 0.6      # weight of evidence similarity in the pair score
 text_threshold: 80        # 0-100, field match for action/object/condition/deadline
+# match2 (owner + action + object, no evidence); calibrated on the annotators' first passes
+# before any system output was seen: results/match2_calibration/
+match2_threshold: 0.6
+match2_owner_weight: 0.2
 
 runs_dir: runs

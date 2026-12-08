@@ -35,18 +35,13 @@ from rapidfuzz import fuzz
 
 from .ami import clean
 from .match import grounding_score, match, norm
-from .metrics import owner_f1, text_match
+from .metrics import AMI_ROLES, TITLES, kappa, owner_cat, owner_core, owner_f1, owner_relaxed, text_match
 from .schema import Commitment
 
 ANNOTATORS = {"A": "annotator_a", "B": "annotator_b"}
 FORCES = ["suggestion", "intention", "conditional_promise", "firm_commitment"]
 STATUSES = ["proposed", "active", "revised", "completed", "cancelled", "uncertain"]
 OWNER_CATS = ["person_or_role", "ami_role", "team", "unknown"]
-AMI_ROLES = {"project manager", "marketing", "user interface", "industrial designer"}
-# Dropped before the relaxed owner comparison ("Councilmember Clark" == "Clark").
-TITLES = {"councilmember", "councilman", "councilwoman", "council", "member", "president",
-          "mr", "mrs", "ms", "dr", "chair", "chairman", "chairwoman", "vice", "mayor",
-          "commissioner", "madam", "the"}
 SWEEP = [0.5, 0.6, 0.7, 0.8]
 QMSUM_RAW = re.compile(r"\{\w+\}|\s[.,?!;:]")
 SPEAKER_LABEL = re.compile(r"Speaker \d+:|(Project Manager|Marketing|User Interface|Industrial Designer):")
@@ -157,33 +152,6 @@ def resolve(rec, by_key):
 
 # ---------------------------------------------------------------- comparing
 
-def owner_core(s):
-    toks = norm(s).split()
-    core = [t for t in toks if t not in TITLES]
-    return core or toks
-
-
-def owner_relaxed(a, b):
-    ca, cb = owner_core(a), owner_core(b)
-    if ca == cb:
-        return True
-    sa, sb = set(ca), set(cb)
-    if sa and sb and (sa <= sb or sb <= sa):
-        return True
-    return fuzz.ratio(" ".join(ca), " ".join(cb)) >= 90
-
-
-def owner_cat(s):
-    n = norm(s)
-    if n in ("", "unknown", "none", "null", "unclear"):
-        return "unknown"
-    if n in ("team", "we", "everyone", "all", "the team"):
-        return "team"
-    if n in AMI_ROLES:
-        return "ami_role"
-    return "person_or_role"
-
-
 def token_f1(a, b):
     ta, tb = Counter(norm(a).split()), Counter(norm(b).split())
     common = sum((ta & tb).values())
@@ -218,18 +186,6 @@ def compare(a, b, thr):
         "is_revision": (str(bool(a.revision_of)).lower(), str(bool(b.revision_of)).lower()),
         "evidence_token_f1": token_f1(a.evidence_text, b.evidence_text),
     }
-
-
-def kappa(pairs):
-    """Cohen's kappa for two raters. None if undefined (no pairs, or one label everywhere)."""
-    n = len(pairs)
-    if not n:
-        return None
-    a = Counter(x for x, _ in pairs)
-    b = Counter(y for _, y in pairs)
-    po = sum(x == y for x, y in pairs) / n
-    pe = sum(a[l] / n * b[l] / n for l in set(a) | set(b))
-    return None if pe >= 1 else (po - pe) / (1 - pe)
 
 
 def confusion(pairs, labels):

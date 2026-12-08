@@ -34,13 +34,15 @@ def extract_json_array(text):
     return data
 
 
-def parse_records(text, uid):
-    """Return (valid_records, invalid_items_with_errors)."""
+def parse_records(text, uid=None):
+    """Return (valid_records, invalid_items_with_errors). If uid is given it overrides the
+    record's own uid; otherwise the model's uid is kept (src.run checks it against the evidence)."""
     valid, invalid = [], []
     for item in extract_json_array(text):
         try:
             rec = Commitment.model_validate(item)
-            rec.uid = uid
+            if uid is not None:
+                rec.uid = uid
             valid.append(rec)
         except ValidationError as e:
             invalid.append({"item": item, "error": str(e)})

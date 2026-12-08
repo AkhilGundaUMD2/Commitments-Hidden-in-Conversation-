@@ -1,9 +1,29 @@
-"""Run the direct-prompting baseline end to end.
+"""Run the direct-prompting baseline on a split and score it.
 
-    python -m src.run --config config.yaml
-    python -m src.run --config config.yaml --mock      # no API calls
+    python -m src.run --mock                          # no API calls
+    python -m src.run --preset luna-low               # DEV (default split), model preset from config.yaml
+    python -m src.run --preset luna-low --docs ES2010 # only some documents
+    python -m src.run --preset gpt-4o-mini --prompt direct_v2 --corpus meetingbank
+    python -m src.run --preset luna-low --split test  # once, after the freeze
+
+A document is one MeetingBank meeting or one AMI series (src.load.documents). With prompt
+direct_v3 the model reads a whole document at once (meetings under "=== Meeting <ID> ==="
+headers), so it can link revisions across meetings. direct_v2 is the midterm prompt: it reads
+one meeting at a time, as at the midterm.
+
+Each prediction is put in the meeting where its evidence is found (the model's uid is kept if
+its evidence is found there too); predictions are then scored per meeting (src.score).
+
+Writes runs/<name>_<prompt>_<split>_<time>/:
+    config.json        settings used, prompt version, OpenRouter prices at run time
+    raw/               raw model responses, one file per call
+    predictions.json   parsed records per document, parse failures, invalid records
+    usage.json         every API call: tokens, reasoning tokens, cost (USD), seconds; credit
+                       before and after
+    + the scoring outputs of src.score (metrics.json, per_doc.json, details.json, ...)
 """
 import argparse
+import hashlib
 import json
 import logging
 import re
@@ -12,122 +32,186 @@ from pathlib import Path
 
 import yaml
 
-from .load import load_gold, load_transcripts, split_uids
-from .match import grounding_score, match, norm
-from .metrics import aggregate, score_pair
-from .model import get_model
+from .load import documents, load_gold, load_transcripts
+from .match import grounding_score, norm
+from .model import BudgetExceeded, get_model, openrouter_credit, openrouter_prices
 from .parse import ParseError, parse_records
-from .prompt import PROMPT_VERSION, RETRY_MESSAGE, build_messages
+from .prompt import (PROMPT_VERSION, PROMPTS, RETRY_MESSAGE, SUMMARY_VERSION, TRACKER_VERSION,
+                     build_messages, build_summary_messages, format_document)
+from .score import score_run, summary_lines
+from .tracker import run_doc_tracker
 
-log = logging.getLogger("baseline")
+log = logging.getLogger("run")
+
+MODEL_KEYS = ("model", "temperature", "reasoning_effort", "max_tokens", "seed", "model_kwargs")
 
 
-def run_one(uid, transcript, golds, model, cfg, raw_dir):
-    messages = build_messages(transcript)
-    text = model(uid, messages)
-    (raw_dir / f"{uid}.txt").write_text(text, encoding="utf-8")
-
-    parse_failed = False
+def call_and_parse(model, unit, messages, raw_dir):
+    text = model(unit, messages)
+    (raw_dir / f"{unit}.txt").write_text(text, encoding="utf-8")
     try:
-        preds, invalid = parse_records(text, uid)
+        return parse_records(text) + (False, False)
     except ParseError:
-        log.warning("%s: parse failed, retrying once", uid)
-        retry = messages + [{"role": "assistant", "content": text},
-                            {"role": "user", "content": RETRY_MESSAGE}]
-        text = model(uid, retry)
-        (raw_dir / f"{uid}.retry.txt").write_text(text, encoding="utf-8")
-        try:
-            preds, invalid = parse_records(text, uid)
-        except ParseError as e:
-            log.error("%s: parse failed after retry: %s", uid, e)
-            preds, invalid, parse_failed = [], [], True
+        log.warning("%s: parse failed, retrying once", unit)
+    retry = messages + [{"role": "assistant", "content": text}, {"role": "user", "content": RETRY_MESSAGE}]
+    text = model(f"{unit}.retry", retry)
+    (raw_dir / f"{unit}.retry.txt").write_text(text, encoding="utf-8")
+    try:
+        return parse_records(text) + (False, True)
+    except ParseError as e:
+        log.error("%s: parse failed after retry: %s", unit, e)
+        return [], [], True, True
 
-    t_norm = norm(transcript)
-    grounding = [min((grounding_score(e.text, t_norm) for e in p.evidence), default=0.0) for p in preds]
-    grounded = [s >= cfg.get("grounding_threshold", 90) for s in grounding]
 
-    pairs = match(preds, golds, cfg.get("match_threshold", 0.6), cfg.get("evidence_weight", 0.6))
-    pair_scores = [score_pair(preds[pi], golds[gi], cfg.get("text_threshold", 80)) for pi, gi, _ in pairs]
+def place(pred, uids, tnorm, thr):
+    """Put a prediction in the meeting where its evidence is found. Returns True if the
+    model's own uid was missing, invalid or contradicted by the evidence."""
+    if len(uids) == 1:
+        changed = pred.uid not in (None, uids[0])
+        pred.uid = uids[0]
+        return changed
+    score = {u: min((grounding_score(e.text, tnorm[u]) for e in pred.evidence), default=0.0) for u in uids}
+    if pred.uid in uids and score[pred.uid] >= thr:
+        return False
+    best = max(uids, key=lambda u: score[u])
+    new = best if score[best] >= thr else (pred.uid if pred.uid in uids else uids[0])
+    changed = new != pred.uid
+    pred.uid = new
+    return changed
 
-    detail = {
-        "uid": uid,
-        "predictions": [
-            {**p.model_dump(), "grounding_score": s, "grounded": g}
-            for p, s, g in zip(preds, grounding, grounded)
-        ],
-        "invalid_records": invalid,
-        "matches": [
-            {"pred_id": preds[pi].commitment_id, "gold_id": golds[gi].commitment_id,
-             "score": sc, "fields": fs}
-            for (pi, gi, sc), fs in zip(pairs, pair_scores)
-        ],
-        "unmatched_pred": [p.commitment_id for i, p in enumerate(preds) if i not in {pi for pi, _, _ in pairs}],
-        "unmatched_gold": [g.commitment_id for i, g in enumerate(golds) if i not in {gi for _, gi, _ in pairs}],
-    }
-    summary = {
-        "uid": uid,
-        "n_pred": len(preds),
-        "n_gold": len(golds),
-        "n_matched": len(pairs),
-        "n_ungrounded": sum(not g for g in grounded),
-        "n_invalid": len(invalid),
-        "parse_failed": parse_failed,
-        "pair_scores": pair_scores,
-    }
-    return summary, detail
+
+def run_doc_summarize(doc, transcripts, tnorm, model, cfg, raw_dir):
+    """Summarize-then-extract (C9): one free-form summary per meeting, then the extraction prompt
+    on the summaries alone (one call per document, so revisions can still cross meetings).
+    Evidence is quoted from the summaries, so most of it is not found in the transcript: the
+    unsupported rate and the evidence matcher understate this system; match2 is the fair one."""
+    summaries = []
+    for u in doc["uids"]:
+        s = model(f"{u}.summary", build_summary_messages(transcripts[u]))
+        (raw_dir / f"{u}.summary.txt").write_text(s, encoding="utf-8")
+        summaries.append((u, s))
+    text = format_document(summaries)
+    preds, invalid, failed, retried = call_and_parse(
+        model, doc["name"], build_messages(text, cfg["prompt"], source="summary"), raw_dir)
+    moved = sum(place(p, doc["uids"], tnorm, cfg.get("grounding_threshold", 90)) for p in preds)
+    info = [{"unit": doc["name"], "n_records": len(preds), "invalid": invalid, "parse_failed": failed,
+             "retried": retried, "summary_words": {u: len(s.split()) for u, s in summaries}}]
+    return {**doc, "units": info, "records": [p.model_dump() for p in preds], "uid_reassigned": moved}
+
+
+def run_doc(doc, transcripts, tnorm, model, cfg, raw_dir):
+    if cfg.get("system", "direct") == "summarize":
+        return run_doc_summarize(doc, transcripts, tnorm, model, cfg, raw_dir)
+    if cfg.get("system") == "tracker":
+        return run_doc_tracker(doc, transcripts, tnorm, model, cfg, raw_dir)
+    version = cfg["prompt"]
+    if version == "direct_v2":   # midterm prompt: one meeting at a time, plain transcript
+        units = [(u, [u], transcripts[u]) for u in doc["uids"]]
+    else:
+        units = [(doc["name"], doc["uids"], format_document([(u, transcripts[u]) for u in doc["uids"]]))]
+    records, info, moved = [], [], 0
+    for unit, uids, text in units:
+        preds, invalid, failed, retried = call_and_parse(model, unit, build_messages(text, version), raw_dir)
+        for p in preds:
+            moved += place(p, uids, tnorm, cfg.get("grounding_threshold", 90))
+            if len(units) > 1:   # per-meeting IDs restart at C001; keep them apart within the series
+                p.commitment_id = f"{unit}:{p.commitment_id}"
+                if p.revision_of:
+                    p.revision_of = f"{unit}:{p.revision_of}"
+        records += preds
+        info.append({"unit": unit, "n_records": len(preds), "invalid": invalid,
+                     "parse_failed": failed, "retried": retried})
+    return {**doc, "units": info, "records": [p.model_dump() for p in records], "uid_reassigned": moved}
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("--mock", action="store_true", help="use the mock model (no API calls)")
-    ap.add_argument("--limit", type=int, help="only run the first N meetings")
     ap.add_argument("--split", default="dev", choices=["dev", "test", "all"],
-                    help="meetings from config.yaml splits (default dev). Run test once, after the freeze")
+                    help="documents from config.yaml splits (default dev). Run test once, after the freeze")
+    ap.add_argument("--system", default="direct", choices=["direct", "summarize", "tracker"],
+                    help="direct prompting (default), summarize-then-extract, or the incremental tracker")
+    ap.add_argument("--preset", help="model settings from config.yaml model_presets")
+    ap.add_argument("--prompt", choices=sorted(PROMPTS), help=f"prompt version (default: config, else {PROMPT_VERSION})")
+    ap.add_argument("--corpus", choices=["meetingbank", "ami"], help="only this corpus")
+    ap.add_argument("--docs", nargs="+", help="only these documents (meeting IDs / AMI series)")
+    ap.add_argument("--limit", type=int, help="only the first N documents")
+    ap.add_argument("--max-cost", type=float, help="stop once this run has cost more than this (USD)")
+    ap.add_argument("--name", help="run name (default: preset or model)")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
-    cfg = yaml.safe_load(Path(args.config).read_text())
-    if args.mock:
-        cfg["mock"] = True
+    cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    if args.preset:
+        preset = cfg["model_presets"][args.preset]
+        cfg.update({k: None for k in MODEL_KEYS if k != "model_kwargs"} | {"model_kwargs": {}} | preset)
+    cfg["mock"] = bool(args.mock)
+    cfg["prompt"] = args.prompt or cfg.get("prompt") or PROMPT_VERSION
+    cfg["system"] = args.system
+    if args.system != "direct" and cfg["prompt"] == "direct_v2":
+        ap.error("summarize-then-extract and the tracker use the final label definitions (direct_v3)")
+    if args.system == "summarize":
+        cfg["summary_prompt"] = SUMMARY_VERSION
+    if args.system == "tracker":
+        cfg["tracker_prompt"] = TRACKER_VERSION
+        cfg.setdefault("tracker_window_words", 400)
+        cfg.setdefault("tracker_context_words", 120)
+    cfg["split"] = args.split
+    # Fingerprint of the exact prompt text used, so every number can be tied to a prompt.
+    from . import prompt as P
+    parts = ([P.TRACKER_SYSTEM] if args.system == "tracker" else [json.dumps(PROMPTS[cfg["prompt"]])]) + \
+        ([P.SUMMARY_SYSTEM, P.SUMMARY_USER, P.SUMMARY_SOURCE_NOTE] if args.system == "summarize" else [])
+    cfg["prompt_sha256"] = hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()[:16]
+    if args.max_cost is not None:
+        cfg["max_cost"] = args.max_cost
+    cfg["name"] = args.name or ("mock" if args.mock else args.preset or re.sub(r"[^\w.-]", "_", cfg["model"]))
 
+    docs = documents(cfg, args.split)
+    if args.corpus:
+        docs = [d for d in docs if d["corpus"] == args.corpus]
+    if args.docs:
+        docs = [d for d in docs if d["name"] in args.docs]
+    docs = docs[: args.limit] if args.limit else docs
+    uids = [u for d in docs for u in d["uids"]]
     gold = load_gold(cfg["gold_path"])
-    if cfg.get("splits"):
-        # Every meeting of the split counts, with or without gold records, so false positives
-        # are measured.
-        uids = split_uids(cfg, args.split)
-        gold = {u: v for u, v in gold.items() if u in set(uids)}
-        cfg["split"] = args.split
-    else:
-        # Configs without splits (midterm runs): gold meetings plus the extra `uids`.
-        uids = sorted(set(cfg.get("uids") or []) | gold.keys())
-    uids = uids[: args.limit] if args.limit else uids
     transcripts = load_transcripts(uids, cfg)
-    model = get_model(cfg, gold)
+    tnorm = {u: norm(t) for u, t in transcripts.items()}
+    model = get_model(cfg, {u: gold.get(u, []) for u in uids})
 
-    name = "mock" if cfg.get("mock") else re.sub(r"[^\w.-]", "_", cfg["model"])
-    tag = f"{name}_{cfg['split']}" if cfg.get("split") else name
-    out_dir = Path(cfg.get("runs_dir", "runs")) / f"{tag}_{time.strftime('%Y%m%d_%H%M%S')}"
+    # Folder: <name>_<prompt>_<split>_<time>; summarize-then-extract adds "summarize_" (its prompt
+    # is the extraction prompt), the tracker's prompt name already says "tracker".
+    system = "summarize_" if args.system == "summarize" else ""
+    if args.system == "tracker":
+        cfg["prompt"] = TRACKER_VERSION
+    out_dir = Path(cfg.get("runs_dir", "runs")) / f"{cfg['name']}_{system}{cfg['prompt']}_{args.split}_{time.strftime('%Y%m%d_%H%M%S')}"
     raw_dir = out_dir / "raw"
     raw_dir.mkdir(parents=True)
-    (out_dir / "config.json").write_text(json.dumps({**cfg, "prompt_version": PROMPT_VERSION}, indent=2))
+    openrouter = not args.mock and cfg["model"].startswith("openrouter/")
+    cfg["prices"] = openrouter_prices(cfg["model"].removeprefix("openrouter/")) if openrouter else None
+    (out_dir / "config.json").write_text(json.dumps(cfg, indent=2), encoding="utf-8")
+    usage = {"credit_before": openrouter_credit() if openrouter else None}
 
-    summaries, details = [], []
-    for uid in uids:
-        log.info("running %s", uid)
-        s, d = run_one(uid, transcripts[uid], gold.get(uid, []), model, cfg, raw_dir)
-        summaries.append(s)
-        details.append(d)
-
-    metrics = aggregate(summaries)
-    (out_dir / "details.json").write_text(json.dumps(details, indent=2))
-    (out_dir / "per_meeting.json").write_text(json.dumps(
-        [{k: v for k, v in s.items() if k != "pair_scores"} for s in summaries], indent=2))
-    (out_dir / "metrics.json").write_text(json.dumps(metrics, indent=2))
-
-    print(f"\nResults written to {out_dir}\n")
-    for k, v in metrics.items():
-        print(f"  {k:24s} {v:.3f}" if isinstance(v, float) else f"  {k:24s} {v}")
+    results, stopped = [], None
+    for doc in docs:
+        log.info("running %s (%d meetings)", doc["name"], len(doc["uids"]))
+        try:
+            results.append(run_doc(doc, transcripts, tnorm, model, cfg, raw_dir))
+        except BudgetExceeded as e:
+            stopped = str(e)
+            log.error("stopping: %s", e)
+            break
+    usage |= {"calls": model.calls, "credit_after": openrouter_credit() if openrouter else None,
+              "stopped": stopped}
+    (out_dir / "usage.json").write_text(json.dumps(usage, indent=2), encoding="utf-8")
+    (out_dir / "predictions.json").write_text(json.dumps(
+        {"prompt": cfg["prompt"], "complete": stopped is None, "documents": results}, indent=2), encoding="utf-8")
+    if not results:
+        print(f"Nothing to score ({stopped}). Run folder: {out_dir}")
+        return
+    metrics = score_run(out_dir)
+    print(f"\nResults written to {out_dir}" + (f"  (INCOMPLETE: {stopped})" if stopped else ""))
+    print("\n".join(summary_lines(metrics)))
 
 
 if __name__ == "__main__":
