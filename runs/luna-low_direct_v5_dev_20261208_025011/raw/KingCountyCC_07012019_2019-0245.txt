@@ -1,0 +1,358 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council Chair",
+    "action": "bring",
+    "object": "strategy to the full committee",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "on July 15th",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "make sure it's reflected in the strategy that I would intend to bring to full council, to the full committee on July 15th"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "evaluate",
+    "object": "the program",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "over its 15 years",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we should evaluate the program as it proceeds over its 15 years"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "identify",
+    "object": "specific strategies with dollar amounts in the legislation",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "agreement can be reached"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we shouldn't be afraid to identify specific strategies with dollar amounts in this legislation"
+      },
+      {
+        "source": "transcript",
+        "text": "If we can reach agreement on that, that's one interest."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "firm commitments in the legislation about the population served",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like to see some firm commitments in the legislation not worked out later by stakeholders, but what our expectations are about the population serve"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "limit",
+    "object": "administrative costs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see admin costs no more than 5%"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set aside",
+    "object": "funding for technical assistance for smaller organizations",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see 1% set aside for technical assistance for smaller organizations with less experience to assistance in applying and navigating the system."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "create",
+    "object": "a carve out for King County facilities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see us have a specific carve out for our own facilities in King County."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "a direct allocation for young people in King County's custody",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to make sure that we provide support"
+      },
+      {
+        "source": "transcript",
+        "text": "I'd like to see those young people that are in King County's custody get a direct allocation in some way, shape or form."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "support for home-based child care providers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to make sure that we have some mechanism to provide support for those providers, whether it's through a grant program or something like that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "unknown",
+    "action": "reflect",
+    "object": "the study in the proposal",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "when it comes",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think that we should see that study reflected in our proposal when when it comes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "unknown",
+    "action": "focus",
+    "object": "priority populations at every level of education",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it's important that the priority populations be the focus of every level of education."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set",
+    "object": "an evaluation period for the programs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "between now and the end of that time period",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "It's important that we set an evaluation period."
+      },
+      {
+        "source": "transcript",
+        "text": "we set a time as if it's a levy, that we're going to evaluate the programs we're investing in between now and the end of that time period."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "a decision on how the money is distributed",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think we should be the ones making the decision on how the money is distributed to go out."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "evaluation funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we might have a little evaluation money in here and that might be something we can do."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "foster care kids a huge priority",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I think we really need to do something with our foster care kids and to make them a huge priority."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set",
+    "object": "targeted criteria for money in each education category",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it's absolutely imperative that we have targeted criteria for money that's at 0 to 5 K-12 and post-secondary if we end up having funds in all three"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "a percentage of funding for endowments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to suggest to my colleagues that we really look at having some some percentage of what we do go into creating endowments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

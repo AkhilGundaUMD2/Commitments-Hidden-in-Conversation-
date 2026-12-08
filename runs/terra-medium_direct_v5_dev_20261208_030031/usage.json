@@ -1,0 +1,99 @@
+{
+  "credit_before": {
+    "usage": 0.11429238,
+    "limit": 100,
+    "limit_remaining": 99.88570762
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5042,
+      "completion_tokens": 948,
+      "reasoning_tokens": 491,
+      "cost": 0.01104175,
+      "seconds": 18.6,
+      "generation_id": "gen-1796716834-DEaELU8nwmvfa2KPQvm5"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2386,
+      "completion_tokens": 349,
+      "reasoning_tokens": 104,
+      "cost": 0.00247915,
+      "seconds": 6.9,
+      "generation_id": "gen-1796716852-UakyChGtYeBa2YpS1d7c"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3454,
+      "completion_tokens": 1680,
+      "reasoning_tokens": 516,
+      "cost": 0.01046915,
+      "seconds": 24.9,
+      "generation_id": "gen-1796716859-bINbWaVAI9LeeibzaWpI"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 8079,
+      "completion_tokens": 3587,
+      "reasoning_tokens": 278,
+      "cost": 0.0257854,
+      "seconds": 46.2,
+      "generation_id": "gen-1796716884-h7Eqr1wTo1snNkJtMC0F"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5094,
+      "completion_tokens": 2786,
+      "reasoning_tokens": 942,
+      "cost": 0.01804915,
+      "seconds": 42.3,
+      "generation_id": "gen-1796716930-mL2TbkBiqIycsS2BZ4x0"
+    },
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 23819,
+      "completion_tokens": 10852,
+      "reasoning_tokens": 271,
+      "cost": 0.0817854,
+      "seconds": 131.9,
+      "generation_id": "gen-1796716973-4MdwASXtKSJzJXixca9N"
+    },
+    {
+      "uid": "ES2010.retry",
+      "model": "openai/gpt-6.1-terra",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 34428,
+      "completion_tokens": 7516,
+      "reasoning_tokens": 30,
+      "cost": 0.05203505,
+      "seconds": 89.9,
+      "generation_id": "gen-1796717105-Sxdzp4Ls2qlR3Uz0Y70k"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.266419795,
+    "limit": 100,
+    "limit_remaining": 99.733580205
+  },
+  "stopped": null
+}

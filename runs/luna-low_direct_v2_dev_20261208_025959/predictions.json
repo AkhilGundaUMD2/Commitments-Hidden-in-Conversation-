@@ -1,0 +1,339 @@
+{
+  "prompt": "direct_v2",
+  "complete": true,
+  "documents": [
+    {
+      "name": "DenverCityCouncil_06192017_17-0498",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_06192017_17-0498"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_06192017_17-0498",
+          "n_records": 2,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_06192017_17-0498",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Councilman Cashman",
+          "action": "support",
+          "object": "Council Bill 498",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So I look forward to supporting this."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_06192017_17-0498",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Speaker 2",
+          "action": "support",
+          "object": "Council Bill 498",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "This is this is a project I'll be supporting"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_07082019_19-0296",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_07082019_19-0296"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_07082019_19-0296",
+          "n_records": 1,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_07082019_19-0296",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "provide",
+          "object": "periodic project updates to council",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "There is just one related to at some point asking council to have project updates on where we're at in the scope of the project."
+            },
+            {
+              "source": "transcript",
+              "text": "I think having those periodic updates to council is going to be important"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": true
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_11302015_15-0868",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_11302015_15-0868"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_11302015_15-0868",
+          "n_records": 4,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_11302015_15-0868",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Speaker 4",
+          "action": "send",
+          "object": "appraisal",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Can you send that one? Absolutely."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_11302015_15-0868",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Speaker 4",
+          "action": "provide",
+          "object": "draft",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "shortly",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we've been working on the draft, so there should be something coming to you shortly."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_11302015_15-0868",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Speaker 4",
+          "action": "follow up and make sure is corrected",
+          "object": "the wording for final",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for final",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So I'll follow up and make sure that that is corrected for final."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_11302015_15-0868",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Speaker 4",
+          "action": "get",
+          "object": "the original sunset date",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I can get that for you as well."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "KingCountyCC_07012019_2019-0245",
+      "corpus": "meetingbank",
+      "uids": [
+        "KingCountyCC_07012019_2019-0245"
+      ],
+      "units": [
+        {
+          "unit": "KingCountyCC_07012019_2019-0245",
+          "n_records": 4,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "KingCountyCC_07012019_2019-0245",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Speaker 0",
+          "action": "bring",
+          "object": "strategy",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "July 15th",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the strategy that I would intend to bring to full council, to the full committee on July 15th"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07012019_2019-0245",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Speaker 0 and Speaker 3",
+          "action": "work",
+          "object": "how to ensure investments support the identified vulnerable populations",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "between now and the next meeting",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I would like to work with you if you have any thoughts to share them. Now, we're on or between now and the next meeting about how we can best do that."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07012019_2019-0245",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Speaker 3 and colleagues",
+          "action": "work",
+          "object": "support for home-based child care providers",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I look forward to work with everyone on that."
+            },
+            {
+              "source": "transcript",
+              "text": "I'd like to make sure that we have some mechanism to provide support for those providers, whether it's through a grant program or something like that."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": true
+        },
+        {
+          "uid": "KingCountyCC_07012019_2019-0245",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Speaker 1",
+          "action": "look at",
+          "object": "creating endowments in all three educational buckets",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'd like to suggest to my colleagues that we really look at having some some percentage of what we do go into creating endowments"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "LongBeachCC_05172022_22-0515",
+      "corpus": "meetingbank",
+      "uids": [
+        "LongBeachCC_05172022_22-0515"
+      ],
+      "units": [
+        {
+          "unit": "LongBeachCC_05172022_22-0515",
+          "n_records": 0,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [],
+      "uid_reassigned": 0
+    }
+  ]
+}

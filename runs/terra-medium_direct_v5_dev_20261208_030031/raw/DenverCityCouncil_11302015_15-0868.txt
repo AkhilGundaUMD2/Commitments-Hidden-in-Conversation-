@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "send",
+    "object": "copy of the appraisal",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I didn't get an actual copy of the appraisal. Can you send that one? Absolutely. Thank you."
+      },
+      {
+        "source": "transcript",
+        "text": "So, Lisa, my question for you is"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "city staff",
+    "action": "provide",
+    "object": "draft concerning the city's plan for disposing of city assets",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there have been conversations about what the city's master plan is for disposing of city assets."
+      },
+      {
+        "source": "transcript",
+        "text": "we've been working on the draft, so there should be something coming to you shortly."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "follow up and ensure correction",
+    "object": "wording identifying the property as adjacent to 14, 16",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for final",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I did think it was going to be reworded to say adjacent to 14, 16."
+      },
+      {
+        "source": "transcript",
+        "text": "So I'll follow up and make sure that that is corrected for final."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "investigate",
+    "object": "what is needed to correct the wording, including whether an amendment is required",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I don't know if we need to do an amendment on that since it's been introduced. Does that require an amendment, Mr. Attorney?"
+      },
+      {
+        "source": "transcript",
+        "text": "It sounds like it might require a little more investigation just to see what needs to be done"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "city staff",
+    "action": "transfer",
+    "object": "property based on its legal description, not an address",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we will transfer the property based on the legal description, not an address."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "find and provide",
+    "object": "original sunset date of RBI's purchase option",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And when did that sunset originally."
+      },
+      {
+        "source": "transcript",
+        "text": "Honestly, I would need to go back and look at the document. I don't remember, but I can get that for you as well."
+      },
+      {
+        "source": "transcript",
+        "text": "All right. Thank you."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

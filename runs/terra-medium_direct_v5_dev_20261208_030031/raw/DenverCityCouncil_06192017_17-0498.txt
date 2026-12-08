@@ -1,0 +1,58 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council",
+    "action": "rezone",
+    "object": "300 to 306 North L.A. Street",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is a request to rezone 300 to 306 North L.A. Street"
+      },
+      {
+        "source": "transcript",
+        "text": "The reason I'd like to change the zoning is the zip pin process is quite onerous, time consuming."
+      },
+      {
+        "source": "transcript",
+        "text": "I thank you all for the consideration and I respectfully request your approval"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Council",
+    "action": "rezone",
+    "object": "300 to 306 North L.A. Street",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the public hearing for council bill 498 is open. May we have a staff report."
+      },
+      {
+        "source": "transcript",
+        "text": "This is a request to rezone 300 to 306 North L.A. Street"
+      },
+      {
+        "source": "transcript",
+        "text": "12 Eyes Council Bill 498 has passed."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  }
+]

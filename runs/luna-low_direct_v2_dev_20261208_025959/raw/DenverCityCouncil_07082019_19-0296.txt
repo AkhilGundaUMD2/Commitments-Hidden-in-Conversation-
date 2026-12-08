@@ -1,0 +1,25 @@
+[
+  {
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "periodic project updates to council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "There is just one related to at some point asking council to have project updates on where we're at in the scope of the project."
+      },
+      {
+        "source": "transcript",
+        "text": "I think having those periodic updates to council is going to be important"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

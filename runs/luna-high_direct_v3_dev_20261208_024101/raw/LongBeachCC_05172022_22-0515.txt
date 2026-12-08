@@ -1,0 +1,94 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City Council",
+    "action": "reduce",
+    "object": "buffer around dispensaries",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "My facility now is in your district, District six, and I'm looking to operate a dispensary, but there's a 200 gap within the buffer of other dispensaries. And so I would like that buffer to be set down so that equity applicants can have an opportunity to participate within this industry."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "City Council",
+    "action": "dismiss",
+    "object": "Emily Armstrong from her position",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "immediately",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Emily Armstrong is trying to strong arm us manipulators, tie us with these invisible chains."
+      },
+      {
+        "source": "transcript",
+        "text": "I want to recommend that you immediately dismiss her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Jillian Xavier",
+    "action": "have conducted",
+    "object": "an investigation of Emily Armstrong",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm Jillian Xavier."
+      },
+      {
+        "source": "transcript",
+        "text": "I'll have an investigation done on her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "City Council",
+    "action": "provide",
+    "object": "additional points in the scoring system for the eight social equity dispensaries for individuals with ten or more years of residency",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "the ordinance does not reflect the ten year residency requirement"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

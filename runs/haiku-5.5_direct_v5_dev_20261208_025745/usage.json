@@ -1,0 +1,87 @@
+{
+  "credit_before": {
+    "usage": 0.07687727,
+    "limit": 100,
+    "limit_remaining": 99.92312273
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Claude Platform on AWS",
+      "finish_reason": "stop",
+      "prompt_tokens": 7542,
+      "completion_tokens": 560,
+      "reasoning_tokens": 556,
+      "cost": 0.0010342,
+      "seconds": 4.4,
+      "generation_id": "gen-1796716668-mdpQWEI6J0py8YL41a5L"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Claude Platform on AWS",
+      "finish_reason": "stop",
+      "prompt_tokens": 3461,
+      "completion_tokens": 756,
+      "reasoning_tokens": 476,
+      "cost": 0.0007241,
+      "seconds": 3.4,
+      "generation_id": "gen-1796716672-9ygGmscFkZtsLgkyekY6"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Anthropic",
+      "finish_reason": "stop",
+      "prompt_tokens": 5080,
+      "completion_tokens": 2046,
+      "reasoning_tokens": 958,
+      "cost": 0.001531,
+      "seconds": 8.0,
+      "generation_id": "gen-1796716675-3fSmfdu6SIUd0hzb0xwt"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Claude Platform on AWS",
+      "finish_reason": "stop",
+      "prompt_tokens": 11267,
+      "completion_tokens": 6720,
+      "reasoning_tokens": 4188,
+      "cost": 0.0044867,
+      "seconds": 24.1,
+      "generation_id": "gen-1796716683-EpjkJUTapHFJINwycN7P"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Claude Platform on AWS",
+      "finish_reason": "stop",
+      "prompt_tokens": 7389,
+      "completion_tokens": 3904,
+      "reasoning_tokens": 2283,
+      "cost": 0.0026909,
+      "seconds": 15.7,
+      "generation_id": "gen-1796716708-I6xkiyHDJHM7m1eQ4Xn1"
+    },
+    {
+      "uid": "ES2010",
+      "model": "anthropic/claude-haiku-5.5",
+      "provider": "Claude Platform on AWS",
+      "finish_reason": "stop",
+      "prompt_tokens": 38324,
+      "completion_tokens": 12116,
+      "reasoning_tokens": 6845,
+      "cost": 0.0098904,
+      "seconds": 45.3,
+      "generation_id": "gen-1796716723-YDhwGQEHggJKSWo1PgLP"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.095547175,
+    "limit": 100,
+    "limit_remaining": 99.904452825
+  },
+  "stopped": null
+}

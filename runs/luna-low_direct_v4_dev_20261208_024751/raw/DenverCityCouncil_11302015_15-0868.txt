@@ -1,0 +1,90 @@
+[
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "provide",
+    "object": "draft of the process for disposing of city assets",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there should be something coming to you shortly"
+      },
+      {
+        "source": "transcript",
+        "text": "we've been working on the draft"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "make sure",
+    "object": "the wording is corrected for final",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for final",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'll follow up and make sure that that is corrected for final."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "send",
+    "object": "appraisal",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Can you send that one?"
+      },
+      {
+        "source": "transcript",
+        "text": "Absolutely."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "get",
+    "object": "the date the option originally sunset",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can get that for you as well."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,204 @@
+```json
+[
+    {
+        "uid": "ES2010a",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "think about",
+        "object": "the working design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Okay. And U_I_D_, the technical fun functions design, making sure it does everything that we need the remote to do, the functionality of it, operating all those different things."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010a",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "the user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "the marketing person, that's Courtney, is going to do the user requirements specification."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "send",
+        "object": "specific instructions",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": "shortly",
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "you're gonna get more specific instructions emailed to you in just a little while."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "present",
+        "object": "the function of a remote control",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Um well, the function of a remote control, as what uh we've been informed, is basically to send messages to the television set."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C005",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "address",
+        "object": "the issue",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "I can address some of that issue, I think, with uh my presentation."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C006",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "consider",
+        "object": "the questions",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "And then lastly, we're going to determine its working design, how exactly will it perform its functions."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010c",
+        "commitment_id": "C007",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "create",
+        "object": "a prototype using modelling clay",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C008",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "discuss",
+        "object": "the evaluation criteria",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Now we're gonna discuss the evaluation criteria, and that's with Courtney."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C009",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "evaluate",
+        "object": "the product",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Then we're going to evaluate the product and I think the whole production process."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C010",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "complete",
+        "object": "the final questionnaire and meeting summary",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Now we're gonna complete the final questionnaire and meeting summary."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    }
+]
+```

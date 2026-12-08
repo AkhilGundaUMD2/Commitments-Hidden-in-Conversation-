@@ -1,0 +1,87 @@
+{
+  "credit_before": {
+    "usage": 0.266419795,
+    "limit": 100,
+    "limit_remaining": 99.733580205
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5042,
+      "completion_tokens": 1076,
+      "reasoning_tokens": 224,
+      "cost": 0.0233635,
+      "seconds": 12.8,
+      "generation_id": "gen-1796717205-U6hNmHSpniCMOPJas4ma"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2386,
+      "completion_tokens": 249,
+      "reasoning_tokens": 0,
+      "cost": 0.0039583,
+      "seconds": 3.6,
+      "generation_id": "gen-1796717217-0HjEQuAjLnbk4Y6LWCEk"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3454,
+      "completion_tokens": 1922,
+      "reasoning_tokens": 383,
+      "cost": 0.0233583,
+      "seconds": 22.1,
+      "generation_id": "gen-1796717221-2PWmRqPLzpLvZSnxBPsY"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 8079,
+      "completion_tokens": 6498,
+      "reasoning_tokens": 169,
+      "cost": 0.0806808,
+      "seconds": 72.4,
+      "generation_id": "gen-1796717243-yWcmlvIAhzS8g3NLThwU"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5094,
+      "completion_tokens": 3484,
+      "reasoning_tokens": 707,
+      "cost": 0.0430783,
+      "seconds": 39.4,
+      "generation_id": "gen-1796717316-EyGKzmGEOVJunyspTfhy"
+    },
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6.2-sol",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 23819,
+      "completion_tokens": 19137,
+      "reasoning_tokens": 94,
+      "cost": 0.2464208,
+      "seconds": 211.7,
+      "generation_id": "gen-1796717355-200LnjDgo7qUFxcRZQen"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.492894045,
+    "limit": 100,
+    "limit_remaining": 99.507105955
+  },
+  "stopped": null
+}

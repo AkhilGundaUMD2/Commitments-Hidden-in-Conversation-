@@ -1,0 +1,326 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City Council",
+    "action": "authorize",
+    "object": "the City Manager to establish a citywide request for proposals for cannabis social equity retail storefront business licenses",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adopt a resolution authorizing the City Manager to establish a request for proposals for cannabis retail storefront business licenses for the cannabis social equity program citywide."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "City Manager",
+    "action": "establish",
+    "object": "a citywide request for proposals for cannabis retail storefront business licenses for the cannabis social equity program",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "authorizing the City Manager to establish a request for proposals for cannabis retail storefront business licenses for the cannabis social equity program citywide."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "audit",
+    "object": "all funding designated or intended to assist Black social equity entrepreneurs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Again, we are requesting a full audit towards every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs in moving this process forward."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prepare",
+    "object": "a detailed report on how the $3 million in pending social equity funds is planned to be spent",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Also, we want a fully drawn out report of how those funds, the $3 million in the pipeline for social equity planning on being expended"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "James Mark",
+    "action": "continue supporting",
+    "object": "the effort to secure social equity through financing, legal counsel, outside experts, and other resources",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "My name is James Mark."
+      },
+      {
+        "source": "transcript",
+        "text": "I remain fully engaged and will continue to support to finances with the attainment of legal council, outside social equity experts, resources, the foremost power of influence and every effort to receive just that equity"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "City Council",
+    "action": "dismiss",
+    "object": "Emily Armstrong from her position",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "immediately",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "along with the dismissal of Emily Armstrong from their position"
+      },
+      {
+        "source": "transcript",
+        "text": "So I do back what James and Mark's ask and removing Emily from her position now"
+      },
+      {
+        "source": "transcript",
+        "text": "I want to recommend that you immediately dismiss her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Marian Burrell",
+    "action": "operate",
+    "object": "a dispensary at the facility in District six",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "My name is Marian Burrell and I am a social equity applicant within this program."
+      },
+      {
+        "source": "transcript",
+        "text": "My facility now is in your district, District six, and I'm looking to operate a dispensary"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "City Council",
+    "action": "reduce",
+    "object": "the distance buffer from other dispensaries for equity applicants' locations",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there's a 200 gap within the buffer of other dispensaries. And so I would like that buffer to be set down"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "City Council",
+    "action": "include",
+    "object": "social equity entrepreneurs in future discussions and decisions about social equity",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "Going forward",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "LBC stands for a land based social equity entrepreneur."
+      },
+      {
+        "source": "transcript",
+        "text": "Going forward. Anything happening with social equity? We want to be at the table. You have to have us here."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Jillian Xavier",
+    "action": "arrange",
+    "object": "an investigation of Emily Armstrong",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm Jillian Xavier."
+      },
+      {
+        "source": "transcript",
+        "text": "Emily Armstrong is trying to strong arm us manipulators, tie us with these invisible chains."
+      },
+      {
+        "source": "transcript",
+        "text": "I'll have an investigation done on her"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "City Council",
+    "action": "appoint",
+    "object": "a replacement for Emily Armstrong who understands and empathizes with the affected community",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "You need to bring somebody that look like me. Look like you. You know, indigenous person, a Latina. Valencia. Anybody besides somebody that has no empathy for us."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "City Council",
+    "action": "set",
+    "object": "a ten-year residency requirement for cannabis social equity applicants",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Ten years of residency is a better indicator of who has actually lived in disproportionate areas in the city of Long Beach."
+      },
+      {
+        "source": "transcript",
+        "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "unknown",
+    "action": "award",
+    "object": "additional points in the scoring system for the eight social equity dispensaries to applicants who have lived in disproportionately affected areas for ten years or more",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "the ordinance does not include a ten-year residency requirement"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Ten years of residency is a better indicator of who has actually lived in disproportionate areas in the city of Long Beach."
+      },
+      {
+        "source": "transcript",
+        "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "City Council",
+    "action": "authorize",
+    "object": "the City Manager to establish a citywide request for proposals for cannabis social equity retail storefront business licenses",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adopt a resolution authorizing the City Manager to establish a request for proposals for cannabis retail storefront business licenses for the cannabis social equity program citywide."
+      },
+      {
+        "source": "transcript",
+        "text": "Motion is carried."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "conduct",
+    "object": "a full audit of every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we are requesting a full audit towards every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs in moving this process forward."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prepare",
+    "object": "a fully drawn out report of how the $3 million in the pipeline for social equity planning is being expended",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Also, we want a fully drawn out report of how those funds, the $3 million in the pipeline for social equity planning on being expended"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "lower",
+    "object": "the buffer between dispensaries",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like that buffer to be set down so that Equity Applicants can have an opportunity to participate within this industry."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "dismiss",
+    "object": "Emily Armstrong from her position",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "immediately",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I want to recommend that you immediately dismiss her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Jillian Xavier",
+    "action": "have done",
+    "object": "an investigation of Emily Armstrong",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'll have an investigation done on her"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "require",
+    "object": "ten years of residency for social equity applicant eligibility",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Ten years of residency is a better indicator of who has actually lived in disproportionate areas in the city of Long Beach."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "additional points in the scoring system for the eight social equity dispensaries to individuals who have lived in these areas for ten years or more",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "the ordinance does not reflect the ten year residency requirement"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

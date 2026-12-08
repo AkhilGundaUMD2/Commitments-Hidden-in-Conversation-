@@ -1,0 +1,151 @@
+[
+  {
+    "document": "DenverCityCouncil_07082019_19-0296",
+    "corpus": "meetingbank",
+    "predictions": [
+      {
+        "uid": "DenverCityCouncil_07082019_19-0296",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "unknown",
+        "action": "provide",
+        "object": "periodic project updates to council on project scope, progress, and funding",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "at some point",
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "at some point asking council to have project updates on where we're at in the scope of the project. How far along are they and where are we with funding? Have we added new dollars? Have we used only the dollars that were built within those projects on plot to Park Hill and on the National Western Center? I think having those periodic updates to council is going to be important"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "DenverCityCouncil_07082019_19-0296",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "unknown",
+        "action": "give",
+        "object": "periodic updates on scope and funding to council",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "There is just one related to at some point asking council to have project updates on where we're at in the scope of the project."
+          },
+          {
+            "source": "transcript",
+            "text": "How far along are they and where are we with funding?"
+          },
+          {
+            "source": "transcript",
+            "text": "Have we added new dollars?"
+          },
+          {
+            "source": "transcript",
+            "text": "I think having those periodic updates to council is going to be important to just track how we're doing with them"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      }
+    ],
+    "match": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C001 v1",
+          "score": 0.8489,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": false,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              false,
+              true
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C001 v1",
+          "score": 0.8604,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": false,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              false,
+              true
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,1765 @@
+[
+  {
+    "document": "DenverCityCouncil_06192017_17-0498",
+    "corpus": "meetingbank",
+    "predictions": [
+      {
+        "uid": "DenverCityCouncil_06192017_17-0498",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Councilman Cashman",
+        "action": "support",
+        "object": "Council Bill 498",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So I look forward to supporting this."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "DenverCityCouncil_06192017_17-0498",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Speaker 2",
+        "action": "support",
+        "object": "Council Bill 498",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "This is this is a project I'll be supporting"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "DenverCityCouncil_06192017_17-0498",
+        "commitment_id": "C057",
+        "version": 1,
+        "owner": "Council",
+        "action": "hold",
+        "object": "required public",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "Monday, June 26, 2017",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "On Monday, June 26, 2017, Council will hold a required public hearing on Council Bill 613"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      }
+    ],
+    "match": {
+      "pairs": [],
+      "unmatched_pred": [
+        "C001 v1",
+        "C002 v1"
+      ],
+      "unmatched_gold": [
+        "C057 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [],
+      "unmatched_pred": [
+        "C001 v1",
+        "C002 v1"
+      ],
+      "unmatched_gold": [
+        "C057 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "document": "DenverCityCouncil_07082019_19-0296",
+    "corpus": "meetingbank",
+    "predictions": [
+      {
+        "uid": "DenverCityCouncil_07082019_19-0296",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "unknown",
+        "action": "provide",
+        "object": "periodic project updates to council",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "There is just one related to at some point asking council to have project updates on where we're at in the scope of the project."
+          },
+          {
+            "source": "transcript",
+            "text": "I think having those periodic updates to council is going to be important"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "DenverCityCouncil_07082019_19-0296",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "unknown",
+        "action": "give",
+        "object": "periodic updates on scope and funding to council",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "There is just one related to at some point asking council to have project updates on where we're at in the scope of the project."
+          },
+          {
+            "source": "transcript",
+            "text": "How far along are they and where are we with funding?"
+          },
+          {
+            "source": "transcript",
+            "text": "Have we added new dollars?"
+          },
+          {
+            "source": "transcript",
+            "text": "I think having those periodic updates to council is going to be important to just track how we're doing with them"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      }
+    ],
+    "match": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C001 v1",
+          "score": 0.7982,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C001 v1",
+          "score": 0.7171,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              true,
+              true
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "document": "DenverCityCouncil_11302015_15-0868",
+    "corpus": "meetingbank",
+    "predictions": [
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Speaker 4",
+        "action": "send",
+        "object": "appraisal",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Can you send that one? Absolutely."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Speaker 4",
+        "action": "provide",
+        "object": "draft",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "shortly",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we've been working on the draft, so there should be something coming to you shortly."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Speaker 4",
+        "action": "follow up and make sure is corrected",
+        "object": "the wording for final",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "for final",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So I'll follow up and make sure that that is corrected for final."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "Speaker 4",
+        "action": "get",
+        "object": "the original sunset date",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I can get that for you as well."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C017",
+        "version": 1,
+        "owner": "Lisa",
+        "action": "send",
+        "object": "copy of the appraisal",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I didn't get an actual copy of the appraisal."
+          },
+          {
+            "source": "transcript",
+            "text": "Can you send that one? Absolutely."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C018",
+        "version": 1,
+        "owner": "Lisa",
+        "action": "deliver",
+        "object": "draft process for disposing of city assets",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "shortly",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "there is a process in place that's being put together right now"
+          },
+          {
+            "source": "transcript",
+            "text": "we've been working on the draft, so there should be something coming to you shortly"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C019",
+        "version": 1,
+        "owner": "Lisa",
+        "action": "correct",
+        "object": "wording",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "for final",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So I'll follow up and make sure that that is corrected for final."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C020",
+        "version": 1,
+        "owner": "unknown",
+        "action": "bring forward",
+        "object": "amendment",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next week",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we may have something on the floor for you to act on next week"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C021",
+        "version": 1,
+        "owner": "Lisa",
+        "action": "get",
+        "object": "original sunset date of RBI purchase option window",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And when did that sunset originally."
+          },
+          {
+            "source": "transcript",
+            "text": "I can get that for you as well."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "DenverCityCouncil_11302015_15-0868",
+        "commitment_id": "C005",
+        "version": 1,
+        "owner": "Lisa",
+        "action": "transfer",
+        "object": "property by legal description",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And like I said, so we will transfer the property based on the legal description, not an address."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      }
+    ],
+    "match": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C017 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C002 v1",
+          "gold": "C018 v1",
+          "score": 0.8222,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C003 v1",
+          "gold": "C019 v1",
+          "score": 0.8545,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": false,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              true
+            ]
+          }
+        },
+        {
+          "pred": "C004 v1",
+          "gold": "C021 v1",
+          "score": 0.9692,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [
+        "C020 v1",
+        "C005 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C017 v1",
+          "score": 0.8,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C004 v1",
+          "gold": "C021 v1",
+          "score": 0.7385,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [
+        "C002 v1",
+        "C003 v1"
+      ],
+      "unmatched_gold": [
+        "C018 v1",
+        "C019 v1",
+        "C020 v1",
+        "C005 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "document": "KingCountyCC_07012019_2019-0245",
+    "corpus": "meetingbank",
+    "predictions": [
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Speaker 0",
+        "action": "bring",
+        "object": "strategy",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "July 15th",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the strategy that I would intend to bring to full council, to the full committee on July 15th"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Speaker 0 and Speaker 3",
+        "action": "work",
+        "object": "how to ensure investments support the identified vulnerable populations",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "between now and the next meeting",
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I would like to work with you if you have any thoughts to share them. Now, we're on or between now and the next meeting about how we can best do that."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Speaker 3 and colleagues",
+        "action": "work",
+        "object": "support for home-based child care providers",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I look forward to work with everyone on that."
+          },
+          {
+            "source": "transcript",
+            "text": "I'd like to make sure that we have some mechanism to provide support for those providers, whether it's through a grant program or something like that."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "Speaker 1",
+        "action": "look at",
+        "object": "creating endowments in all three educational buckets",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to suggest to my colleagues that we really look at having some some percentage of what we do go into creating endowments"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C031",
+        "version": 1,
+        "owner": "Mr. Chairman",
+        "action": "bring to full council",
+        "object": "strategy",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "July 15th",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the strategy that I would intend to bring to full council, to the full committee on July 15th"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C032",
+        "version": 1,
+        "owner": "unknown",
+        "action": "evaluate and adjust",
+        "object": "program investments",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we should evaluate the program as it proceeds over its 15 years and have ample opportunity to adjust our invest particular investments to make sure that the programs we're investing in are having the intended effect in outcome."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C033",
+        "version": 1,
+        "owner": "unknown",
+        "action": "identify",
+        "object": "specific strategies with dollar amounts",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we shouldn't be afraid to identify specific strategies with dollar amounts in this legislation"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C034",
+        "version": 1,
+        "owner": "unknown",
+        "action": "specify",
+        "object": "populations served",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I would like to see some firm commitments in the legislation not worked out later by stakeholders, but what our expectations are about the population serve"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C035",
+        "version": 1,
+        "owner": "unknown",
+        "action": "keep",
+        "object": "admin costs below 5%",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to see admin costs no more than 5%."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C036",
+        "version": 1,
+        "owner": "unknown",
+        "action": "set aside",
+        "object": "1% for technical assistance for smaller organizations",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to see 1% set aside for technical assistance for smaller organizations with less experience to assistance in applying and navigating the system."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C037",
+        "version": 1,
+        "owner": "unknown",
+        "action": "carve out",
+        "object": "budget for King County facilities",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to see us have a specific carve out for our own facilities in King County"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C038",
+        "version": 1,
+        "owner": "unknown",
+        "action": "directly allocate",
+        "object": "funds for young people in King County custody",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to see those young people that are in King County's custody get a direct allocation in some way, shape or form."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C039",
+        "version": 1,
+        "owner": "Mr. Chairman",
+        "action": "work with others",
+        "object": "serving vulnerable populations in early learning",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "between now and the next meeting",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I would like to work with you if you have any thoughts to share them"
+          },
+          {
+            "source": "transcript",
+            "text": "I look forward to work with everyone on that."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C040",
+        "version": 1,
+        "owner": "unknown",
+        "action": "provide support",
+        "object": "home-based child care providers",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'd like to make sure that we have some mechanism to provide support for those providers, whether it's through a grant program or something like that."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C041",
+        "version": 1,
+        "owner": "unknown",
+        "action": "reflect",
+        "object": "study in proposal",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I think that we should see that study reflected in our proposal"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C042",
+        "version": 1,
+        "owner": "unknown",
+        "action": "take into account",
+        "object": "community input",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We need to take that into account and that needs to be demonstrated as well."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C043",
+        "version": 1,
+        "owner": "unknown",
+        "action": "set",
+        "object": "evaluation period",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "It's important that we set an evaluation period."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C044",
+        "version": 1,
+        "owner": "unknown",
+        "action": "give",
+        "object": "investment rationale",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So I just we we have to figure out a way, I think, to give a strong rationale for why we're investing, where we're investing."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C045",
+        "version": 1,
+        "owner": "unknown",
+        "action": "look at",
+        "object": "percentages",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And so I think as we look at each of the percentages, we need to look at what percentage of the problem are we solving and try to get the problem solved."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C046",
+        "version": 1,
+        "owner": "unknown",
+        "action": "make priority",
+        "object": "foster care kids",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So I think we really need to do something with our foster care kids and to make them a huge priority."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C047",
+        "version": 1,
+        "owner": "unknown",
+        "action": "put in and be vigilant",
+        "object": "criteria",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We're going to have to put this criteria in there and we're going to be vigilant and looking at it."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C048",
+        "version": 1,
+        "owner": "unknown",
+        "action": "be proscriptive",
+        "object": "findings, evaluation, and budget categories",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We got to be proscriptive about what it is we find, how we're going to evaluate it, and why it is that we think by putting money in these categories, that's going to make a big difference for low income kids, kids of color, those on child welfare, those in foster care, and those that are involved that are involved in the juvenile justice system."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C049",
+        "version": 1,
+        "owner": "unknown",
+        "action": "create",
+        "object": "endowments",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And I'd like to suggest to my colleagues that we really look at having some some percentage of what we do go into creating endowments, which we could then have longer term effects than otherwise."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "KingCountyCC_07012019_2019-0245",
+        "commitment_id": "C050",
+        "version": 1,
+        "owner": "the committee",
+        "action": "take up",
+        "object": "this issue",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "Monday, July 15th",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "will be in committee on Monday, July 15th, when we take this issue up again"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      }
+    ],
+    "match": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C031 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C002 v1",
+          "gold": "C039 v1",
+          "score": 0.7501,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": false,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "suggestion",
+              "intention"
+            ],
+            "status_pair": [
+              "proposed",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C003 v1",
+          "gold": "C040 v1",
+          "score": 0.9628,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": false,
+            "status": false,
+            "uncertainty": false,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "suggestion"
+            ],
+            "status_pair": [
+              "active",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C004 v1",
+          "gold": "C049 v1",
+          "score": 0.8963,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [],
+      "unmatched_gold": [
+        "C032 v1",
+        "C033 v1",
+        "C034 v1",
+        "C035 v1",
+        "C036 v1",
+        "C037 v1",
+        "C038 v1",
+        "C041 v1",
+        "C042 v1",
+        "C043 v1",
+        "C044 v1",
+        "C045 v1",
+        "C046 v1",
+        "C047 v1",
+        "C048 v1",
+        "C050 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C031 v1",
+          "score": 0.8,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C003 v1",
+          "gold": "C040 v1",
+          "score": 0.7256,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": false,
+            "status": false,
+            "uncertainty": false,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "suggestion"
+            ],
+            "status_pair": [
+              "active",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              true,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [
+        "C002 v1",
+        "C004 v1"
+      ],
+      "unmatched_gold": [
+        "C032 v1",
+        "C033 v1",
+        "C034 v1",
+        "C035 v1",
+        "C036 v1",
+        "C037 v1",
+        "C038 v1",
+        "C039 v1",
+        "C041 v1",
+        "C042 v1",
+        "C043 v1",
+        "C044 v1",
+        "C045 v1",
+        "C046 v1",
+        "C047 v1",
+        "C048 v1",
+        "C049 v1",
+        "C050 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "document": "LongBeachCC_05172022_22-0515",
+    "corpus": "meetingbank",
+    "predictions": [],
+    "gold": [
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C022",
+        "version": 1,
+        "owner": "staff",
+        "action": "amend",
+        "object": "ordinance",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "council at the May 10th meeting, directed staff to amend the ordinance"
+          },
+          {
+            "source": "transcript",
+            "text": "tonight we're bringing back the equity dispensary ordinance and resolution"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "unknown",
+        "action": "adopt",
+        "object": "resolution",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "adopt a resolution authorizing the City Manager to establish a request for proposals for cannabis retail storefront business licenses for the cannabis social equity program citywide."
+          },
+          {
+            "source": "transcript",
+            "text": "Motion is carried."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C023",
+        "version": 1,
+        "owner": "unknown",
+        "action": "support and move forward",
+        "object": "item",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'm inclined to support this and move this item forward."
+          },
+          {
+            "source": "transcript",
+            "text": "Motion is carried."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C024",
+        "version": 1,
+        "owner": "unknown",
+        "action": "audit",
+        "object": "social equity funding",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we are requesting a full audit towards every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C025",
+        "version": 1,
+        "owner": "unknown",
+        "action": "report",
+        "object": "how the $3 million for social equity is being expended",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we want a fully drawn out report of how those funds, the $3 million in the pipeline for social equity planning on being expended"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C026",
+        "version": 1,
+        "owner": "unknown",
+        "action": "reduce",
+        "object": "dispensary buffer",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I would like that buffer to be set down"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C027",
+        "version": 1,
+        "owner": "unknown",
+        "action": "dismiss",
+        "object": "Emily Armstrong",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "immediately",
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I want to recommend that you immediately dismiss her."
+          },
+          {
+            "source": "transcript",
+            "text": "removing Emily from her position now"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C028",
+        "version": 1,
+        "owner": "Jillian Xavier",
+        "action": "investigate",
+        "object": "Emily Armstrong",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'll have an investigation done on her"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C029",
+        "version": 1,
+        "owner": "Jillian Xavier",
+        "action": "support",
+        "object": "council",
+        "commitment_force": "conditional_promise",
+        "conditions_cnf": [
+          [
+            "council gets rid of Emily Armstrong"
+          ]
+        ],
+        "condition": "council gets rid of Emily Armstrong",
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Get rid of her. And then we got your back."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": true
+      },
+      {
+        "uid": "LongBeachCC_05172022_22-0515",
+        "commitment_id": "C030",
+        "version": 1,
+        "owner": "unknown",
+        "action": "provide additional points",
+        "object": "ten-year residents in social equity scoring",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [
+          [
+            "ordinance does not reflect the ten year residency requirement"
+          ]
+        ],
+        "condition": "ordinance does not reflect the ten year residency requirement",
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      }
+    ],
+    "match": {
+      "pairs": [],
+      "unmatched_pred": [],
+      "unmatched_gold": [
+        "C022 v1",
+        "C001 v1",
+        "C023 v1",
+        "C024 v1",
+        "C025 v1",
+        "C026 v1",
+        "C027 v1",
+        "C028 v1",
+        "C029 v1",
+        "C030 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [],
+      "unmatched_pred": [],
+      "unmatched_gold": [
+        "C022 v1",
+        "C001 v1",
+        "C023 v1",
+        "C024 v1",
+        "C025 v1",
+        "C026 v1",
+        "C027 v1",
+        "C028 v1",
+        "C029 v1",
+        "C030 v1"
+      ],
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

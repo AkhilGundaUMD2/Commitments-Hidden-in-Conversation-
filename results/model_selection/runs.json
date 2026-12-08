@@ -1,0 +1,90 @@
+[
+  {
+    "preset": "gpt-4o-mini",
+    "prompt": "direct_v3",
+    "corpus": null,
+    "dir": "runs/gpt-4o-mini_direct_v3_dev_20261208_023930",
+    "complete": true,
+    "role": "development"
+  },
+  {
+    "preset": "luna-low",
+    "prompt": "direct_v3",
+    "corpus": null,
+    "dir": "runs/luna-low_direct_v3_dev_20261208_024015",
+    "complete": true,
+    "role": "development"
+  },
+  {
+    "preset": "luna-low",
+    "prompt": "direct_v4",
+    "corpus": null,
+    "dir": "runs/luna-low_direct_v4_dev_20261208_024751",
+    "complete": true,
+    "role": "development"
+  },
+  {
+    "preset": "luna-low",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs/luna-low_direct_v5_dev_20261208_025011",
+    "complete": true,
+    "role": "comparison"
+  },
+  {
+    "preset": "gpt-4o-mini",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs\\gpt-4o-mini_direct_v5_dev_20261208_025249",
+    "complete": true,
+    "finished": "2026-12-08 02:53"
+  },
+  {
+    "preset": "luna-high",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs\\luna-high_direct_v5_dev_20261208_025333",
+    "complete": true,
+    "finished": "2026-12-08 02:57"
+  },
+  {
+    "preset": "haiku-5.5",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs\\haiku-5.5_direct_v5_dev_20261208_025745",
+    "complete": true,
+    "finished": "2026-12-08 02:59"
+  },
+  {
+    "preset": "gpt-4o-mini",
+    "prompt": "direct_v2",
+    "corpus": "meetingbank",
+    "dir": "runs\\gpt-4o-mini_direct_v2_dev_20261208_025935",
+    "complete": true,
+    "finished": "2026-12-08 02:59"
+  },
+  {
+    "preset": "luna-low",
+    "prompt": "direct_v2",
+    "corpus": "meetingbank",
+    "dir": "runs\\luna-low_direct_v2_dev_20261208_025959",
+    "complete": true,
+    "finished": "2026-12-08 03:00"
+  },
+  {
+    "preset": "terra-medium",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs\\terra-medium_direct_v5_dev_20261208_030031",
+    "complete": true,
+    "finished": "2026-12-08 03:06"
+  },
+  {
+    "preset": "sol-medium",
+    "prompt": "direct_v5",
+    "corpus": null,
+    "dir": "runs\\sol-medium_direct_v5_dev_20261208_030643",
+    "complete": true,
+    "finished": "2026-12-08 03:12"
+  }
+]

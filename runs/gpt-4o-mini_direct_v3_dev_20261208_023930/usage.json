@@ -1,0 +1,87 @@
+{
+  "credit_before": {
+    "usage": 0.0004858,
+    "limit": 100,
+    "limit_remaining": 99.9995142
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4748,
+      "completion_tokens": 1,
+      "reasoning_tokens": 0,
+      "cost": 0.0007128,
+      "seconds": 1.4,
+      "generation_id": "gen-1796715572-S0w6W298KRAOGiOHgSYB"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2092,
+      "completion_tokens": 1,
+      "reasoning_tokens": 0,
+      "cost": 0.0002376,
+      "seconds": 0.9,
+      "generation_id": "gen-1796715573-QhYlCmjJi6FQUcd52Cca"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3160,
+      "completion_tokens": 590,
+      "reasoning_tokens": 0,
+      "cost": 0.0007512,
+      "seconds": 9.6,
+      "generation_id": "gen-1796715574-Q1tsWlBBFrE44Chc390o"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 7785,
+      "completion_tokens": 5,
+      "reasoning_tokens": 0,
+      "cost": 0.00109395,
+      "seconds": 2.0,
+      "generation_id": "gen-1796715584-hJVYXMnbsn9Gp5qU7wWm"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4800,
+      "completion_tokens": 1,
+      "reasoning_tokens": 0,
+      "cost": 0.0006438,
+      "seconds": 0.9,
+      "generation_id": "gen-1796715586-70bozP5IEOJ1UTplRf7n"
+    },
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-4o-mini",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 23525,
+      "completion_tokens": 1467,
+      "reasoning_tokens": 0,
+      "cost": 0.00440895,
+      "seconds": 22.5,
+      "generation_id": "gen-1796715587-MVTlABvLIfVRiDtJsnK6"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.0014362,
+    "limit": 100,
+    "limit_remaining": 99.9985638
+  },
+  "stopped": null
+}

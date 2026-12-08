@@ -1,0 +1,335 @@
+[
+  {
+    "name": "DenverCityCouncil_06192017_17-0498",
+    "corpus": "meetingbank",
+    "uids": [
+      "DenverCityCouncil_06192017_17-0498"
+    ],
+    "n_pred": 0,
+    "n_gold": 1,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.000757,
+    "match": {
+      "n_matched": 0,
+      "per_meeting": {
+        "DenverCityCouncil_06192017_17-0498": {
+          "n_pred": 0,
+          "n_gold": 1,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 0,
+      "per_meeting": {
+        "DenverCityCouncil_06192017_17-0498": {
+          "n_pred": 0,
+          "n_gold": 1,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "name": "DenverCityCouncil_07082019_19-0296",
+    "corpus": "meetingbank",
+    "uids": [
+      "DenverCityCouncil_07082019_19-0296"
+    ],
+    "n_pred": 0,
+    "n_gold": 1,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.000215,
+    "match": {
+      "n_matched": 0,
+      "per_meeting": {
+        "DenverCityCouncil_07082019_19-0296": {
+          "n_pred": 0,
+          "n_gold": 1,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 0,
+      "per_meeting": {
+        "DenverCityCouncil_07082019_19-0296": {
+          "n_pred": 0,
+          "n_gold": 1,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "name": "DenverCityCouncil_11302015_15-0868",
+    "corpus": "meetingbank",
+    "uids": [
+      "DenverCityCouncil_11302015_15-0868"
+    ],
+    "n_pred": 4,
+    "n_gold": 6,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.000729,
+    "match": {
+      "n_matched": 4,
+      "per_meeting": {
+        "DenverCityCouncil_11302015_15-0868": {
+          "n_pred": 4,
+          "n_gold": 6,
+          "n_matched": 4
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 1,
+      "per_meeting": {
+        "DenverCityCouncil_11302015_15-0868": {
+          "n_pred": 4,
+          "n_gold": 6,
+          "n_matched": 1
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "name": "KingCountyCC_07012019_2019-0245",
+    "corpus": "meetingbank",
+    "uids": [
+      "KingCountyCC_07012019_2019-0245"
+    ],
+    "n_pred": 0,
+    "n_gold": 20,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.001071,
+    "match": {
+      "n_matched": 0,
+      "per_meeting": {
+        "KingCountyCC_07012019_2019-0245": {
+          "n_pred": 0,
+          "n_gold": 20,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 0,
+      "per_meeting": {
+        "KingCountyCC_07012019_2019-0245": {
+          "n_pred": 0,
+          "n_gold": 20,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "name": "LongBeachCC_05172022_22-0515",
+    "corpus": "meetingbank",
+    "uids": [
+      "LongBeachCC_05172022_22-0515"
+    ],
+    "n_pred": 0,
+    "n_gold": 10,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.000621,
+    "match": {
+      "n_matched": 0,
+      "per_meeting": {
+        "LongBeachCC_05172022_22-0515": {
+          "n_pred": 0,
+          "n_gold": 10,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 0,
+      "per_meeting": {
+        "LongBeachCC_05172022_22-0515": {
+          "n_pred": 0,
+          "n_gold": 10,
+          "n_matched": 0
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  },
+  {
+    "name": "ES2010",
+    "corpus": "ami",
+    "uids": [
+      "ES2010a",
+      "ES2010b",
+      "ES2010c",
+      "ES2010d"
+    ],
+    "n_pred": 13,
+    "n_gold": 49,
+    "n_ungrounded": 7,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 3,
+    "cost_usd": 0.004703,
+    "match": {
+      "n_matched": 8,
+      "per_meeting": {
+        "ES2010a": {
+          "n_pred": 3,
+          "n_gold": 7,
+          "n_matched": 3
+        },
+        "ES2010b": {
+          "n_pred": 3,
+          "n_gold": 16,
+          "n_matched": 1
+        },
+        "ES2010c": {
+          "n_pred": 4,
+          "n_gold": 17,
+          "n_matched": 2
+        },
+        "ES2010d": {
+          "n_pred": 3,
+          "n_gold": 9,
+          "n_matched": 2
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 18,
+        "correct": 0,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 6,
+      "per_meeting": {
+        "ES2010a": {
+          "n_pred": 3,
+          "n_gold": 7,
+          "n_matched": 3
+        },
+        "ES2010b": {
+          "n_pred": 3,
+          "n_gold": 16,
+          "n_matched": 1
+        },
+        "ES2010c": {
+          "n_pred": 4,
+          "n_gold": 17,
+          "n_matched": 1
+        },
+        "ES2010d": {
+          "n_pred": 3,
+          "n_gold": 9,
+          "n_matched": 1
+        }
+      },
+      "links": {
+        "pred_links": 0,
+        "gold_links": 18,
+        "correct": 0,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

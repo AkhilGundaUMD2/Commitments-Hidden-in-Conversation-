@@ -1,0 +1,264 @@
+```json
+[
+    {
+        "uid": "ES2010a",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "think about",
+        "object": "the working design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Okay. And I_D_, you're going to think about the working design."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010a",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "make sure",
+        "object": "the technical functions design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "U_I_D_, the technical functions design, making sure it does everything that we need the remote to do."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010a",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "the user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "the marketing person, that's Courtney, is going to do the user requirements specification."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "present",
+        "object": "the function of a remote control",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "User Interface: I can go."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C005",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "run",
+        "object": "the PowerPoint presentation",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Marketing: Do you want me to run it or you wanna"
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C006",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "address",
+        "object": "the issue",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Industrial Designer: I can address some of that issue, I think, with my presentation."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C007",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "provide",
+        "object": "examples of possibilities",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "User Interface: Okay, um looking at the interface concept, it's gonna be mostly examples of possibilities of where we can go with this."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C008",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "suggest",
+        "object": "power options",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Industrial Designer: The manufacturing division also has said that um they have several types of chips and they've just developed a sample sensor or sample speaker chip, which we could utilise."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010b",
+        "commitment_id": "C009",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "discuss",
+        "object": "the new project requirements",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Project Manager: Now we have to make some decisions. Where were we?"
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010c",
+        "commitment_id": "C010",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "work together",
+        "object": "on a prototype using modelling clay",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C011",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "discuss",
+        "object": "the evaluation criteria",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Project Manager: Now we're gonna discuss the evaluation criteria."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C012",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "evaluate",
+        "object": "the product",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Project Manager: Then we're going to evaluate the product."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "uid": "ES2010d",
+        "commitment_id": "C013",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "complete",
+        "object": "the final questionnaire and meeting summary",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "Project Manager: Now we're gonna complete the final questionnaire and meeting summary."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    }
+]
+```

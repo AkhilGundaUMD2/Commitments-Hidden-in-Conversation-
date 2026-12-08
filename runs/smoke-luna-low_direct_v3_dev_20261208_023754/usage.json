@@ -1,0 +1,27 @@
+{
+  "credit_before": {
+    "usage": 0,
+    "limit": 100,
+    "limit_remaining": 100
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2091,
+      "completion_tokens": 449,
+      "reasoning_tokens": 218,
+      "cost": 0.0004858,
+      "seconds": 3.8,
+      "generation_id": "gen-1796715476-HFSGn6mGDhCP6KmiR8Ur"
+    }
+  ],
+  "credit_after": {
+    "usage": 0,
+    "limit": 100,
+    "limit_remaining": 100
+  },
+  "stopped": null
+}

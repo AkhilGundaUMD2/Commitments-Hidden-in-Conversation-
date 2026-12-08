@@ -1,0 +1,40 @@
+[
+  {
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Councilman Cashman",
+    "action": "support",
+    "object": "Council Bill 498",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I look forward to supporting this."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Speaker 2",
+    "action": "support",
+    "object": "Council Bill 498",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is this is a project I'll be supporting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

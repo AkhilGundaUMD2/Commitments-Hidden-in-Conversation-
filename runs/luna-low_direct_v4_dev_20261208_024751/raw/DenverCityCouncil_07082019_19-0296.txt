@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "DenverCityCouncil_07082019_19-0296",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "project updates on scope, progress, and funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "periodic",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "at some point asking council to have project updates on where we're at in the scope of the project. How far along are they and where are we with funding?"
+      },
+      {
+        "source": "transcript",
+        "text": "I think having those periodic updates to council is going to be important to just track how we're doing with them"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

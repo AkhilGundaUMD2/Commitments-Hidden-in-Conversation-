@@ -1,0 +1,98 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council",
+    "action": "rezone",
+    "object": "300 to 306 North L.A. Street from U-RH-2.5 to U-MX-2 under Council Bill 498",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is a request to rezone 300 to 306 North L.A. Street from you rh h 2.52 You and X to"
+      },
+      {
+        "source": "transcript",
+        "text": "Staff finds all five criteria are met and recommends approval."
+      },
+      {
+        "source": "transcript",
+        "text": "I respectfully request your approval"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Scott Robinson",
+    "action": "answer",
+    "object": "questions about the justifying circumstances for the proposed rezoning",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "questions about the justifying circumstances come up"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Scott Robinson again with community planning and development."
+      },
+      {
+        "source": "transcript",
+        "text": "There's a fairly lengthy discussion of justifying circumstances in the staff report. I'll be happy to answer any questions about that if they come up."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Council",
+    "action": "rezone",
+    "object": "300 to 306 North L.A. Street from U-RH-2.5 to U-MX-2 under Council Bill 498",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "12 Eyes Council Bill 498 has passed."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Council",
+    "action": "hold",
+    "object": "required public hearing on Council Bill 613 to reduce the landmark boundary for properties on West 33rd Avenue",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Monday, June 26, 2017",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "On Monday, June 26, 2017, Council will hold a required public hearing on Council Bill 613, amending the individual Denver landmark designation by reducing the size of the landmark boundary for properties located at 1943 1946, West 33rd Avenue in Council District one."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "amend",
+    "object": "equity dispensary ordinance",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So council at the May 10th meeting, directed staff to amend the ordinance to include restricting the equity dispensary RFP process to equity applicants verified on or before May 10th of 2022."
+      },
+      {
+        "source": "transcript",
+        "text": "So that is the summary of the changes before you tonight"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set",
+    "object": "dispensary buffer distance",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like that buffer to be set down so that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "conduct",
+    "object": "full audit of social equity funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we are requesting a full audit towards every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "report on use of the $3 million social equity funds",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we want a fully drawn out report of how those funds, the $3 million in the pipeline for social equity planning on being expended also for the records."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "dismiss",
+    "object": "Emily Armstrong from her position",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "immediately",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I want to recommend that you immediately dismiss her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Jillian Xavier",
+    "action": "conduct",
+    "object": "investigation of Emily Armstrong",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "uncertain",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'll have an investigation done on her"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "add",
+    "object": "scoring points for applicants with ten years of residency",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

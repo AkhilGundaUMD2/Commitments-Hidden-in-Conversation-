@@ -1,0 +1,78 @@
+[
+  {
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Speaker 4",
+    "action": "send",
+    "object": "appraisal",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Can you send that one? Absolutely."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Speaker 4",
+    "action": "provide",
+    "object": "draft",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we've been working on the draft, so there should be something coming to you shortly."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Speaker 4",
+    "action": "follow up and make sure is corrected",
+    "object": "the wording for final",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for final",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So I'll follow up and make sure that that is corrected for final."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Speaker 4",
+    "action": "get",
+    "object": "the original sunset date",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can get that for you as well."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "credit_before": {
+    "usage": 0.110489875,
+    "limit": 100,
+    "limit_remaining": 99.889510125
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4347,
+      "completion_tokens": 641,
+      "reasoning_tokens": 380,
+      "cost": 0.0008638,
+      "seconds": 3.9,
+      "generation_id": "gen-1796716802-vnGRIahVOmPKB9SI41uq"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 1691,
+      "completion_tokens": 377,
+      "reasoning_tokens": 194,
+      "cost": 0.000260305,
+      "seconds": 2.3,
+      "generation_id": "gen-1796716805-lqNLTQlpy7oj61teLgel"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2759,
+      "completion_tokens": 741,
+      "reasoning_tokens": 208,
+      "cost": 0.000575805,
+      "seconds": 3.8,
+      "generation_id": "gen-1796716808-axXM9QTUUkSncpAQx4rh"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 7383,
+      "completion_tokens": 1145,
+      "reasoning_tokens": 501,
+      "cost": 0.001355805,
+      "seconds": 6.8,
+      "generation_id": "gen-1796716812-E6RX5lT0Kxd1zYkkVEBs"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4399,
+      "completion_tokens": 351,
+      "reasoning_tokens": 344,
+      "cost": 0.000585805,
+      "seconds": 6.9,
+      "generation_id": "gen-1796716818-THhrIKcD4qtqslRZ5b6h"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.11429238,
+    "limit": 100,
+    "limit_remaining": 99.88570762
+  },
+  "stopped": null
+}

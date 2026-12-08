@@ -1,0 +1,78 @@
+[
+    {
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Speaker 0",
+        "action": "bring",
+        "object": "strategy",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "deadline": "July 15th",
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "I would intend to bring to full council, to the full committee on July 15th"
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Speaker 3",
+        "action": "work",
+        "object": "investment strategies",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "I look forward to work with everyone on that."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Speaker 1",
+        "action": "evaluate",
+        "object": "programs",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "It's important that whatever we do, this is 15 years worth of funding, that we set a time as if it's a levy, that we're going to evaluate the programs we're investing in."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    },
+    {
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "Speaker 1",
+        "action": "create",
+        "object": "endowments",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+            {
+                "source": "transcript",
+                "text": "I'd like to suggest to my colleagues that we really look at having some percentage of what we do go into creating endowments."
+            }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+    }
+]
