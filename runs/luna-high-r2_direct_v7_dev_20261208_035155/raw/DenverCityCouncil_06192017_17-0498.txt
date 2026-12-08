@@ -1,0 +1,150 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Counsel Scott Robinson",
+    "action": "answer",
+    "object": "questions about justifying circumstances",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "questions come up"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Counsel Scott Robinson again with community planning and development."
+      },
+      {
+        "source": "transcript",
+        "text": "I'll be happy to answer any questions about that if they come up."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "approve",
+    "object": "rezoning application for 300 to 306 North L.A. Street",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is a request to rezone 300 to 306 North L.A. Street"
+      },
+      {
+        "source": "transcript",
+        "text": "Staff finds all five criteria are met and recommends approval."
+      },
+      {
+        "source": "transcript",
+        "text": "I respectfully request your approval"
+      },
+      {
+        "source": "transcript",
+        "text": "I hope you'll vote yes."
+      },
+      {
+        "source": "transcript",
+        "text": "I would ask all my colleagues to please vote yes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "unknown",
+    "action": "approve",
+    "object": "rezoning application for 300 to 306 North L.A. Street",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "12 Eyes Council Bill 498 has passed."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "her time and putting money back into the building",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So please think about her time and putting money back into the building."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Councilman Cashman",
+    "action": "support",
+    "object": "the rezoning application",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Councilman Cashman."
+      },
+      {
+        "source": "transcript",
+        "text": "I look forward to supporting this."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Council President",
+    "action": "support",
+    "object": "the rezoning application",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is a project I'll be supporting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "DenverCityCouncil_07082019_19-0296",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "updates on the project’s scope, progress, and funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "periodic",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Ortega asked that Council receive periodic updates on the project’s scope, progress, and funding— including whether additional dollars have been added or whether spending remains within the original budgets for the Platte to Park Hill and National Western Center projects."
+      },
+      {
+        "source": "transcript",
+        "text": "No commitment or schedule for those updates was recorded."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

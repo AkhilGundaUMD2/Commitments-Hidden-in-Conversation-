@@ -1,0 +1,322 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "investments with lasting impact",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "making investments with lasting impact"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prioritize",
+    "object": "low-income youth, youth of color, children in foster care or the child-welfare system, and young people involved or at risk of involvement in the juvenile-justice system",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "prioritizing low-income youth, youth of color, children in foster care or the child-welfare system, and young people involved or at risk of involvement in the juvenile-justice system"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "evaluate",
+    "object": "programs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "over the 15-year funding period",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "evaluating programs over the 15-year funding period"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "adjust",
+    "object": "investments based on results",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adjusting investments based on results"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "specific, targeted strategies and dollar amounts in the legislation",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Some favored specific, targeted strategies and dollar amounts in the legislation"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "children’s educational needs across age groups",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "considering children’s educational needs across age groups"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "recognize",
+    "object": "overlap among the three funding areas",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "recognizing overlap among the three funding areas"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "invest in",
+    "object": "effective programs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "several members also supported effective program investments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "home-based childcare providers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "supporting home-based childcare providers"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "youth in county custody",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "youth in county custody"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "equitable access to physical education",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "equitable access to physical education"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "unknown",
+    "action": "limit",
+    "object": "administrative costs to 5%",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "limiting administrative costs to 5%"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set aside",
+    "object": "1% for technical assistance",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "setting aside 1% for technical assistance"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "unknown",
+    "action": "bring back",
+    "object": "a revised proposal for committee consideration",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "on July 15",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The chair said a revised proposal would be brought back for committee consideration on July 15."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "unknown",
+    "action": "work on ways to ensure",
+    "object": "investments reach the identified priority populations",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "In the meantime",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "members were invited to work on ways to ensure investments reach the identified priority populations"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "unknown",
+    "action": "help shape",
+    "object": "the proposal’s criteria and strategy",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "In the meantime",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "help shape the proposal’s criteria and strategy"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

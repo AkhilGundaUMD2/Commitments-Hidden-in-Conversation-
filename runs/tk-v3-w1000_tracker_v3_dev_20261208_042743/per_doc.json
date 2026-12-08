@@ -1,0 +1,85 @@
+[
+  {
+    "name": "ES2010",
+    "corpus": "ami",
+    "uids": [
+      "ES2010a",
+      "ES2010b",
+      "ES2010c",
+      "ES2010d"
+    ],
+    "n_pred": 55,
+    "n_gold": 49,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.036009,
+    "match": {
+      "n_matched": 32,
+      "per_meeting": {
+        "ES2010a": {
+          "n_pred": 6,
+          "n_gold": 7,
+          "n_matched": 5
+        },
+        "ES2010b": {
+          "n_pred": 15,
+          "n_gold": 16,
+          "n_matched": 12
+        },
+        "ES2010c": {
+          "n_pred": 19,
+          "n_gold": 17,
+          "n_matched": 11
+        },
+        "ES2010d": {
+          "n_pred": 15,
+          "n_gold": 9,
+          "n_matched": 4
+        }
+      },
+      "links": {
+        "pred_links": 17,
+        "gold_links": 18,
+        "correct": 5,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 4,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 34,
+      "per_meeting": {
+        "ES2010a": {
+          "n_pred": 6,
+          "n_gold": 7,
+          "n_matched": 5
+        },
+        "ES2010b": {
+          "n_pred": 15,
+          "n_gold": 16,
+          "n_matched": 12
+        },
+        "ES2010c": {
+          "n_pred": 19,
+          "n_gold": 17,
+          "n_matched": 12
+        },
+        "ES2010d": {
+          "n_pred": 15,
+          "n_gold": 9,
+          "n_matched": 5
+        }
+      },
+      "links": {
+        "pred_links": 17,
+        "gold_links": 18,
+        "correct": 6,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 5,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

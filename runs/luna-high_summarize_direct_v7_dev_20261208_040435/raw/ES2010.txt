@@ -1,0 +1,378 @@
+[
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting, scheduled to begin in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, scheduled to begin in 30 minutes, the industrial designer will work on the design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "User-interface Designer",
+    "action": "develop",
+    "object": "technical and functional design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting, scheduled to begin in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, scheduled to begin in 30 minutes, the industrial designer will work on the design, the user-interface designer will develop the technical and functional design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Marketing Representative",
+    "action": "prepare",
+    "object": "user requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting, scheduled to begin in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, scheduled to begin in 30 minutes, the industrial designer will work on the design, the user-interface designer will develop the technical and functional design, and the marketing representative will prepare a user requirements specification."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "email",
+    "object": "more detailed instructions",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "More detailed instructions will be emailed to the team."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Team",
+    "action": "reply by email",
+    "object": "questionnaire and summary",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "After the meeting",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "After the meeting, the team will receive a questionnaire and summary and should reply by email."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "prepare",
+    "object": "meeting minutes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will prepare the meeting minutes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "components concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "For the next individual work period",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "For the next individual work period, the industrial designer will develop the components concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "User-interface Designer",
+    "action": "develop",
+    "object": "interface concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "For the next individual work period",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "For the next individual work period, the industrial designer will develop the components concept, the user-interface designer will develop the interface concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "monitor",
+    "object": "trends",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "For the next individual work period",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "For the next individual work period, the industrial designer will develop the components concept, the user-interface designer will develop the interface concept, and Marketing will monitor trends"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "look and feel",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the look and feel"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "User-interface Designer",
+    "action": "develop",
+    "object": "interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the user-interface designer will develop the interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Industrial Designer, User-interface Designer",
+    "action": "work together on",
+    "object": "modeling-clay prototype",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "they will work together on a modeling-clay prototype"
+      },
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the look and feel, and the user-interface designer will develop the interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "conduct",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will conduct product evaluation."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Team",
+    "action": "revisit",
+    "object": "unresolved design and technical details",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will revisit unresolved design and technical details at the next meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C014",
+    "version": 2,
+    "owner": "Team",
+    "action": "revisit",
+    "object": "unresolved design and technical details",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team reviewed the remote-control prototype and confirmed its main design:"
+      },
+      {
+        "source": "transcript",
+        "text": "For financing, they chose a lithium battery and agreed on the required electronics and button setup."
+      }
+    ],
+    "revision_of": "C014-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "Team",
+    "action": "proceed to production",
+    "object": "product",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the team agreed the product can proceed to production."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "unknown",
+    "action": "complete",
+    "object": "final questionnaire",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Action item: complete the final questionnaire and meeting summary."
+      },
+      {
+        "source": "transcript",
+        "text": "The transcript does not assign an owner or deadline."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "unknown",
+    "action": "complete",
+    "object": "meeting summary",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Action item: complete the final questionnaire and meeting summary."
+      },
+      {
+        "source": "transcript",
+        "text": "The transcript does not assign an owner or deadline."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

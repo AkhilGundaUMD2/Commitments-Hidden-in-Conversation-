@@ -1,0 +1,150 @@
+[
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "maintain and hold",
+    "object": "the relationship under the lease arrangement",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "why wouldn't sort of maintain and hold that relationship?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "send",
+    "object": "the appraisal",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Can you send that one?"
+      },
+      {
+        "source": "transcript",
+        "text": "Absolutely."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "city staff",
+    "action": "provide",
+    "object": "the draft master plan for disposing of city assets",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we've been working on the draft, so there should be something coming to you shortly."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "follow up to ensure correction of",
+    "object": "the wording in the final document",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for final",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I did think it was going to be reworded to say adjacent to 14, 16."
+      },
+      {
+        "source": "transcript",
+        "text": "So I'll follow up and make sure that that is corrected for final."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "figure out",
+    "object": "what needs to be done regarding the amendment",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And I think we can let that folks figure out what needs to be done."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "transfer",
+    "object": "the property based on the legal description, not an address",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "so we will transfer the property based on the legal description, not an address."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Lisa",
+    "action": "get",
+    "object": "the original sunset date of the option",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Honestly, I would need to go back and look at the document. I don't remember, but I can get that for you as well."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

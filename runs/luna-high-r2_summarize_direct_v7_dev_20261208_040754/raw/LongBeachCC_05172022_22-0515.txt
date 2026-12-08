@@ -1,0 +1,42 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "bring back",
+    "object": "ordinance for final reading",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at a future regular council meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "staff is to bring the ordinance back for final reading at a future regular council meeting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "city staff",
+    "action": "establish",
+    "object": "citywide RFP",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "staff is to bring the ordinance back for final reading at a future regular council meeting and proceed with establishing the citywide RFP under the resolution."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

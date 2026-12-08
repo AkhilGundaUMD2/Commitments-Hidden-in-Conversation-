@@ -1,0 +1,1274 @@
+{
+  "prompt": "tracker_v3",
+  "complete": true,
+  "documents": [
+    {
+      "name": "ES2010",
+      "corpus": "ami",
+      "uids": [
+        "ES2010a",
+        "ES2010b",
+        "ES2010c",
+        "ES2010d"
+      ],
+      "units": [
+        {
+          "unit": "ES2010",
+          "n_records": 55,
+          "windows": 19,
+          "window_words": 1000,
+          "context_words": 200,
+          "parse_failed_windows": 0,
+          "parse_failed": false,
+          "invalid": [],
+          "operations": [
+            {
+              "op": "cancel",
+              "result": "accepted",
+              "n": 1
+            },
+            {
+              "op": "complete",
+              "result": "accepted",
+              "n": 10
+            },
+            {
+              "op": "complete",
+              "result": "evidence not found in the transcript",
+              "n": 1
+            },
+            {
+              "op": "create",
+              "result": "accepted",
+              "n": 38
+            },
+            {
+              "op": "revise",
+              "result": "accepted",
+              "n": 6
+            }
+          ]
+        }
+      ],
+      "records": [
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Team",
+          "action": "figure out",
+          "object": "how to cover all the different variances in signals",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So we'll have to figure it how to cover all the different variances in signals."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "unknown",
+          "action": "create",
+          "object": "an instruction booklet",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And what we need an insanely good instruction booklet"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "think about",
+          "object": "the working design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the I_D_, which is who? Okay, you're going to think about the working design."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "do",
+          "object": "the look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The I_D_ is going to do the look and feel design"
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C003",
+          "version": 3,
+          "owner": "Industrial Designer",
+          "action": "do",
+          "object": "the look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic."
+            },
+            {
+              "source": "transcript",
+              "text": "It is beautiful, and it's everything that we discussed."
+            }
+          ],
+          "revision_of": "C003-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "the technical functions of the remote",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And U_I_D_, the technical fun functions design,"
+            },
+            {
+              "source": "transcript",
+              "text": "making sure it does everything that we need the remote to do, the functionality of it, operating all those different things."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C004",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "the technical functions of the TV-only remote",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "First it's only going to be a T_V_ remote. We're trying not to over-complicate things. So no D_V_D_, no TiVo, no stereo."
+            },
+            {
+              "source": "transcript",
+              "text": "It's not gonna be multi-functional."
+            }
+          ],
+          "revision_of": "C004-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C004",
+          "version": 3,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "the technical functions of the TV-only remote",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The whole thing lights up if you press any button, rather than it just that one button will light up."
+            }
+          ],
+          "revision_of": "C004-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Courtney",
+          "action": "do",
+          "object": "the user requirements specification",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And the marketing person, that's Courtney, is going to do the user requirements specification."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010a",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "email",
+          "object": "more specific instructions",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": "in just a little while",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you're gonna get more specific instructions emailed to you in just a little while."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "take",
+          "object": "the meeting minutes",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I am going to fulfil the role of secretary, take the meeting minutes"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "Team",
+          "action": "try out",
+          "object": "different types of speech recognition within our remote programme",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we can just try out different types of speech recognition within our remote programme."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C009",
+          "version": 1,
+          "owner": "Team",
+          "action": "include",
+          "object": "our colour and our company slogan on the remote",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we need to somehow include our colour and our company slogan on the remote."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C009",
+          "version": 2,
+          "owner": "Team",
+          "action": "include",
+          "object": "our company colour and logo on the remote",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "don't forget we need to include the colour of our company and the logo."
+            }
+          ],
+          "revision_of": "C009-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C009",
+          "version": 3,
+          "owner": "Team",
+          "action": "include",
+          "object": "our company colour and logo on the remote",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Um and then at the bottom we have our logo. Um bright yellow sort of design with the R_R_ which will actually look like our logo."
+            }
+          ],
+          "revision_of": "C009-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C010",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "all the components to include",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "later",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "We'll come to decision later about all the components that we need to include"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C011",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "target group",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "right now",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "What we're going to do right now is come to some decisions, definitive that we can all agree on, about um the target group and the functions"
+            },
+            {
+              "source": "transcript",
+              "text": "So we're going to go anywhere from kids to adult in the age range"
+            },
+            {
+              "source": "transcript",
+              "text": "Yeah, I think we need it all."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C012",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "functions",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "right now",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "What we're going to do right now is come to some decisions, definitive that we can all agree on, about um the target group and the functions"
+            },
+            {
+              "source": "transcript",
+              "text": "we also need to determine the specific functions of this"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C012",
+          "version": 2,
+          "owner": "Team",
+          "action": "decide",
+          "object": "functions",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "right now",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The whole thing lights up if you press any button, rather than it just that one button will light up."
+            },
+            {
+              "source": "transcript",
+              "text": "And then on the side you have the buttons. They're one button, but they kind of push up and down."
+            }
+          ],
+          "revision_of": "C012-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C013",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "whether to have a charger or run strictly off batteries",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "later",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we can make a decision about that later. Uh we'll still put that as a point that we need to discuss."
+            },
+            {
+              "source": "transcript",
+              "text": "So that would include battery source Power source rather. Is it going to have a charger, or is it going to be run strictly off batteries?"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C013",
+          "version": 2,
+          "owner": "Team",
+          "action": "decide",
+          "object": "whether to have a charger or run strictly off batteries",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "next meeting",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "We could think about it and come back to it next meeting."
+            }
+          ],
+          "revision_of": "C013-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C014",
+          "version": 1,
+          "owner": "Team",
+          "action": "deal with",
+          "object": "the issue of speech recognition",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "we want speech recognition"
+            ]
+          ],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we also need to deal with the issue you mentioned of speech recognition, if we want that."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C015",
+          "version": 1,
+          "owner": "Team",
+          "action": "discuss",
+          "object": "project financing and fitting the desired features within the budget",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "later",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we're gonna discuss the project financing later, making sure that we can fit all of the stuff that we want to on our budget."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C016",
+          "version": 1,
+          "owner": "Team",
+          "action": "reply to",
+          "object": "the questionnaire and summary e-mail",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we're gonna be sent a questionnaire and summary again which we need to reply to that e-mail."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C017",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "work on",
+          "object": "the components concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The I_D_ is going to work on the components concept"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C017",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "work on",
+          "object": "the components concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic. Um then there's the latex cover, which is what you see as red."
+            },
+            {
+              "source": "transcript",
+              "text": "And then on the side you have the buttons. They're one button, but they kind of push up and down."
+            }
+          ],
+          "revision_of": "C017-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C018",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "work on",
+          "object": "the user interface concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "U_I_D_ the user interface concept"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C018",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "work on",
+          "object": "the user interface design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the U_I_D_ the user interface design"
+            }
+          ],
+          "revision_of": "C018-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C018",
+          "version": 3,
+          "owner": "User Interface",
+          "action": "work on",
+          "object": "the user interface design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And then on the side you have the buttons. They're one button, but they kind of push up and down."
+            },
+            {
+              "source": "transcript",
+              "text": "So our channel and our volume will be on either side."
+            }
+          ],
+          "revision_of": "C018-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010b",
+          "commitment_id": "C019",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "do",
+          "object": "some trend watching",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "and you're going to do some trend watching."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C019",
+          "version": 2,
+          "owner": "Marketing",
+          "action": "do",
+          "object": "some trend watching",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Okay, so trend watching."
+            },
+            {
+              "source": "transcript",
+              "text": "in Milan and Paris recently the trends have been showing that clothing, shoes and furniture are basically just covered with fruits and vegetable patterns."
+            }
+          ],
+          "revision_of": "C019-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C020",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "the concepts of the remote control",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "after this meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "after this meeting the team will reach a decision on the concepts of the remote control."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C020",
+          "version": 2,
+          "owner": "Team",
+          "action": "decide",
+          "object": "the concepts of the remote control",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "after this meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "It is beautiful, and it's everything that we discussed."
+            }
+          ],
+          "revision_of": "C020-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C021",
+          "version": 1,
+          "owner": "unknown",
+          "action": "make",
+          "object": "large, clearly labelled buttons",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we need easy to read like large buttons, clearly labelled"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C022",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "address",
+          "object": "the issue of short-lived design trends",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "our product we want to stay around for much longer than just a few months"
+            },
+            {
+              "source": "transcript",
+              "text": "I can address some of that issue, I think, with uh my presentation."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C022",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "address",
+          "object": "the issue of short-lived design trends",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "But it's so we do have removable covers, right?"
+            },
+            {
+              "source": "transcript",
+              "text": "Yeah, well then that's covered."
+            }
+          ],
+          "revision_of": "C022-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C023",
+          "version": 1,
+          "owner": "Team",
+          "action": "look into",
+          "object": "using the simplistic menu idea in a remote control",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "very very simplistic menu section"
+            },
+            {
+              "source": "transcript",
+              "text": "if we could find a way of sort of like using that idea in a remote control then sort of look into it"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C024",
+          "version": 1,
+          "owner": "unknown",
+          "action": "mass-produce",
+          "object": "the remote",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the remote should be mass-produced"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C025",
+          "version": 1,
+          "owner": "unknown",
+          "action": "buy",
+          "object": "basic materials en masse",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "basic materials should be bought en masse"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C026",
+          "version": 1,
+          "owner": "Team",
+          "action": "use",
+          "object": "another company to produce the required chips, casing, L_E_D_, and additional materials",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [
+            [
+              "we find another company who can produce the required chips, casing, L_E_D_, any additional materials we decide we require at a less expensive rate than we ourselves are producing"
+            ]
+          ],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "if we find another company who can produce the required chips, casing, L_E_D_, any additional materials we decide we require at a less expensive rate than we ourselves are producing, we should go for it."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C027",
+          "version": 1,
+          "owner": "Team",
+          "action": "produce",
+          "object": "enough of each option",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "offering all those different options to the customer for producing their remote"
+            ]
+          ],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "if we're offering all those different options to the customer for producing their remote, we're going to have to have multiples of each type"
+            },
+            {
+              "source": "transcript",
+              "text": "we'll have to mix it up, make sure we produce enough of everyone."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C028",
+          "version": 1,
+          "owner": "Team",
+          "action": "look at",
+          "object": "the production cost of the chip",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we have to look at w what our production cost is for the chip itself anyway."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C029",
+          "version": 1,
+          "owner": "Team",
+          "action": "determine",
+          "object": "how big the remote will be and how heavy it will be",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we need to know how big it's gonna be and how heavy."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C030",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "exactly what buttons to include",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "We need to decide, well so we can figure how big it's gonna be, like exactly what buttons we want"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C030",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "decide",
+          "object": "exactly what buttons to include",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I think you're going to get a lot of, I mean, the final say on what buttons get put We'll all talk about it, but I think, that's pretty much what you're gonna do, right?"
+            },
+            {
+              "source": "transcript",
+              "text": "Yeah."
+            }
+          ],
+          "revision_of": "C030-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C030",
+          "version": 3,
+          "owner": "User Interface",
+          "action": "decide",
+          "object": "exactly what buttons to include",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the two squared buttons are are two probably least used, menu, mute,"
+            },
+            {
+              "source": "transcript",
+              "text": "So our channel and our volume will be on either side."
+            }
+          ],
+          "revision_of": "C030-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C031",
+          "version": 1,
+          "owner": "Team",
+          "action": "focus on",
+          "object": "one design and one concept",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": "right now",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I I think we should just focus on one design and one concept right now."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C032",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "do",
+          "object": "some product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you're gonna do some product evaluation"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010c",
+          "commitment_id": "C033",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface",
+          "action": "work on",
+          "object": "a prototype using modelling clay",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": "right now",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "right now, the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C034",
+          "version": 1,
+          "owner": "Team",
+          "action": "write down",
+          "object": "the evaluation criteria",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I guess we should write these down so we can reference them."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C035",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "whether the curvature of the bottom part is single or double",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "did you determine um the curvature of the bottom part of it for the hand, is it gonna be a single or a double?"
+            },
+            {
+              "source": "transcript",
+              "text": "I'd say a single."
+            },
+            {
+              "source": "transcript",
+              "text": "Single. Single sounds good,"
+            },
+            {
+              "source": "transcript",
+              "text": "Single."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C036",
+          "version": 1,
+          "owner": "Team",
+          "action": "go back to",
+          "object": "the drawing board",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "it is not under twelve fifty Euro"
+            ]
+          ],
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "If so, we can proceed, if not, we need to go back to the drawing board a little bit."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C036",
+          "version": 2,
+          "owner": "Team",
+          "action": "go back to",
+          "object": "the drawing board",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "it is not under twelve fifty Euro"
+            ]
+          ],
+          "deadline": null,
+          "status": "cancelled",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Well, we're under cost then."
+            },
+            {
+              "source": "transcript",
+              "text": "Twelve point five is our limit."
+            },
+            {
+              "source": "transcript",
+              "text": "We've got eleven point two."
+            },
+            {
+              "source": "transcript",
+              "text": "So we can go to production."
+            }
+          ],
+          "revision_of": "C036-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C037",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "the final questionnaire and meeting summary",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "deadline": "now",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "now we're gonna complete the final questionnaire and meeting summary"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2010d",
+          "commitment_id": "C038",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "create",
+          "object": "desire for the remote",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "marketing has to actually create the desire for it."
+            },
+            {
+              "source": "transcript",
+              "text": "Oh, I will create desire."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    }
+  ]
+}

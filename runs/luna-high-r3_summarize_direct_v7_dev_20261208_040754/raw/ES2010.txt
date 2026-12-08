@@ -1,0 +1,614 @@
+[
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Team",
+    "action": "create",
+    "object": "an original, trendy, user-friendly remote control",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "set a goal of creating an original, trendy, user-friendly remote control."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the working design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting, scheduled in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Action items for the next meeting, scheduled in 30 minutes:"
+      },
+      {
+        "source": "transcript",
+        "text": "the industrial designer will develop the working design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "User Interface Designer",
+    "action": "develop",
+    "object": "the technical and functional design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting, scheduled in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Action items for the next meeting, scheduled in 30 minutes:"
+      },
+      {
+        "source": "transcript",
+        "text": "the user interface designer will develop the technical and functional design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Courtney",
+    "action": "prepare",
+    "object": "the user requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting, scheduled in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Action items for the next meeting, scheduled in 30 minutes:"
+      },
+      {
+        "source": "transcript",
+        "text": "marketing (Courtney) will prepare the user requirements specification."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010a",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "send",
+    "object": "more specific instructions",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "More specific instructions will be sent by email."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "larger buttons, especially for power",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "larger buttons were also proposed, especially for power."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "the company’s yellow color and logo on the remote",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The company’s yellow color and logo should appear on the remote"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "Team",
+    "action": "consider",
+    "object": "speech recognition",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Speech recognition, a lost-remote locating feature, and a charging base with rechargeable batteries were raised but left undecided pending further consideration of design and cost."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C008",
+    "version": 2,
+    "owner": "Team",
+    "action": "consider",
+    "object": "speech recognition",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Voice control for operating the TV was ruled out"
+      }
+    ],
+    "revision_of": "C008-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "Team",
+    "action": "consider",
+    "object": "a lost-remote locating feature",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Speech recognition, a lost-remote locating feature, and a charging base with rechargeable batteries were raised but left undecided pending further consideration of design and cost."
+      },
+      {
+        "source": "transcript",
+        "text": "a remote-finder feature was discussed but not fully specified."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Team",
+    "action": "consider",
+    "object": "a charging base with rechargeable batteries",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Speech recognition, a lost-remote locating feature, and a charging base with rechargeable batteries were raised but left undecided pending further consideration of design and cost."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C010",
+    "version": 2,
+    "owner": "Team",
+    "action": "consider",
+    "object": "a charging base with rechargeable batteries",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team aligned on a compact, battery-powered remote without a charging base"
+      }
+    ],
+    "revision_of": "C010-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Team",
+    "action": "review",
+    "object": "budget and material pricing",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "later",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Budget and material pricing will also need to be reviewed later."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C011",
+    "version": 2,
+    "owner": "Team",
+    "action": "review",
+    "object": "budget and material pricing",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team finalized key cost and component choices"
+      },
+      {
+        "source": "transcript",
+        "text": "The projected cost is 11.2, below the 12.5 budget limit"
+      }
+    ],
+    "revision_of": "C011-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the component concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the component concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "user-interface team member",
+    "action": "develop",
+    "object": "the UI concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the user-interface team member will develop the UI concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "do",
+    "object": "trend watching",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will do trend watching."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "circulate",
+    "object": "the meeting questionnaire and summary",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will circulate the meeting questionnaire and summary"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "prepare",
+    "object": "these minutes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "prepare these minutes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010b",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Participants",
+    "action": "reply",
+    "object": "to the questionnaire email",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Participants should reply to the questionnaire email"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the look and feel",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the look and feel"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "User-Interface Designer",
+    "action": "develop",
+    "object": "the interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the user-interface designer will develop the interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "User-Interface Designer",
+    "action": "help determine",
+    "object": "the buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "help determine the buttons"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "conduct",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will conduct product evaluation."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C022",
+    "version": 1,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "collaborate on",
+    "object": "a modelling-clay prototype",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer and user-interface designer will collaborate on a modelling-clay prototype."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010c",
+    "commitment_id": "C023",
+    "version": 1,
+    "owner": "Team",
+    "action": "revisit",
+    "object": "unresolved design and battery decisions",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will revisit unresolved design and battery decisions at the next meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C023",
+    "version": 2,
+    "owner": "Team",
+    "action": "revisit",
+    "object": "unresolved design and battery decisions",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team finalized key cost and component choices, including a lithium battery, and agreed on the button and interface specifications."
+      },
+      {
+        "source": "transcript",
+        "text": "The team reviewed the remote-control prototype and approved its overall design."
+      }
+    ],
+    "revision_of": "C023-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C024",
+    "version": 1,
+    "owner": "unknown",
+    "action": "complete",
+    "object": "the final questionnaire",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Complete the final questionnaire"
+      },
+      {
+        "source": "transcript",
+        "text": "The transcript does not assign these tasks to specific people."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2010d",
+    "commitment_id": "C025",
+    "version": 1,
+    "owner": "unknown",
+    "action": "complete",
+    "object": "the meeting summary",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Complete the final questionnaire and meeting summary."
+      },
+      {
+        "source": "transcript",
+        "text": "The transcript does not assign these tasks to specific people."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

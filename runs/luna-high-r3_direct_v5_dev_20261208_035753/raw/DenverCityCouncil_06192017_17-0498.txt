@@ -1,0 +1,70 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City Council",
+    "action": "approve",
+    "object": "rezoning",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I thank you all for the consideration and I respectfully request your approval"
+      },
+      {
+        "source": "transcript",
+        "text": "So we fully support this zoning change and I hope you'll vote yes."
+      },
+      {
+        "source": "transcript",
+        "text": "I would ask all my colleagues to please vote yes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Councilman Cashman",
+    "action": "support",
+    "object": "rezoning",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "It fits in so beautifully with the area. So I look forward to supporting this."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Council President",
+    "action": "support",
+    "object": "project",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "This is this is a project I'll be supporting for the for the obvious reasons stated above"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

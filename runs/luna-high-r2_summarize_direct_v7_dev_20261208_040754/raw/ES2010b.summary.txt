@@ -1,0 +1,7 @@
+The team reviewed user, marketing, and engineering research for a simpler, more appealing TV remote. The research suggested that people often find existing remotes unattractive or confusing and use only a small portion of their buttons. The design should therefore be easy to learn, suitable for a broad age range, and usable with little or no technical experience.
+
+The team decided to make the product a **TV-only remote**, with no DVD, TiVo, or stereo controls. Its core functions will include power, channel up/down, volume, mute, and number keys. The group also agreed to keep the button count low and add a menu function for less-used settings; channel and volume controls could also navigate menus. The remote should include the company’s branding, including its color and slogan. A large power button and larger, distinctive buttons were discussed as design preferences.
+
+Several choices remain open, including speech recognition, a “find my remote” feature, and whether the remote should use a charging base or ordinary batteries. These will need to be assessed against cost and design constraints. Detailed project financing and material pricing were deferred.
+
+After the meeting, the industrial designer will develop the components concept, the user-interface designer will develop the interface concept, and Marketing will do trend watching. The project manager will prepare the meeting minutes and send a questionnaire and summary; participants should reply to that email. Specific instructions for the individual work will come from each person’s coach.

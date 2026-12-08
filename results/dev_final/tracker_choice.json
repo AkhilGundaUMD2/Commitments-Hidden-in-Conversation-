@@ -1,0 +1,45 @@
+{
+  "title": "Tracker development on DEV (luna-high): prompt version and window size",
+  "out": "results/dev_final/tracker_choice.md",
+  "notes": [
+    "tracker_v1: v6 label definitions, output as operations. tracker_v2: + create a suggestion only for a concrete task (opinions and thinking aloud are not suggestions). tracker_v3: + in project meetings, agenda talk and loose design ideas are not commitments; revise only when the commitment itself changes. tracker_v4 (final): + in project meetings, presenting or reporting on assigned work means it is done (complete it). Exact texts: src/prompt.py (TRACKER_PROMPTS).",
+    "Window = words of NEW lines per call; context = words of earlier lines shown for context only. 400/120 was the first setting; 1000/200 the final one (config.yaml).",
+    "Path of the development: the King County test (v1 -> v2) fixed over-extraction of council remarks. The first full DEV run of v2 then showed AMI precision 0.30 (139 records for 49 gold: agenda talk, design ideas, repeated revisions of team plans). On ES2010, larger windows alone helped a little (F1 0.45 -> 0.50); the v3 prompt helped more (0.60 at 400 words, 0.62 at 1000 words, which is also cheapest). v3 with 1000-word windows was run 3 times on all of DEV: F1 0.64, but revision links only 0.26 (direct baseline 0.60): it issued 7-8 complete operations where the gold has 14 completions. In AMI, completion is mostly implicit (the person presents the work they were given), which a window-by-window reader misses. tracker_v4 says so: ES2010 F1 0.62 -> 0.73, links 0.29 -> 0.76; then 3 runs on all of DEV.",
+    "Decision (Dec 8): tracker_v4, 1000-word windows, 200 words of context."
+  ],
+  "groups": {
+    "tracker_v1, 400 (King County only)": [
+      "runs/trackertest-luna-high_tracker_v1_dev_20261208_033643"
+    ],
+    "tracker_v2, 400 (King County only)": [
+      "runs/trackertest-luna-high_tracker_v2_dev_20261208_035856"
+    ],
+    "tracker_v2, 400 (all DEV)": [
+      "runs/luna-high_tracker_v2_dev_20261208_040435",
+      "runs/luna-high-r2_tracker_v2_dev_20261208_041136",
+      "runs/luna-high-r3_tracker_v2_dev_20261208_041136"
+    ],
+    "tracker_v2, 1000 (ES2010 only)": [
+      "runs/tk-v2-w1000_tracker_v2_dev_20261208_042743"
+    ],
+    "tracker_v3, 400 (ES2010 only)": [
+      "runs/tk-v3-w400_tracker_v3_dev_20261208_042743"
+    ],
+    "tracker_v3, 1000 (ES2010 only)": [
+      "runs/tk-v3-w1000_tracker_v3_dev_20261208_042743"
+    ],
+    "tracker_v3, 1000 (all DEV)": [
+      "runs/luna-high-r1_tracker_v3_dev_20261208_043837",
+      "runs/luna-high-r2_tracker_v3_dev_20261208_043837",
+      "runs/luna-high-r3_tracker_v3_dev_20261208_043837"
+    ],
+    "tracker_v4, 1000 (ES2010 only)": [
+      "runs/tk-v4-w1000_tracker_v4_dev_20261208_045002"
+    ],
+    "tracker_v4, 1000 (all DEV, final)": [
+      "runs/luna-high-r1_tracker_v4_dev_20261208_045541",
+      "runs/luna-high-r2_tracker_v4_dev_20261208_045541",
+      "runs/luna-high-r3_tracker_v4_dev_20261208_045541"
+    ]
+  }
+}

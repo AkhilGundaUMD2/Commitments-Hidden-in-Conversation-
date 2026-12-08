@@ -1,0 +1,39 @@
+{
+  "credit_before": {
+    "usage": 0.805299575,
+    "limit": 100,
+    "limit_remaining": 99.194700425
+  },
+  "calls": [
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "length",
+      "prompt_tokens": 23819,
+      "completion_tokens": 32000,
+      "reasoning_tokens": 25200,
+      "cost": 0.0189773,
+      "seconds": 182.3,
+      "generation_id": "gen-1796719581-8quBQMixGZcaBimWQRh2"
+    },
+    {
+      "uid": "ES2010.retry",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 30648,
+      "completion_tokens": 13761,
+      "reasoning_tokens": 5178,
+      "cost": 0.007972585,
+      "seconds": 70.2,
+      "generation_id": "gen-1796719763-qr4Q4W8qTaeuQ3riP7uP"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.87380852,
+    "limit": 100,
+    "limit_remaining": 99.12619148
+  },
+  "stopped": null
+}

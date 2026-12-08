@@ -1,0 +1,5046 @@
+[
+  {
+    "document": "ES2010",
+    "corpus": "ami",
+    "predictions": [
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Team",
+        "action": "design",
+        "object": "new remote control",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We're gonna make a new remote control that's um original, trendy and also user-friendly."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C001",
+        "version": 2,
+        "owner": "Team",
+        "action": "design",
+        "object": "multifunctional remote control",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Well, we wanna make a multifunctional remote, right?"
+          },
+          {
+            "source": "transcript",
+            "text": "Right."
+          }
+        ],
+        "revision_of": "C001-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C001",
+        "version": 3,
+        "owner": "Team",
+        "action": "design",
+        "object": "TV-only remote control",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "First it's only going to be a T_V_ remote."
+          },
+          {
+            "source": "transcript",
+            "text": "It's not gonna be multi-functional."
+          }
+        ],
+        "revision_of": "C001-v2",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C001",
+        "version": 4,
+        "owner": "Team",
+        "action": "design",
+        "object": "TV-only remote control",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic."
+          },
+          {
+            "source": "transcript",
+            "text": "The whole thing lights up if you press any button"
+          }
+        ],
+        "revision_of": "C001-v3",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "Team",
+        "action": "make",
+        "object": "project plan",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We're gonna make a project plan"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Team",
+        "action": "figure out how to cover",
+        "object": "the different variances in signals",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So we'll have to figure it how to cover all the different variances in signals."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "unknown",
+        "action": "create",
+        "object": "instruction booklet",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And what we need an insanely good instruction booklet"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C005",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "think about",
+        "object": "working design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "uncertain",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the I_D_, which is who? Okay, you're going to think about the working design."
+          },
+          {
+            "source": "transcript",
+            "text": "Next meeting is gonna start in thirty minutes."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C006",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "technical functions design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And U_I_D_, the technical fun functions design,"
+          },
+          {
+            "source": "transcript",
+            "text": "making sure it does everything that we need the remote to do"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C006",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "technical functions design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Um well, the function of a remote control, as what uh we've been informed, is basically to send messages to the television set"
+          }
+        ],
+        "revision_of": "C006-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C007",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "prepare",
+        "object": "user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the marketing person, that's Courtney, is going to do the user requirements specification."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C007",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "prepare",
+        "object": "user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we tested a hundred subjects in our lab"
+          },
+          {
+            "source": "transcript",
+            "text": "So that's really what we need to do."
+          }
+        ],
+        "revision_of": "C007-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C008",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "take",
+        "object": "meeting minutes",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I am going to fulfil the role of secretary, take the meeting minutes."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C009",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "remote-control functions",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Gonna come to a decision on the functions of the remote control."
+          },
+          {
+            "source": "transcript",
+            "text": "So we've pretty much pared it down to on-off, volume, mute, channel up and down, um the numbers"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C010",
+        "version": 1,
+        "owner": "Team",
+        "action": "include",
+        "object": "company colour and company slogan on the remote",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we need to somehow include our colour and our company slogan on the remote."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C010",
+        "version": 2,
+        "owner": "Team",
+        "action": "include",
+        "object": "Real Reaction logo and colour scheme",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we need the Real Reaction logo and colour scheme obviously."
+          }
+        ],
+        "revision_of": "C010-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C010",
+        "version": 3,
+        "owner": "Team",
+        "action": "include",
+        "object": "Real Reaction logo and colour scheme",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And then at the bottom we have our logo. Um bright yellow sort of design with the R_R_ which will actually look like our logo."
+          }
+        ],
+        "revision_of": "C010-v2",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C011",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "target group",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "come to some decisions, definitive that we can all agree on, about um the target group"
+          },
+          {
+            "source": "transcript",
+            "text": "Okay, so we're going to go anywhere from kids to adult in the age range"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C012",
+        "version": 1,
+        "owner": "Team",
+        "action": "keep",
+        "object": "the number of buttons down",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'll make a note here that we wanna keep the number of buttons down."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C012",
+        "version": 2,
+        "owner": "Team",
+        "action": "keep",
+        "object": "the number of buttons down",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the two squared buttons are are two probably least used, menu, mute,"
+          },
+          {
+            "source": "transcript",
+            "text": "and these are the numbers, so our channel and our volume will be on either side."
+          }
+        ],
+        "revision_of": "C012-v1",
+        "uncertainty": false,
+        "grounding_score": 97.43589743589743
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C013",
+        "version": 1,
+        "owner": "unknown",
+        "action": "include",
+        "object": "a homing device",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I need we we need a like homing device."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C013",
+        "version": 2,
+        "owner": "Team",
+        "action": "include",
+        "object": "recognition for when the remote is lost",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I think we should just do um the recognition for when it's lost"
+          },
+          {
+            "source": "transcript",
+            "text": "we just want it to be a finder."
+          }
+        ],
+        "revision_of": "C013-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C013",
+        "version": 3,
+        "owner": "Team",
+        "action": "include",
+        "object": "recognition for when the remote is lost",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "and it does it have voice I mean the phrase recognition on it?"
+          },
+          {
+            "source": "transcript",
+            "text": "Yes. Right? We were able to do it with that kind of chip."
+          }
+        ],
+        "revision_of": "C013-v2",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C014",
+        "version": 1,
+        "owner": "unknown",
+        "action": "add",
+        "object": "a charging base",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "What if we gave it a charger?"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C015",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "whether the remote will use a charger or batteries",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we also need to deal with the issue you mentioned of speech recognition, if we want that."
+          },
+          {
+            "source": "transcript",
+            "text": "Is it going to have a charger, or is it going to be run strictly off batteries?"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C015",
+        "version": 2,
+        "owner": "Team",
+        "action": "decide",
+        "object": "to use batteries rather than a charging base",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Smaller, without"
+          },
+          {
+            "source": "transcript",
+            "text": "A battery like this guy."
+          }
+        ],
+        "revision_of": "C015-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C016",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "whether to include speech recognition",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we also need to deal with the issue you mentioned of speech recognition, if we want that."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C016",
+        "version": 2,
+        "owner": "Team",
+        "action": "decide",
+        "object": "whether to use speech recognition for remote-control commands or as a lost-remote finder",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I don't think we should do voice, I think we should just do um the recognition for when it's lost"
+          },
+          {
+            "source": "transcript",
+            "text": "we just want it to be a finder."
+          }
+        ],
+        "revision_of": "C016-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C017",
+        "version": 1,
+        "owner": "Team",
+        "action": "discuss",
+        "object": "project financing",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "later",
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we're gonna discuss the project financing later"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C017",
+        "version": 2,
+        "owner": "Team",
+        "action": "discuss",
+        "object": "project financing",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we're moving on to finance"
+          },
+          {
+            "source": "transcript",
+            "text": "we're gonna fill it in together based on what components we're including in our remote and see if it's under twelve fifty Euro."
+          }
+        ],
+        "revision_of": "C017-v1",
+        "uncertainty": false,
+        "grounding_score": 96.03174603174604
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C018",
+        "version": 1,
+        "owner": "Team",
+        "action": "reply to",
+        "object": "the questionnaire and summary email",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "After this meeting",
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "After this meeting we're gonna be sent a questionnaire and summary again which we need to reply to that e-mail."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C019",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "type up",
+        "object": "meeting minutes",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I'm gonna type up the minutes for this one as well."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C020",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "develop",
+        "object": "components concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The I_D_ is going to work on the components concept"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C020",
+        "version": 2,
+        "owner": "Industrial Designer",
+        "action": "develop",
+        "object": "components concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So basic remote operation runs as follows, press button makes connection with the power source and the rest of the circuit"
+          },
+          {
+            "source": "transcript",
+            "text": "Findings oh which were the required materials for the basic internal construction"
+          }
+        ],
+        "revision_of": "C020-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C021",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "user interface concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "U_I_D_ the user interface concept"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C021",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "user interface concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "looking at the interface concept, it's gonna be mostly examples of possibilities of where we can go with this."
+          }
+        ],
+        "revision_of": "C021-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C022",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "trend watching",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And you're gonna do some trend watching."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 87.17948717948718
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C022",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "trend watching",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, so trend watching."
+          },
+          {
+            "source": "transcript",
+            "text": "Right now customers want fancy versus functional."
+          }
+        ],
+        "revision_of": "C022-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C023",
+        "version": 1,
+        "owner": "Team",
+        "action": "reach a decision on",
+        "object": "remote-control concepts",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "after this meeting",
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "after this meeting the team will reach a decision on the concepts of the remote control."
+          },
+          {
+            "source": "transcript",
+            "text": "We all seem to be fairly in agreement about what we wanna do with this project"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C024",
+        "version": 1,
+        "owner": "unknown",
+        "action": "consider",
+        "object": "an old-fashioned telephone-dial design",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So what we could do is something like an old-fashioned telephone like this"
+          },
+          {
+            "source": "transcript",
+            "text": "So I mean that's just an idea if you guys like it."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C025",
+        "version": 1,
+        "owner": "unknown",
+        "action": "mass-produce",
+        "object": "the remote components",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the remote should be mass-produced"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C026",
+        "version": 1,
+        "owner": "unknown",
+        "action": "buy",
+        "object": "basic materials in bulk",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "basic materials should be bought en masse."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C027",
+        "version": 1,
+        "owner": "unknown",
+        "action": "use",
+        "object": "another company to produce components",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [
+          [
+            "another company can produce the required components at a less expensive rate"
+          ]
+        ],
+        "condition": "another company can produce the required components at a less expensive rate",
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "if we find another company who can produce the required chips, casing, L_E_D_, any additional materials we decide we require at a less expensive rate than we ourselves are producing, we should go for it."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C028",
+        "version": 1,
+        "owner": "unknown",
+        "action": "offer",
+        "object": "seasonal replaceable covers",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we could do f a cherry cover for this year and then i if next year is stripes or solids"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C029",
+        "version": 1,
+        "owner": "Team",
+        "action": "choose",
+        "object": "remote casing materials",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I think it's good to sell a basic thing and then sell options."
+          },
+          {
+            "source": "transcript",
+            "text": "So we could do like a b a hard base plastic, and then we could give two latex covers to start."
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C030",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "battery type",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We could think about it and come back to it next meeting."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C030",
+        "version": 2,
+        "owner": "Team",
+        "action": "choose",
+        "object": "a lithium battery",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Oh, let's just go for a lithium."
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah, let's let's do a lithium."
+          }
+        ],
+        "revision_of": "C030-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C031",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "develop",
+        "object": "look and feel design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The I_D_ is going to do the look and feel design"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C031",
+        "version": 2,
+        "owner": "Industrial Designer",
+        "action": "develop",
+        "object": "look and feel design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic."
+          },
+          {
+            "source": "transcript",
+            "text": "On off switch will be here and as you've noticed on our prototype"
+          }
+        ],
+        "revision_of": "C031-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C032",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "user interface design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the U_I_D_ the user interface design."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C032",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "develop",
+        "object": "user interface design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And then on the side you have the buttons. They're one button, but they kind of push up and down."
+          },
+          {
+            "source": "transcript",
+            "text": "The two squared buttons are are two probably least used, menu, mute,"
+          }
+        ],
+        "revision_of": "C032-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C033",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "product evaluation",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And you're gonna do some product evaluation."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C033",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "product evaluation",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Alright. Um so these are the criteria we're gonna ask, is it easy to use, is it fashionable"
+          },
+          {
+            "source": "transcript",
+            "text": "So, we're using the criteria uh for a seven point scale"
+          }
+        ],
+        "revision_of": "C033-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C034",
+        "version": 1,
+        "owner": "Industrial Designer, User Interface",
+        "action": "work together on",
+        "object": "a prototype using modelling clay",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C034",
+        "version": 2,
+        "owner": "Industrial Designer, User Interface",
+        "action": "make",
+        "object": "remote-control prototype",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "since our materials aren't exactly what we were going for, I'm just gonna translate what this all means for you."
+          },
+          {
+            "source": "transcript",
+            "text": "on our prototype um they've ended up with a curvature kind of"
+          }
+        ],
+        "revision_of": "C034-v1",
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C035",
+        "version": 1,
+        "owner": "Team",
+        "action": "fill in",
+        "object": "cost spreadsheet and determine whether the remote is under budget",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we're gonna fill it in together based on what components we're including in our remote and see if it's under twelve fifty Euro."
+          },
+          {
+            "source": "transcript",
+            "text": "We've got eleven point two."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 96.03174603174604
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C036",
+        "version": 1,
+        "owner": "Team",
+        "action": "evaluate",
+        "object": "the project process and result",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "now we're gonna talk about the project process um and whether or not we're satisfied with the whole process and the result."
+          },
+          {
+            "source": "transcript",
+            "text": "we've all been a pretty congenial team here, I think."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C037",
+        "version": 1,
+        "owner": "Team",
+        "action": "complete",
+        "object": "final questionnaire and meeting summary",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "now we're gonna complete the final questionnaire and meeting summary"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false,
+        "grounding_score": 100.0
+      }
+    ],
+    "gold": [
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C039",
+        "version": 1,
+        "owner": "Team",
+        "action": "make",
+        "object": "remote control",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, here is our project. We're gonna make a new remote control that's um original, trendy and also user-friendly."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C040",
+        "version": 1,
+        "owner": "Team",
+        "action": "figure out",
+        "object": "how to cover different device signals",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "It needs to be compatible 'cause universal remote controls are never universal."
+          },
+          {
+            "source": "transcript",
+            "text": "So we'll have to figure it how to cover all the different variances in signals."
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C041",
+        "version": 1,
+        "owner": "Team",
+        "action": "write",
+        "object": "instruction booklet",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And what we need an insanely good instruction booklet, because you always have to reconfigure all your contraptions to go with the remote anyways."
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah. 'Kay"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C004",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "battery type and size",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "What kinda battery would we want to use?"
+          },
+          {
+            "source": "transcript",
+            "text": "it's okay, we don't have to decide about it now, just as long as we remember battery type and size is important."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C001",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "think about",
+        "object": "working design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, you're going to think about the working design."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C002",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "work on",
+        "object": "technical functions design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And U_I_D_, the technical fun functions design,"
+          },
+          {
+            "source": "transcript",
+            "text": "making sure it does everything that we need the remote to do, the functionality of it, operating all those different things."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010a",
+        "commitment_id": "C003",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And the marketing person, that's Courtney, is going to do the user requirements specification."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C006",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "take and type up",
+        "object": "minutes for this functional design meeting",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "After the opening um I am going to fulfil the role of secretary, take the meeting minutes."
+          },
+          {
+            "source": "transcript",
+            "text": "And I'm gonna type up the minutes for this one as well."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C042",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "remote functions",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "gonna come to a decision on the functions of the remote control."
+          },
+          {
+            "source": "transcript",
+            "text": "So we've pretty much pared it down to on-off, volume, mute, channel up and down, um the numbers Yeah."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C043",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "save",
+        "object": "working design presentation in project documents",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Save it in the project documents."
+          },
+          {
+            "source": "transcript",
+            "text": "'Kay. I think it should be there, working design."
+          },
+          {
+            "source": "transcript",
+            "text": "Working design."
+          },
+          {
+            "source": "transcript",
+            "text": "There we go."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C002",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "work on",
+        "object": "technical functions design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Um well, the function of a remote control, as what uh we've been informed, is basically to send messages to the television set,"
+          }
+        ],
+        "revision_of": "C002-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C003",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "user requirements specification",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Now we have Courtney with the functional requirements."
+          },
+          {
+            "source": "transcript",
+            "text": "Yes, okay so we tested a hundred subjects in our lab,"
+          }
+        ],
+        "revision_of": "C003-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C044",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "components",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I think we should do something like maybe bigger and round like bubbles."
+          },
+          {
+            "source": "transcript",
+            "text": "Ovals. Yeah, yeah."
+          },
+          {
+            "source": "transcript",
+            "text": "We'll come to decision later about all the components that we need to include"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C040",
+        "version": 2,
+        "owner": "Team",
+        "action": "figure out",
+        "object": "how to cover different device signals",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "cancelled",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "New product requirements. First it's only going to be a T_V_ remote. We're trying not to over-complicate things. So no D_V_D_, no TiVo, no stereo."
+          },
+          {
+            "source": "transcript",
+            "text": "It's not gonna be multi-functional."
+          }
+        ],
+        "revision_of": "C040-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C045",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "target group",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So our target group is You mentioned um older people? Would it just be universal for everyone, you think?"
+          },
+          {
+            "source": "transcript",
+            "text": "Okay, so we're going to go anywhere from kids to adult in the age range"
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah, I think we need it all."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C004",
+        "version": 2,
+        "owner": "Team",
+        "action": "decide",
+        "object": "charger or battery power source",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay. I I think we can make a decision about that later. Uh we'll still put that as a point that we need to discuss."
+          },
+          {
+            "source": "transcript",
+            "text": "Is it going to have a charger, or is it going to be run strictly off batteries?"
+          }
+        ],
+        "revision_of": "C004-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C046",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide on",
+        "object": "speech recognition",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And we also need to deal with the issue you mentioned of speech recognition, if we want that."
+          },
+          {
+            "source": "transcript",
+            "text": "Right."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C005",
+        "version": 1,
+        "owner": "Team",
+        "action": "discuss",
+        "object": "project financing",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I guess, we're gonna discuss the project financing later, making sure that we can fit all of the stuff that we want to on our budget."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C007",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "work on",
+        "object": "components concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The I_D_ is going to work on the components concept,"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C008",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "work on",
+        "object": "user interface concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "um U_I_D_ the user interface concept,"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C009",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "trend watching",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "and you're going to do some trend watching."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C010",
+        "version": 1,
+        "owner": "Team",
+        "action": "reply to",
+        "object": "questionnaire and summary email",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "After this meeting we're gonna be sent a questionnaire and summary again which we need to reply to that e-mail."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010b",
+        "commitment_id": "C047",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "put",
+        "object": "first meeting minutes in project documents",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I put the minutes for the first meeting already in the project documents folder, if you'd like to review them."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C048",
+        "version": 1,
+        "owner": "Project Manager",
+        "action": "keep",
+        "object": "meeting notes",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Um we're gonna open it and I'm gonna keep the minutes as Project Manager."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C049",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "remote control concepts",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And then we are going to come to decision on the remote control concepts and then we're gonna close it up."
+          },
+          {
+            "source": "transcript",
+            "text": "'Kay, and just to reiterate um after this meeting the team will reach a decision on the concepts of the remote control."
+          },
+          {
+            "source": "transcript",
+            "text": "We all seem to be fairly in agreement about what we wanna do with this project so"
+          },
+          {
+            "source": "transcript",
+            "text": "So we could do like a b a hard base plastic, and then we could give two latex covers to start."
+          },
+          {
+            "source": "transcript",
+            "text": "the soft latex definitely is squishy."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C009",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "trend watching",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "customers want fancy versus functional"
+          },
+          {
+            "source": "transcript",
+            "text": "fifty eight per cent of the decision of what it should look like"
+          }
+        ],
+        "revision_of": "C009-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C008",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "work on",
+        "object": "user interface concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, um looking at the interface concept, it's gonna be mostly examples of possibilities of where we can go with this."
+          },
+          {
+            "source": "transcript",
+            "text": "That's it."
+          }
+        ],
+        "revision_of": "C008-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C007",
+        "version": 2,
+        "owner": "Industrial Designer",
+        "action": "work on",
+        "object": "components concept",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "It'll be copy of component design."
+          },
+          {
+            "source": "transcript",
+            "text": "'Kay. So basic remote operation runs as follows,"
+          },
+          {
+            "source": "transcript",
+            "text": "Transistors amplify that signal"
+          }
+        ],
+        "revision_of": "C007-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C050",
+        "version": 1,
+        "owner": "Team",
+        "action": "look at",
+        "object": "chip production cost",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "If it's within our price to get that kind of chip that would, you know, technology"
+          },
+          {
+            "source": "transcript",
+            "text": "So, I mean But, I guess, we have to look at w what our production cost is for the chip itself anyway."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C051",
+        "version": 1,
+        "owner": "Team",
+        "action": "decide",
+        "object": "buttons",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "We need to decide, well so we can figure how big it's gonna be, like exactly what buttons we want"
+          },
+          {
+            "source": "transcript",
+            "text": "Did we finalise what buttons we're including or we just everything that we said before?"
+          },
+          {
+            "source": "transcript",
+            "text": "I think there will be time for that later. I'm guessing."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C052",
+        "version": 1,
+        "owner": "Team",
+        "action": "focus on",
+        "object": "one design",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I I think we should just focus on one design and one concept right now.I'm"
+          },
+          {
+            "source": "transcript",
+            "text": "not sure that we'll have the time and money to produce a whole array of"
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah. Good plan."
+          },
+          {
+            "source": "transcript",
+            "text": "Good plan."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C053",
+        "version": 1,
+        "owner": "Team",
+        "action": "produce",
+        "object": "higher-end version",
+        "commitment_force": "suggestion",
+        "conditions_cnf": [
+          [
+            "remote is successful"
+          ]
+        ],
+        "condition": "remote is successful",
+        "deadline": null,
+        "status": "proposed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "If this was a successful remote, we might then produce a higher end version of it, I think."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C044",
+        "version": 2,
+        "owner": "Team",
+        "action": "decide",
+        "object": "casing materials and chip requirements",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "So we could do like a b a hard base plastic, and then we could give two latex covers to start."
+          },
+          {
+            "source": "transcript",
+            "text": "the soft latex definitely is squishy. That's in."
+          },
+          {
+            "source": "transcript",
+            "text": "Right. Right. Okay, and what kind of chip would we need for this guy?"
+          },
+          {
+            "source": "transcript",
+            "text": "That would be like a mid-class um Yeah."
+          },
+          {
+            "source": "transcript",
+            "text": "Oh, brilliant then."
+          }
+        ],
+        "revision_of": "C044-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C046",
+        "version": 2,
+        "owner": "Team",
+        "action": "decide on",
+        "object": "speech recognition",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I don't think we should do voice, I think we should just do um the recognition for when it's lost, you know."
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah, n n no, we just want it to be a finder."
+          }
+        ],
+        "revision_of": "C046-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C004",
+        "version": 3,
+        "owner": "Team",
+        "action": "decide",
+        "object": "battery type and size",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": "next meeting",
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Uh and what size batteries, double A_, triple A_?"
+          },
+          {
+            "source": "transcript",
+            "text": "We could think about it and come back to it next meeting."
+          },
+          {
+            "source": "transcript",
+            "text": "Okay. Yeah. Alright."
+          }
+        ],
+        "revision_of": "C004-v2",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C012",
+        "version": 1,
+        "owner": "Industrial Designer",
+        "action": "do",
+        "object": "look and feel design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The I_D_ is going to do the look and feel design,"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C013",
+        "version": 1,
+        "owner": "User Interface",
+        "action": "do",
+        "object": "user interface design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "the U_I_D_ the user interface design."
+          },
+          {
+            "source": "transcript",
+            "text": "We'll all talk about it, but I think, that's pretty much what you're gonna do, right?"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C051",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "decide",
+        "object": "buttons",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "I think you're going to get a lot of, I mean, the final say on what buttons get put We'll all talk about it, but I think, that's pretty much what you're gonna do, right?"
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah."
+          }
+        ],
+        "revision_of": "C051-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C014",
+        "version": 1,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "product evaluation",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "And you're gonna do some product evaluation."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010c",
+        "commitment_id": "C015",
+        "version": 1,
+        "owner": "Industrial Designer, User Interface",
+        "action": "build",
+        "object": "clay prototype",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "revised",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, and right now, the I_D_ and U_I_D_, you two are going to work together on a prototype using modelling clay."
+          },
+          {
+            "source": "transcript",
+            "text": "Great. Play Doh."
+          },
+          {
+            "source": "transcript",
+            "text": "Fun."
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C054",
+        "version": 1,
+        "owner": "Team",
+        "action": "evaluate",
+        "object": "project process",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Then we're going to evaluate the product and I think the whole production process"
+          },
+          {
+            "source": "transcript",
+            "text": "Now we're gonna talk about the project process um and whether or not we're satisfied with the whole process and the result."
+          },
+          {
+            "source": "transcript",
+            "text": "we evaluated the project"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C013",
+        "version": 2,
+        "owner": "User Interface",
+        "action": "do",
+        "object": "user interface design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Um and then the buttons are actually kind of poking through rather than on top."
+          },
+          {
+            "source": "transcript",
+            "text": "It is beautiful, and it's everything that we discussed."
+          },
+          {
+            "source": "transcript",
+            "text": "Okay. Well, since our materials aren't exactly what we were going for, I'm just gonna translate what this all means for you."
+          },
+          {
+            "source": "transcript",
+            "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic."
+          }
+        ],
+        "revision_of": "C013-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C015",
+        "version": 2,
+        "owner": "Industrial Designer, User Interface",
+        "action": "build",
+        "object": "clay prototype",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay. Well, since our materials aren't exactly what we were going for, I'm just gonna translate what this all means for you."
+          },
+          {
+            "source": "transcript",
+            "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic. Um then there's the latex cover, which is what you see as red. Um because it can be replaceable, we just kinda went with the colour."
+          },
+          {
+            "source": "transcript",
+            "text": "On off switch will be here and as you've noticed on our prototype um they've ended up with a curvature kind of, by concave sort of thing,"
+          }
+        ],
+        "revision_of": "C015-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C012",
+        "version": 2,
+        "owner": "Industrial Designer",
+        "action": "do",
+        "object": "look and feel design",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "The base is gonna be gunmetal gray, which is what we had decided, and it's gonna be plastic."
+          },
+          {
+            "source": "transcript",
+            "text": "It is beautiful, and it's everything that we discussed."
+          },
+          {
+            "source": "transcript",
+            "text": "On off switch will be here and as you've noticed on our prototype um they've ended up with a curvature kind of, by concave sort of thing,"
+          }
+        ],
+        "revision_of": "C012-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C051",
+        "version": 3,
+        "owner": "User Interface",
+        "action": "decide",
+        "object": "buttons",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Um the two squared buttons are are two probably least used, menu, mute,"
+          },
+          {
+            "source": "transcript",
+            "text": "and then these are the numbers, so our channel and our volume will be on either side."
+          },
+          {
+            "source": "transcript",
+            "text": "the buttons are actually kind of poking through rather than on top"
+          }
+        ],
+        "revision_of": "C051-v2",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C014",
+        "version": 2,
+        "owner": "Marketing",
+        "action": "do",
+        "object": "product evaluation",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "we're using the criteria uh for a seven point scale"
+          },
+          {
+            "source": "transcript",
+            "text": "okay, let's go for a three point five."
+          },
+          {
+            "source": "transcript",
+            "text": "we evaluated the project"
+          }
+        ],
+        "revision_of": "C014-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C005",
+        "version": 2,
+        "owner": "Team",
+        "action": "discuss",
+        "object": "project financing",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "Okay, so now uh we're moving on to finance, okay. I'm gonna show you an Excel spreadsheet and we're going to fill it in together based on what components we're including in our remote and see if it's under twelve fifty Euro."
+          },
+          {
+            "source": "transcript",
+            "text": "Mm. Well, we're under cost then. Alright."
+          }
+        ],
+        "revision_of": "C005-v1",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C004",
+        "version": 4,
+        "owner": "Team",
+        "action": "decide",
+        "object": "battery type and size",
+        "commitment_force": "intention",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "completed",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "But if it's a do you wanna go for this is where we need to make a final call on if it's a lithium or do we wanna go triple A_s, 'cause triple A_s we're gonna have t do more than one battery. Oh, let's just go for a lithium. What do you say?"
+          },
+          {
+            "source": "transcript",
+            "text": "Yeah, let's let's do a lithium."
+          }
+        ],
+        "revision_of": "C004-v3",
+        "uncertainty": false
+      },
+      {
+        "uid": "ES2010d",
+        "commitment_id": "C017",
+        "version": 1,
+        "owner": "Team",
+        "action": "complete",
+        "object": "final questionnaire and summary",
+        "commitment_force": "firm_commitment",
+        "conditions_cnf": [],
+        "condition": null,
+        "deadline": null,
+        "status": "active",
+        "evidence": [
+          {
+            "source": "transcript",
+            "text": "and now we're gonna complete the final questionnaire and meeting summary,"
+          }
+        ],
+        "revision_of": null,
+        "uncertainty": false
+      }
+    ],
+    "match": {
+      "pairs": [
+        {
+          "pred": "C001 v1",
+          "gold": "C039 v1",
+          "score": 0.9394,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C003 v1",
+          "gold": "C040 v1",
+          "score": 0.9685,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C004 v1",
+          "gold": "C041 v1",
+          "score": 0.9608,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C005 v1",
+          "gold": "C001 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "uncertain",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C006 v1",
+          "gold": "C002 v1",
+          "score": 0.9467,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C007 v1",
+          "gold": "C003 v1",
+          "score": 0.9815,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C001 v3",
+          "gold": "C040 v2",
+          "score": 0.6162,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": false,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "cancelled"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C006 v2",
+          "gold": "C002 v2",
+          "score": 0.9467,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C007 v2",
+          "gold": "C003 v2",
+          "score": 0.7921,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C008 v1",
+          "gold": "C006 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C009 v1",
+          "gold": "C042 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C011 v1",
+          "gold": "C045 v1",
+          "score": 0.8103,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C015 v1",
+          "gold": "C004 v2",
+          "score": 0.6848,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C016 v1",
+          "gold": "C046 v1",
+          "score": 0.9774,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C017 v1",
+          "gold": "C005 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C018 v1",
+          "gold": "C010 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C019 v1",
+          "gold": "C047 v1",
+          "score": 0.7158,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C020 v1",
+          "gold": "C007 v1",
+          "score": 0.9273,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C021 v1",
+          "gold": "C008 v1",
+          "score": 0.9385,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C022 v1",
+          "gold": "C009 v1",
+          "score": 0.9231,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C016 v2",
+          "gold": "C046 v2",
+          "score": 0.9096,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C020 v2",
+          "gold": "C007 v2",
+          "score": 0.6852,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C021 v2",
+          "gold": "C008 v2",
+          "score": 0.9385,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C022 v2",
+          "gold": "C009 v2",
+          "score": 0.8183,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C023 v1",
+          "gold": "C049 v1",
+          "score": 0.9472,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C029 v1",
+          "gold": "C044 v2",
+          "score": 0.7224,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C030 v1",
+          "gold": "C004 v3",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C031 v1",
+          "gold": "C012 v1",
+          "score": 0.9721,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C032 v1",
+          "gold": "C013 v1",
+          "score": 0.9733,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C033 v1",
+          "gold": "C014 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C034 v1",
+          "gold": "C015 v1",
+          "score": 0.9294,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C012 v2",
+          "gold": "C051 v3",
+          "score": 0.8458,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C017 v2",
+          "gold": "C005 v2",
+          "score": 0.9216,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C030 v2",
+          "gold": "C004 v4",
+          "score": 0.6708,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C031 v2",
+          "gold": "C012 v2",
+          "score": 0.8457,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C032 v2",
+          "gold": "C013 v2",
+          "score": 0.6724,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C033 v2",
+          "gold": "C014 v2",
+          "score": 0.7732,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C034 v2",
+          "gold": "C015 v2",
+          "score": 0.7212,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C036 v1",
+          "gold": "C054 v1",
+          "score": 0.9196,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C037 v1",
+          "gold": "C017 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [
+        "C001 v2",
+        "C001 v4",
+        "C002 v1",
+        "C010 v1",
+        "C010 v2",
+        "C010 v3",
+        "C012 v1",
+        "C013 v1",
+        "C013 v2",
+        "C013 v3",
+        "C014 v1",
+        "C015 v2",
+        "C024 v1",
+        "C025 v1",
+        "C026 v1",
+        "C027 v1",
+        "C028 v1",
+        "C035 v1"
+      ],
+      "unmatched_gold": [
+        "C004 v1",
+        "C043 v1",
+        "C044 v1",
+        "C048 v1",
+        "C050 v1",
+        "C051 v1",
+        "C052 v1",
+        "C053 v1",
+        "C051 v2"
+      ],
+      "links": {
+        "pred_links": 21,
+        "gold_links": 18,
+        "correct": 12,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 12,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "pairs": [
+        {
+          "pred": "C001 v2",
+          "gold": "C039 v1",
+          "score": 0.8788,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C003 v1",
+          "gold": "C040 v1",
+          "score": 0.9371,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C004 v1",
+          "gold": "C041 v1",
+          "score": 0.7216,
+          "fields": {
+            "owner_f1": 0.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": false,
+            "gold_owner_named": false,
+            "force_pair": [
+              "suggestion",
+              "suggestion"
+            ],
+            "status_pair": [
+              "proposed",
+              "proposed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C005 v1",
+          "gold": "C001 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "uncertain",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C006 v1",
+          "gold": "C002 v1",
+          "score": 0.8933,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C007 v1",
+          "gold": "C003 v1",
+          "score": 0.9631,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C006 v2",
+          "gold": "C002 v2",
+          "score": 0.8933,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C007 v2",
+          "gold": "C003 v2",
+          "score": 0.9631,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C008 v1",
+          "gold": "C047 v1",
+          "score": 0.8857,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": false,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "intention"
+            ],
+            "status_pair": [
+              "active",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C009 v1",
+          "gold": "C042 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C011 v1",
+          "gold": "C045 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C015 v1",
+          "gold": "C004 v2",
+          "score": 0.7053,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C016 v1",
+          "gold": "C046 v1",
+          "score": 0.9547,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C017 v1",
+          "gold": "C005 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C018 v1",
+          "gold": "C010 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C019 v1",
+          "gold": "C006 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C020 v1",
+          "gold": "C007 v1",
+          "score": 0.8545,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C021 v1",
+          "gold": "C008 v1",
+          "score": 0.8769,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C022 v1",
+          "gold": "C009 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C015 v2",
+          "gold": "C051 v1",
+          "score": 0.68,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": false,
+            "uncertainty": true,
+            "action": true,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C016 v2",
+          "gold": "C046 v2",
+          "score": 0.9547,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C020 v2",
+          "gold": "C007 v2",
+          "score": 0.8545,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C021 v2",
+          "gold": "C008 v2",
+          "score": 0.8769,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C022 v2",
+          "gold": "C009 v2",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C023 v1",
+          "gold": "C049 v1",
+          "score": 0.8943,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": false,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C029 v1",
+          "gold": "C044 v2",
+          "score": 0.7565,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C030 v1",
+          "gold": "C004 v3",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C031 v1",
+          "gold": "C012 v1",
+          "score": 0.9442,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C032 v1",
+          "gold": "C013 v1",
+          "score": 0.9467,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C033 v1",
+          "gold": "C014 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C034 v1",
+          "gold": "C015 v1",
+          "score": 0.8588,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "revised",
+              "revised"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C017 v2",
+          "gold": "C005 v2",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C030 v2",
+          "gold": "C004 v4",
+          "score": 0.6615,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C031 v2",
+          "gold": "C012 v2",
+          "score": 0.9442,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C032 v2",
+          "gold": "C013 v2",
+          "score": 0.9467,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C033 v2",
+          "gold": "C014 v2",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C034 v2",
+          "gold": "C015 v2",
+          "score": 0.6966,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": false,
+            "object": false,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": true,
+            "force_pair": [
+              "firm_commitment",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C036 v1",
+          "gold": "C054 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": true,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "intention"
+            ],
+            "status_pair": [
+              "completed",
+              "completed"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "pred": "C037 v1",
+          "gold": "C017 v1",
+          "score": 1.0,
+          "fields": {
+            "owner_f1": 1.0,
+            "commitment_force": false,
+            "status": true,
+            "uncertainty": true,
+            "action": true,
+            "object": true,
+            "condition": true,
+            "deadline": true,
+            "owner_relaxed": true,
+            "gold_owner_named": false,
+            "force_pair": [
+              "intention",
+              "firm_commitment"
+            ],
+            "status_pair": [
+              "active",
+              "active"
+            ],
+            "uncertainty_pair": [
+              false,
+              false
+            ]
+          }
+        }
+      ],
+      "unmatched_pred": [
+        "C001 v1",
+        "C001 v3",
+        "C001 v4",
+        "C002 v1",
+        "C010 v1",
+        "C010 v2",
+        "C010 v3",
+        "C012 v1",
+        "C012 v2",
+        "C013 v1",
+        "C013 v2",
+        "C013 v3",
+        "C014 v1",
+        "C024 v1",
+        "C025 v1",
+        "C026 v1",
+        "C027 v1",
+        "C028 v1",
+        "C035 v1"
+      ],
+      "unmatched_gold": [
+        "C004 v1",
+        "C043 v1",
+        "C044 v1",
+        "C040 v2",
+        "C048 v1",
+        "C050 v1",
+        "C052 v1",
+        "C053 v1",
+        "C051 v2",
+        "C051 v3"
+      ],
+      "links": {
+        "pred_links": 21,
+        "gold_links": 18,
+        "correct": 12,
+        "gold_cross_meeting": 17,
+        "correct_cross_meeting": 12,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council",
+    "action": "approve",
+    "object": "the rezoning",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I respectfully request your approval"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Council",
+    "action": "approve",
+    "object": "the rezoning",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I respectfully request your approval"
+      },
+      {
+        "source": "transcript",
+        "text": "12 Eyes Council Bill 498 has passed."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  }
+]

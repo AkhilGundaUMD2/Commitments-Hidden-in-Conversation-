@@ -1,0 +1,42 @@
+{
+    "title":  "Final prompt choice on DEV: direct_v5 vs. v6 vs. v7 (luna-high, repeated runs)",
+    "out":  "results/dev_final/prompt_choice.md",
+    "notes":  [
+                  "All runs: gpt-6-luna, reasoning effort high, DEV split, Dec 8 2026. Identical settings give different outputs (reasoning models take no temperature), so each prompt was run several times.",
+                  "direct_v5 = prompt of the model comparison. v6 and v7 add the MeetingBank owner convention (a council \u0027we should...\u0027 with no named doer has owner unknown, not Team): v6 by rewording the two Team lines, v7 as one added bullet with the AMI text unchanged. Exact texts: src/prompt.py.",
+                  "\u0027ES2010 only\u0027 runs cover just the AMI document (one call each); their MeetingBank columns are empty.",
+                  "The first direct_v6 attempt failed on a dropped connection (IncompleteRead) before ES2010 and is not used; src/model.py now retries that error.",
+                  "Decision (Dec 8): direct_v7 is the final prompt. Owner accuracy on MeetingBank rises from 0.26 (v5) to 0.83 and match2 F1 is unchanged (0.662 vs. 0.659); match F1 drops from 0.732 to 0.687 on average (every v5 run is above every v7 run, but only by 0.001 at the closest). The prompt should state the labeling convention the team uses, so the small extraction cost is accepted and reported.",
+                  "Run-to-run spread with identical settings is large: DEV F1 0.700-0.762 over 4 v5 runs; ES2010 F1 0.695-0.833 over 6 v5 runs. Differences of a few points between single runs are noise."
+              ],
+    "groups":  {
+                   "direct_v5 (all DEV)":  [
+                                               "runs/luna-high_direct_v5_dev_20261208_025333",
+                                               "runs/luna-high-r1_direct_v5_dev_20261208_035753",
+                                               "runs/luna-high-r2_direct_v5_dev_20261208_035753",
+                                               "runs/luna-high-r3_direct_v5_dev_20261208_035753"
+                                           ],
+                   "direct_v6 (all DEV)":  [
+                                               "runs/luna-high_direct_v6_dev_20261208_034018"
+                                           ],
+                   "direct_v7 (all DEV)":  [
+                                               "runs/luna-high-r1_direct_v7_dev_20261208_035155",
+                                               "runs/luna-high-r2_direct_v7_dev_20261208_035155",
+                                               "runs/luna-high-r3_direct_v7_dev_20261208_035155"
+                                           ],
+                   "direct_v5 (ES2010 only)":  [
+                                                   "runs/luna-high-rep1_direct_v5_dev_20261208_034618",
+                                                   "runs/luna-high-rep2_direct_v5_dev_20261208_034618"
+                                               ],
+                   "direct_v6 (ES2010 only)":  [
+                                                   "runs/luna-high-rep1_direct_v6_dev_20261208_034618",
+                                                   "runs/luna-high-rep2_direct_v6_dev_20261208_034618"
+                                               ]
+               },
+    "paired":  [
+                   [
+                       "direct_v5 (all DEV)",
+                       "direct_v7 (all DEV)"
+                   ]
+               ]
+}

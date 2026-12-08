@@ -1,0 +1,22 @@
+[
+  {
+    "uid": "DenverCityCouncil_06192017_17-0498",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council",
+    "action": "hold",
+    "object": "public hearing on Council Bill 613",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "June 26, 2017",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Council announced a required public hearing for June 26, 2017, on Council Bill 613"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

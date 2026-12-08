@@ -1,0 +1,243 @@
+{
+  "credit_before": {
+    "usage": 1.700939435,
+    "limit": 100,
+    "limit_remaining": 98.299060565
+  },
+  "calls": [
+    {
+      "uid": "ES2010#w1",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3626,
+      "completion_tokens": 215,
+      "reasoning_tokens": 208,
+      "cost": 0.000560675,
+      "seconds": 3.8,
+      "generation_id": "gen-1796723409-LPxuUGHxl7hYoSdsi90g"
+    },
+    {
+      "uid": "ES2010#w2",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3720,
+      "completion_tokens": 3393,
+      "reasoning_tokens": 2723,
+      "cost": 0.00188968,
+      "seconds": 21.1,
+      "generation_id": "gen-1796723413-H6YrSWQwXWJ1GuzDWQcp"
+    },
+    {
+      "uid": "ES2010#w3",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3894,
+      "completion_tokens": 1764,
+      "reasoning_tokens": 1552,
+      "cost": 0.00109693,
+      "seconds": 16.7,
+      "generation_id": "gen-1796723434-LCJ8t4WhOaCIdYNCe4Ve"
+    },
+    {
+      "uid": "ES2010#w4",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4195,
+      "completion_tokens": 1436,
+      "reasoning_tokens": 1355,
+      "cost": 0.000970555,
+      "seconds": 9.9,
+      "generation_id": "gen-1796723450-mQrUAijIj0iG5JEK0QDz"
+    },
+    {
+      "uid": "ES2010#w5",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4298,
+      "completion_tokens": 2023,
+      "reasoning_tokens": 1848,
+      "cost": 0.00127693,
+      "seconds": 13.3,
+      "generation_id": "gen-1796723460-fPg4teDDf6kLrrTbrlso"
+    },
+    {
+      "uid": "ES2010#w6",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4215,
+      "completion_tokens": 2227,
+      "reasoning_tokens": 1970,
+      "cost": 0.001368555,
+      "seconds": 17.6,
+      "generation_id": "gen-1796723474-wtTCIuxOhnOnH4hAuFdJ"
+    },
+    {
+      "uid": "ES2010#w7",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4431,
+      "completion_tokens": 3256,
+      "reasoning_tokens": 2752,
+      "cost": 0.001910055,
+      "seconds": 25.5,
+      "generation_id": "gen-1796723491-m6UE9d2wDpbZ7buvjeYK"
+    },
+    {
+      "uid": "ES2010#w8",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3897,
+      "completion_tokens": 4486,
+      "reasoning_tokens": 3916,
+      "cost": 0.002458305,
+      "seconds": 27.7,
+      "generation_id": "gen-1796723517-WSusxOskYY4ulj9dlvOR"
+    },
+    {
+      "uid": "ES2010#w9",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4408,
+      "completion_tokens": 1428,
+      "reasoning_tokens": 1212,
+      "cost": 0.00099318,
+      "seconds": 16.5,
+      "generation_id": "gen-1796723545-1TS5Bef9nD8HK1CQqPtT"
+    },
+    {
+      "uid": "ES2010#w10",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4535,
+      "completion_tokens": 197,
+      "reasoning_tokens": 190,
+      "cost": 0.000393555,
+      "seconds": 2.4,
+      "generation_id": "gen-1796723561-QtOPskctyFIKqjjbVZ6B"
+    },
+    {
+      "uid": "ES2010#w11",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4836,
+      "completion_tokens": 3333,
+      "reasoning_tokens": 2745,
+      "cost": 0.00199918,
+      "seconds": 22.1,
+      "generation_id": "gen-1796723564-iiKg13ZH1rv806Zy6Anj"
+    },
+    {
+      "uid": "ES2010#w12",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5094,
+      "completion_tokens": 3023,
+      "reasoning_tokens": 2588,
+      "cost": 0.00187643,
+      "seconds": 20.3,
+      "generation_id": "gen-1796723586-6x3avHm4f95BF6rJhOY5"
+    },
+    {
+      "uid": "ES2010#w13",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5320,
+      "completion_tokens": 2670,
+      "reasoning_tokens": 2443,
+      "cost": 0.00172818,
+      "seconds": 16.7,
+      "generation_id": "gen-1796723606-MOe6nSgMTo520QGvrD9g"
+    },
+    {
+      "uid": "ES2010#w14",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5216,
+      "completion_tokens": 623,
+      "reasoning_tokens": 616,
+      "cost": 0.00069168,
+      "seconds": 5.3,
+      "generation_id": "gen-1796723623-O0SKmV00aKs1ZIRaMtg6"
+    },
+    {
+      "uid": "ES2010#w15",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4777,
+      "completion_tokens": 4151,
+      "reasoning_tokens": 3573,
+      "cost": 0.002400805,
+      "seconds": 28.5,
+      "generation_id": "gen-1796723628-9vlcg8ZI0ZQAFVMhMvoU"
+    },
+    {
+      "uid": "ES2010#w16",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5293,
+      "completion_tokens": 3365,
+      "reasoning_tokens": 2903,
+      "cost": 0.002072305,
+      "seconds": 22.2,
+      "generation_id": "gen-1796723657-e5S2pwdW9RJHo6xiNbkL"
+    },
+    {
+      "uid": "ES2010#w17",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5617,
+      "completion_tokens": 1203,
+      "reasoning_tokens": 1034,
+      "cost": 0.001031805,
+      "seconds": 10.8,
+      "generation_id": "gen-1796723679-7YAL94Lh7iLDNMDS6ENU"
+    },
+    {
+      "uid": "ES2010#w18",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5672,
+      "completion_tokens": 1992,
+      "reasoning_tokens": 1957,
+      "cost": 0.00143318,
+      "seconds": 16.8,
+      "generation_id": "gen-1796723690-L4YIjkQSFbmVYI74PUxk"
+    },
+    {
+      "uid": "ES2010#w19",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5148,
+      "completion_tokens": 1887,
+      "reasoning_tokens": 1547,
+      "cost": 0.00131518,
+      "seconds": 11.9,
+      "generation_id": "gen-1796723706-7tWm33WNmslt4bt7bp3w"
+    }
+  ],
+  "credit_after": {
+    "usage": 1.72565824,
+    "limit": 100,
+    "limit_remaining": 98.27434176
+  },
+  "stopped": null
+}

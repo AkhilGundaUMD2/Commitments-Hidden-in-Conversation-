@@ -1,0 +1,418 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Council Chair",
+    "action": "bring",
+    "object": "strategy to the full council and committee",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "July 15th",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the strategy that I would intend to bring to full council, to the full committee on July 15th"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "identify",
+    "object": "specific strategies with dollar amounts in the legislation",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like to see us do more than just pick three categories and defer to the executive branch"
+      },
+      {
+        "source": "transcript",
+        "text": "we shouldn't be afraid to identify specific strategies with dollar amounts in this legislation"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "include",
+    "object": "target-population commitments in the legislation across the education categories",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like to see some firm commitments in the legislation not worked out later by stakeholders, but what our expectations are about the population serve"
+      },
+      {
+        "source": "transcript",
+        "text": "I think it's important that the priority populations be the focus of every level of education."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "cap",
+    "object": "administrative costs at no more than 5%",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see admin costs no more than 5%."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "set aside",
+    "object": "1% for technical assistance for smaller organizations",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see 1% set aside for technical assistance for smaller organizations with less experience"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "create",
+    "object": "a carve out for King County facilities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see us have a specific carve out for our own facilities in King County."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "provide",
+    "object": "a direct allocation for young people in King County's custody",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to see those young people that are in King County's custody get a direct allocation in some way, shape or form."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "incorporate",
+    "object": "equitable access to physical education across all age ranges",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the equity in making sure of equitable access to physical education across all of the age ranges is a it's appealing."
+      },
+      {
+        "source": "transcript",
+        "text": "Figure out how we weave that in is something of interest."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "create",
+    "object": "a mechanism to support home-based child care providers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to make sure that we have some mechanism to provide support for those providers, whether it's through a grant program or something like that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "reflect",
+    "object": "the study in the proposal",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "when it comes",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think that we should see that study reflected in our proposal when when it comes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "set",
+    "object": "an evaluation period for the programs receiving funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "It's important that whatever we do, this is 15 years worth of funding, that we set a time as if it's a levy"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "evaluate",
+    "object": "the programs receiving funding",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "between now and the end of that time period",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we're going to evaluate the programs we're investing in between now and the end of that time period."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "adjust",
+    "object": "investments based on whether the programs are having the intended impact",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "see whether we're having the impact we want to have and adjust accordingly."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "develop",
+    "object": "a strong rationale for investment decisions",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we have to figure out a way, I think, to give a strong rationale for why we're investing, where we're investing."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "make",
+    "object": "the decision on how the money is distributed",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think we should be the ones making the decision on how the money is distributed to go out."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "ensure",
+    "object": "children are reached as early in life as possible, with attention to ACEs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it's important for me that we be really aware of Aces and making sure that we get to the children as early in life as possible"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "prioritize",
+    "object": "foster care children",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think we really need to do something with our foster care kids and to make them a huge priority."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "choose",
+    "object": "targeted program areas in early learning, K-12, and post-secondary",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we have to just choose targeted program areas in each of those three categories"
+      },
+      {
+        "source": "transcript",
+        "text": "but particularly K-12, that we focus the money."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "King County Council",
+    "action": "create",
+    "object": "endowments in the three education categories",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd like to suggest to my colleagues that we really look at having some some percentage of what we do go into creating endowments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Team",
+    "action": "take up",
+    "object": "the funding issue in committee again",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "Monday, July 15th",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "will be in committee on Monday, July 15th, when we take this issue up again."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

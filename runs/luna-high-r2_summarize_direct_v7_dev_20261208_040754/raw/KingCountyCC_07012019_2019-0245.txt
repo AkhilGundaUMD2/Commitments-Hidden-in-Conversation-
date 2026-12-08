@@ -1,0 +1,266 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prioritize",
+    "object": "capital projects",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Suggestions included prioritizing capital projects given uncertainty about future funding"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set",
+    "object": "clear expectations about whom funded programs serve",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "setting clear expectations about whom funded programs serve"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "limit to 5%",
+    "object": "administrative costs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "limiting administrative costs to 5%"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "reserve",
+    "object": "1% for technical assistance to smaller organizations",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "reserving 1% for technical assistance to smaller organizations"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "home-based child-care providers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "supporting home-based child-care providers"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "foster youth and youth in county custody",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "foster youth and youth in county custody"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "physical education access",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "physical education access"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "endowments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "endowments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "unknown",
+    "action": "evaluate",
+    "object": "programs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "over the funding period",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "evaluating programs over the funding period"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "unknown",
+    "action": "adjust",
+    "object": "investments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "results are available"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adjusting investments based on results"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "chair",
+    "action": "prepare",
+    "object": "a striker",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "July 15 meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The chair will use the discussion and community input to prepare a striker for the committee’s July 15 meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Members",
+    "action": "share",
+    "object": "additional ideas",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "before then",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members were invited to share additional ideas and work with the chair on the proposed strategies and targeting criteria before then."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Members",
+    "action": "work with the chair on",
+    "object": "the proposed strategies and targeting criteria",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "before then",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members were invited to share additional ideas and work with the chair on the proposed strategies and targeting criteria before then."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

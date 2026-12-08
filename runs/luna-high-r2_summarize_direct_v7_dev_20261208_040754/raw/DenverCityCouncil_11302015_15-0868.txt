@@ -1,0 +1,142 @@
+[
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "create",
+    "object": "broader city policy on disposing of municipal assets",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Council members also raised the need for a broader city policy on disposing of municipal assets."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "bring",
+    "object": "draft asset-disposition policy to council",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff said a draft is in progress and should come to council shortly."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "city staff",
+    "action": "send",
+    "object": "appraisal to Councilman Espinosa",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff will send Councilman Espinosa the appraisal"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "city staff",
+    "action": "confirm",
+    "object": "original deadline for RBI’s purchase option",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "confirm the original deadline for RBI’s purchase option."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "city staff",
+    "action": "check",
+    "object": "parcel wording",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff will check and correct the parcel wording"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "city staff",
+    "action": "correct",
+    "object": "parcel wording",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff will check and correct the parcel wording"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "city attorney",
+    "action": "determine",
+    "object": "whether an amendment is needed",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the next council action",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the city attorney will determine whether an amendment is needed before the next council action."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

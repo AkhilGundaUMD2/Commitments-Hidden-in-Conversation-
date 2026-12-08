@@ -1,0 +1,195 @@
+{
+  "credit_before": {
+    "usage": 0.739314845,
+    "limit": 100,
+    "limit_remaining": 99.260685155
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3039,
+      "completion_tokens": 461,
+      "reasoning_tokens": 223,
+      "cost": 0.0006103,
+      "seconds": 4.1,
+      "generation_id": "gen-1796719005-latFgSTJzzHVv2NGmqfX"
+    },
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2380,
+      "completion_tokens": 50,
+      "reasoning_tokens": 43,
+      "cost": 9.99e-05,
+      "seconds": 2.2,
+      "generation_id": "gen-1796719009-J8HzACgDolcgoptuCUma"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 383,
+      "completion_tokens": 290,
+      "reasoning_tokens": 138,
+      "cost": 0.0001833,
+      "seconds": 3.2,
+      "generation_id": "gen-1796719011-Bbdbzo4OvI4VQ2w9H4HU"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2294,
+      "completion_tokens": 399,
+      "reasoning_tokens": 203,
+      "cost": 0.00026365,
+      "seconds": 2.6,
+      "generation_id": "gen-1796719015-YaAATgKUTwEh1Cm1PrlR"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 1451,
+      "completion_tokens": 554,
+      "reasoning_tokens": 248,
+      "cost": 0.0004583,
+      "seconds": 5.1,
+      "generation_id": "gen-1796719017-mW7UHko7BBGsb8tD8UAq"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2448,
+      "completion_tokens": 4474,
+      "reasoning_tokens": 3687,
+      "cost": 0.0023204,
+      "seconds": 28.1,
+      "generation_id": "gen-1796719022-LtR7emonISkfaSWdwcdx"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 6075,
+      "completion_tokens": 599,
+      "reasoning_tokens": 309,
+      "cost": 0.0010588,
+      "seconds": 6.8,
+      "generation_id": "gen-1796719051-9tmFyJjytc70BxY2KgbO"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2433,
+      "completion_tokens": 5222,
+      "reasoning_tokens": 3046,
+      "cost": 0.002692525,
+      "seconds": 30.2,
+      "generation_id": "gen-1796719057-OfnLxg0DawY9vMbu65WH"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3091,
+      "completion_tokens": 409,
+      "reasoning_tokens": 158,
+      "cost": 0.0005908,
+      "seconds": 3.7,
+      "generation_id": "gen-1796719088-hRwiASxFEZgor7rsau1L"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2393,
+      "completion_tokens": 2471,
+      "reasoning_tokens": 1404,
+      "cost": 0.001312025,
+      "seconds": 14.2,
+      "generation_id": "gen-1796719091-RwxNCOdECN83Cp2vIR9D"
+    },
+    {
+      "uid": "ES2010a.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2286,
+      "completion_tokens": 404,
+      "reasoning_tokens": 175,
+      "cost": 0.000487675,
+      "seconds": 3.7,
+      "generation_id": "gen-1796719106-jNAtLqZbeOelJ1fM5jQn"
+    },
+    {
+      "uid": "ES2010b.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 6887,
+      "completion_tokens": 444,
+      "reasoning_tokens": 159,
+      "cost": 0.0010828,
+      "seconds": 4.2,
+      "generation_id": "gen-1796719109-5TPUeCIzPeZCMV69HB9X"
+    },
+    {
+      "uid": "ES2010c.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 7892,
+      "completion_tokens": 611,
+      "reasoning_tokens": 311,
+      "cost": 0.001291925,
+      "seconds": 6.0,
+      "generation_id": "gen-1796719113-z5phGqYSyEPQkvV2Uniy"
+    },
+    {
+      "uid": "ES2010d.summary",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4866,
+      "completion_tokens": 516,
+      "reasoning_tokens": 254,
+      "cost": 0.000866175,
+      "seconds": 5.1,
+      "generation_id": "gen-1796719119-uLAcADjXqQyl3RPRgDS2"
+    },
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3216,
+      "completion_tokens": 10969,
+      "reasoning_tokens": 6720,
+      "cost": 0.0056639,
+      "seconds": 64.2,
+      "generation_id": "gen-1796719125-611C72Rs26Yz2D42HtU5"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.777168485,
+    "limit": 100,
+    "limit_remaining": 99.222831515
+  },
+  "stopped": null
+}

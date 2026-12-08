@@ -1,0 +1,122 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "conduct",
+    "object": "audit of social equity fund spending",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Public commenters raised concerns about how social equity funds have been spent and requested an audit"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prepare",
+    "object": "report on planned spending",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requested an audit and a report on planned spending."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "dismiss",
+    "object": "cannabis program manager",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "called for the cannabis program manager’s dismissal"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "the city",
+    "action": "ease",
+    "object": "location-buffer restrictions",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "asked the city to ease location-buffer restrictions"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "adopt",
+    "object": "ten-year residency requirement",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "suggested a ten-year residency requirement"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "add",
+    "object": "scoring credit for long-term residents",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "added scoring credit for long-term residents"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

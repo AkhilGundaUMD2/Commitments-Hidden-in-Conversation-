@@ -1,0 +1,5 @@
+The team kicked off the design of a new remote control, outlining a process of functional design, conceptual design, and detailed design, with individual work followed by group reviews. The product is intended to be original, trendy, user-friendly, and multifunctional. The team discussed making it compatible with a wide range of devices, easy to configure, comfortable and ergonomic to hold, and visually modern while remaining simple to use.
+
+The stated targets are a €25 selling price, a maximum production cost of €12.50 per remote, and a €50 million profit goal. The product is intended for markets in the US, Europe, and Asia. AA batteries were favored as a practical option, but battery type and size were left undecided. The team also agreed to skip the whiteboard because its ink was not visible and use the on-screen tools instead.
+
+For the next meeting, scheduled to begin in 30 minutes, the industrial designer will develop the working design, the user interface designer will work on the technical and functional design, and marketing will prepare the user requirements specification. The project manager will email more specific instructions.

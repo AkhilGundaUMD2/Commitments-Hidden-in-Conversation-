@@ -1,0 +1,106 @@
+[
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "send",
+    "object": "appraisal to Councilman Espinosa",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff will send Councilman Espinosa the appraisal"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "city staff",
+    "action": "confirm",
+    "object": "when the original purchase option was due to expire",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "confirm when the original purchase option was due to expire"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "city staff",
+    "action": "check and correct",
+    "object": "the parcel wording",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff will check and correct the parcel wording"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "the attorney’s office",
+    "action": "determine",
+    "object": "whether an amendment is needed",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "with the attorney’s office determining whether an amendment is needed"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_11302015_15-0868",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "the city",
+    "action": "bring forward",
+    "object": "draft asset-disposition policy",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "shortly",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff said a draft is in progress and should come to council shortly."
+      },
+      {
+        "source": "transcript",
+        "text": "The city will bring forward its draft asset-disposition policy."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

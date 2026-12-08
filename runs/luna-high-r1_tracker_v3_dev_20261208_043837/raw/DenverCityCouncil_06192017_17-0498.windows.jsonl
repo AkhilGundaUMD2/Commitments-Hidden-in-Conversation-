@@ -1,0 +1,3 @@
+{"window": 1, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 881, "retried": false, "output": "[{\"op\":\"create\",\"record\":{\"owner\":\"unknown\",\"action\":\"approve\",\"object\":\"rezoning\",\"commitment_force\":\"suggestion\",\"conditions_cnf\":[],\"deadline\":null,\"status\":\"proposed\",\"uncertainty\":false},\"evidence\":[\"Staff finds all five criteria are met and recommends approval.\"]}]"}
+{"window": 2, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 937, "retried": false, "output": "[]"}
+{"window": 3, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 649, "retried": false, "output": "[{\"op\":\"complete\",\"id\":\"C001\",\"evidence\":[\"12 Eyes Council Bill 498 has passed.\"]}]"}

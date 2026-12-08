@@ -1,0 +1,378 @@
+{
+  "run": {
+    "system": "summarize",
+    "model": "openrouter/openai/gpt-6-luna",
+    "reasoning_effort": "high",
+    "prompt": "direct_v7",
+    "summary_prompt": "summary_v1",
+    "split": "dev",
+    "name": "luna-high-r3",
+    "temperature": null,
+    "seed": 0,
+    "max_tokens": 32000
+  },
+  "thresholds": {
+    "grounding_threshold": 90,
+    "match_threshold": 0.6,
+    "evidence_weight": 0.6,
+    "text_threshold": 80,
+    "match2_threshold": 0.6,
+    "match2_owner_weight": 0.2
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 0,
+    "unit": "meeting"
+  },
+  "documents": 6,
+  "meetings": 9,
+  "n_pred": 57,
+  "n_gold": 87,
+  "unsupported_rate": 0.9824561403508771,
+  "parse_failures": 0,
+  "invalid_records": 0,
+  "uid_reassigned": 0,
+  "match": {
+    "n_matched": 25,
+    "precision": 0.43859649122807015,
+    "recall": 0.28735632183908044,
+    "f1": 0.34722222222222215,
+    "f1_ci95": [
+      0.265,
+      0.423
+    ],
+    "fields": {
+      "force_acc": 0.8,
+      "status_acc": 0.52,
+      "uncertainty_acc": 0.96,
+      "action_acc": 0.32,
+      "object_acc": 0.76,
+      "deadline_acc": 0.84,
+      "condition_acc": 1.0,
+      "owner_f1": 0.62,
+      "owner_relaxed_acc": 0.72,
+      "named_owner_acc": 0.6923076923076923,
+      "named_owner_pairs": 13,
+      "force_kappa": 0.6675531914893618,
+      "status_kappa": 0.3670886075949368,
+      "status_completed": {
+        "f1": 0.5,
+        "gold": 3,
+        "pred": 1
+      },
+      "status_revised": {
+        "f1": 0.18181818181818182,
+        "gold": 10,
+        "pred": 1
+      },
+      "uncertainty_true": {
+        "f1": 0.0,
+        "gold": 1,
+        "pred": 0
+      }
+    },
+    "revisions": {
+      "pred_links": 4,
+      "gold_links": 18,
+      "correct": 1,
+      "gold_cross_meeting": 17,
+      "correct_cross_meeting": 1,
+      "broken_pred_links": 0,
+      "precision": 0.25,
+      "recall": 0.05555555555555555,
+      "f1": 0.0909090909090909,
+      "cross_meeting_recall": 0.058823529411764705
+    },
+    "by_corpus": {
+      "meetingbank": {
+        "n_pred": 28,
+        "n_gold": 38,
+        "n_matched": 9,
+        "precision": 0.32142857142857145,
+        "recall": 0.23684210526315788,
+        "f1": 0.2727272727272727,
+        "f1_ci95": [
+          0.19,
+          0.303
+        ],
+        "fields": {
+          "force_acc": 0.8888888888888888,
+          "status_acc": 0.8888888888888888,
+          "uncertainty_acc": 0.8888888888888888,
+          "action_acc": 0.5555555555555556,
+          "object_acc": 0.6666666666666666,
+          "deadline_acc": 0.7777777777777778,
+          "condition_acc": 1.0,
+          "owner_f1": 0.6666666666666666,
+          "owner_relaxed_acc": 0.6666666666666666,
+          "named_owner_acc": 0.0,
+          "named_owner_pairs": 3,
+          "force_kappa": 0.7692307692307692,
+          "status_kappa": 0.7692307692307692,
+          "status_completed": {
+            "f1": 0.0,
+            "gold": 1,
+            "pred": 0
+          },
+          "status_revised": {
+            "f1": null,
+            "gold": 0,
+            "pred": 0
+          },
+          "uncertainty_true": {
+            "f1": 0.0,
+            "gold": 1,
+            "pred": 0
+          }
+        },
+        "revisions": {
+          "pred_links": 0,
+          "gold_links": 0,
+          "correct": 0,
+          "gold_cross_meeting": 0,
+          "correct_cross_meeting": 0,
+          "broken_pred_links": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "cross_meeting_recall": null
+        }
+      },
+      "ami": {
+        "n_pred": 29,
+        "n_gold": 49,
+        "n_matched": 16,
+        "precision": 0.5517241379310345,
+        "recall": 0.32653061224489793,
+        "f1": 0.41025641025641024,
+        "f1_ci95": [
+          0.269,
+          0.486
+        ],
+        "fields": {
+          "force_acc": 0.75,
+          "status_acc": 0.3125,
+          "uncertainty_acc": 1.0,
+          "action_acc": 0.1875,
+          "object_acc": 0.8125,
+          "deadline_acc": 0.875,
+          "condition_acc": 1.0,
+          "owner_f1": 0.59375,
+          "owner_relaxed_acc": 0.75,
+          "named_owner_acc": 0.9,
+          "named_owner_pairs": 10,
+          "force_kappa": 0.4434782608695652,
+          "status_kappa": 0.08333333333333333,
+          "status_completed": {
+            "f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1
+          },
+          "status_revised": {
+            "f1": 0.18181818181818182,
+            "gold": 10,
+            "pred": 1
+          },
+          "uncertainty_true": {
+            "f1": null,
+            "gold": 0,
+            "pred": 0
+          }
+        },
+        "revisions": {
+          "pred_links": 4,
+          "gold_links": 18,
+          "correct": 1,
+          "gold_cross_meeting": 17,
+          "correct_cross_meeting": 1,
+          "broken_pred_links": 0,
+          "precision": 0.25,
+          "recall": 0.05555555555555555,
+          "f1": 0.0909090909090909,
+          "cross_meeting_recall": 0.058823529411764705
+        }
+      }
+    }
+  },
+  "match2": {
+    "n_matched": 32,
+    "precision": 0.5614035087719298,
+    "recall": 0.367816091954023,
+    "f1": 0.4444444444444445,
+    "f1_ci95": [
+      0.351,
+      0.549
+    ],
+    "fields": {
+      "force_acc": 0.875,
+      "status_acc": 0.5625,
+      "uncertainty_acc": 0.9375,
+      "action_acc": 0.25,
+      "object_acc": 0.65625,
+      "deadline_acc": 0.78125,
+      "condition_acc": 1.0,
+      "owner_f1": 0.671875,
+      "owner_relaxed_acc": 0.8125,
+      "named_owner_acc": 0.75,
+      "named_owner_pairs": 16,
+      "force_kappa": 0.8003120124804992,
+      "status_kappa": 0.42929936305732486,
+      "status_completed": {
+        "f1": 0.5714285714285715,
+        "gold": 5,
+        "pred": 2
+      },
+      "status_revised": {
+        "f1": 0.2857142857142857,
+        "gold": 12,
+        "pred": 2
+      },
+      "uncertainty_true": {
+        "f1": 0.0,
+        "gold": 2,
+        "pred": 0
+      }
+    },
+    "revisions": {
+      "pred_links": 4,
+      "gold_links": 18,
+      "correct": 2,
+      "gold_cross_meeting": 17,
+      "correct_cross_meeting": 2,
+      "broken_pred_links": 0,
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "f1": 0.1818181818181818,
+      "cross_meeting_recall": 0.11764705882352941
+    },
+    "by_corpus": {
+      "meetingbank": {
+        "n_pred": 28,
+        "n_gold": 38,
+        "n_matched": 11,
+        "precision": 0.39285714285714285,
+        "recall": 0.2894736842105263,
+        "f1": 0.33333333333333337,
+        "f1_ci95": [
+          0.273,
+          0.455
+        ],
+        "fields": {
+          "force_acc": 0.9090909090909091,
+          "status_acc": 0.9090909090909091,
+          "uncertainty_acc": 0.8181818181818182,
+          "action_acc": 0.45454545454545453,
+          "object_acc": 0.5454545454545454,
+          "deadline_acc": 0.6363636363636364,
+          "condition_acc": 1.0,
+          "owner_f1": 0.7272727272727273,
+          "owner_relaxed_acc": 0.7272727272727273,
+          "named_owner_acc": 0.0,
+          "named_owner_pairs": 3,
+          "force_kappa": 0.7843137254901961,
+          "status_kappa": 0.7843137254901961,
+          "status_completed": {
+            "f1": 0.0,
+            "gold": 1,
+            "pred": 0
+          },
+          "status_revised": {
+            "f1": null,
+            "gold": 0,
+            "pred": 0
+          },
+          "uncertainty_true": {
+            "f1": 0.0,
+            "gold": 2,
+            "pred": 0
+          }
+        },
+        "revisions": {
+          "pred_links": 0,
+          "gold_links": 0,
+          "correct": 0,
+          "gold_cross_meeting": 0,
+          "correct_cross_meeting": 0,
+          "broken_pred_links": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "cross_meeting_recall": null
+        }
+      },
+      "ami": {
+        "n_pred": 29,
+        "n_gold": 49,
+        "n_matched": 21,
+        "precision": 0.7241379310344828,
+        "recall": 0.42857142857142855,
+        "f1": 0.5384615384615385,
+        "f1_ci95": [
+          0.406,
+          0.623
+        ],
+        "fields": {
+          "force_acc": 0.8571428571428571,
+          "status_acc": 0.38095238095238093,
+          "uncertainty_acc": 1.0,
+          "action_acc": 0.14285714285714285,
+          "object_acc": 0.7142857142857143,
+          "deadline_acc": 0.8571428571428571,
+          "condition_acc": 1.0,
+          "owner_f1": 0.6428571428571429,
+          "owner_relaxed_acc": 0.8571428571428571,
+          "named_owner_acc": 0.9230769230769231,
+          "named_owner_pairs": 13,
+          "force_kappa": 0.6999999999999998,
+          "status_kappa": 0.1702127659574468,
+          "status_completed": {
+            "f1": 0.6666666666666666,
+            "gold": 4,
+            "pred": 2
+          },
+          "status_revised": {
+            "f1": 0.2857142857142857,
+            "gold": 12,
+            "pred": 2
+          },
+          "uncertainty_true": {
+            "f1": null,
+            "gold": 0,
+            "pred": 0
+          }
+        },
+        "revisions": {
+          "pred_links": 4,
+          "gold_links": 18,
+          "correct": 2,
+          "gold_cross_meeting": 17,
+          "correct_cross_meeting": 2,
+          "broken_pred_links": 0,
+          "precision": 0.5,
+          "recall": 0.1111111111111111,
+          "f1": 0.1818181818181818,
+          "cross_meeting_recall": 0.11764705882352941
+        }
+      }
+    }
+  },
+  "cost": {
+    "calls": 15,
+    "cost_usd": 0.015491,
+    "prompt_tokens": 50994,
+    "completion_tokens": 29090,
+    "reasoning_tokens": 18131,
+    "seconds": 188.8,
+    "truncated_outputs": 0,
+    "credit_before": {
+      "usage": 1.091362965,
+      "limit": 100,
+      "limit_remaining": 98.908637035
+    },
+    "credit_after": {
+      "usage": 1.121980525,
+      "limit": 100,
+      "limit_remaining": 98.878019475
+    }
+  }
+}

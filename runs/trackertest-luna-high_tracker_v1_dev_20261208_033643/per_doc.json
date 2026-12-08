@@ -1,0 +1,52 @@
+[
+  {
+    "name": "KingCountyCC_07012019_2019-0245",
+    "corpus": "meetingbank",
+    "uids": [
+      "KingCountyCC_07012019_2019-0245"
+    ],
+    "n_pred": 45,
+    "n_gold": 20,
+    "n_ungrounded": 0,
+    "parse_failures": 0,
+    "n_invalid": 0,
+    "uid_reassigned": 0,
+    "cost_usd": 0.018573,
+    "match": {
+      "n_matched": 19,
+      "per_meeting": {
+        "KingCountyCC_07012019_2019-0245": {
+          "n_pred": 45,
+          "n_gold": 20,
+          "n_matched": 19
+        }
+      },
+      "links": {
+        "pred_links": 1,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    },
+    "match2": {
+      "n_matched": 17,
+      "per_meeting": {
+        "KingCountyCC_07012019_2019-0245": {
+          "n_pred": 45,
+          "n_gold": 20,
+          "n_matched": 17
+        }
+      },
+      "links": {
+        "pred_links": 1,
+        "gold_links": 0,
+        "correct": 0,
+        "gold_cross_meeting": 0,
+        "correct_cross_meeting": 0,
+        "broken_pred_links": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "credit_before": {
+    "usage": 0.881781105,
+    "limit": 100,
+    "limit_remaining": 99.118218895
+  },
+  "calls": [
+    {
+      "uid": "DenverCityCouncil_06192017_17-0498",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5094,
+      "completion_tokens": 7813,
+      "reasoning_tokens": 6732,
+      "cost": 0.00395771,
+      "seconds": 46.8,
+      "generation_id": "gen-1796719918-axZ5cQ7wSwOAtOxK7Xww"
+    },
+    {
+      "uid": "DenverCityCouncil_07082019_19-0296",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2438,
+      "completion_tokens": 667,
+      "reasoning_tokens": 459,
+      "cost": 0.00035815,
+      "seconds": 6.5,
+      "generation_id": "gen-1796719964-LjTG7MYMKQzTWq6nZvGK"
+    },
+    {
+      "uid": "DenverCityCouncil_11302015_15-0868",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3506,
+      "completion_tokens": 3380,
+      "reasoning_tokens": 2526,
+      "cost": 0.00172533,
+      "seconds": 18.7,
+      "generation_id": "gen-1796719971-YsUIuUX1BNz3jKxkO6j0"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 8131,
+      "completion_tokens": 11325,
+      "reasoning_tokens": 6444,
+      "cost": 0.00574408,
+      "seconds": 58.6,
+      "generation_id": "gen-1796719990-z7loXgkh7e7UGJwp5fUQ"
+    },
+    {
+      "uid": "LongBeachCC_05172022_22-0515",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5146,
+      "completion_tokens": 6843,
+      "reasoning_tokens": 4927,
+      "cost": 0.00347323,
+      "seconds": 38.0,
+      "generation_id": "gen-1796720049-ljvMGCICvDm6OHCJIHZ1"
+    },
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 23871,
+      "completion_tokens": 26552,
+      "reasoning_tokens": 18803,
+      "cost": 0.01351498,
+      "seconds": 142.9,
+      "generation_id": "gen-1796720086-DHFQC3OOuiMMn4X9Vd0U"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.93523355,
+    "limit": 100,
+    "limit_remaining": 99.06476645
+  },
+  "stopped": null
+}

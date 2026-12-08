@@ -1,0 +1,112 @@
+{
+  "model": "openrouter/openai/gpt-6-luna",
+  "reasoning_effort": "high",
+  "max_tokens": 32000,
+  "model_kwargs": {},
+  "prompt": "direct_v7",
+  "seed": 0,
+  "model_presets": {
+    "gpt-4o-mini": {
+      "model": "openrouter/openai/gpt-4o-mini",
+      "temperature": 0,
+      "max_tokens": 16000,
+      "seed": 0
+    },
+    "luna-low": {
+      "model": "openrouter/openai/gpt-6-luna",
+      "reasoning_effort": "low",
+      "max_tokens": 32000,
+      "seed": 0
+    },
+    "luna-high": {
+      "model": "openrouter/openai/gpt-6-luna",
+      "reasoning_effort": "high",
+      "max_tokens": 32000,
+      "seed": 0
+    },
+    "haiku-5.5": {
+      "model": "openrouter/anthropic/claude-haiku-5.5",
+      "reasoning_effort": "medium",
+      "max_tokens": 32000
+    },
+    "terra-medium": {
+      "model": "openrouter/openai/gpt-6.1-terra",
+      "reasoning_effort": "medium",
+      "max_tokens": 32000,
+      "seed": 0
+    },
+    "sol-medium": {
+      "model": "openrouter/openai/gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "max_tokens": 32000,
+      "seed": 0
+    }
+  },
+  "gold_path": "data/gold/gold.json",
+  "uids": [
+    "DenverCityCouncil_06192017_17-0498"
+  ],
+  "splits": {
+    "dev": [
+      "DenverCityCouncil_06192017_17-0498",
+      "DenverCityCouncil_07082019_19-0296",
+      "DenverCityCouncil_11302015_15-0868",
+      "KingCountyCC_07012019_2019-0245",
+      "LongBeachCC_05172022_22-0515",
+      "ES2010"
+    ],
+    "test": [
+      "AlamedaCC_07072015_2015-1793",
+      "AlamedaCC_12032019_2019-7447",
+      "AlamedaCC_12202016_2016-3633",
+      "DenverCityCouncil_03292022_22-0278",
+      "DenverCityCouncil_04062020_20-0262",
+      "KingCountyCC_07202022_2022-0197",
+      "SeattleCityCouncil_09242018_Res 31841",
+      "ES2006",
+      "ES2007"
+    ]
+  },
+  "excluded": [
+    "DenverCityCouncil_06152020_20-0488"
+  ],
+  "transcripts_path": null,
+  "hf_dataset": "lytang/MeetingBank-transcript",
+  "transcript_cache": "data/meetingbank/transcripts.json",
+  "ami_cache": "data/ami/transcripts.json",
+  "grounding_threshold": 90,
+  "match_threshold": 0.6,
+  "evidence_weight": 0.6,
+  "text_threshold": 80,
+  "match2_threshold": 0.6,
+  "match2_owner_weight": 0.2,
+  "runs_dir": "runs",
+  "temperature": null,
+  "mock": false,
+  "system": "direct",
+  "split": "dev",
+  "prompt_sha256": "23943880b0e2f34d",
+  "max_cost": 0.08,
+  "name": "luna-high-r2",
+  "prices": {
+    "id": "openai/gpt-6-luna",
+    "name": "OpenAI: GPT-6 Luna",
+    "pricing": {
+      "prompt": "0.0000001",
+      "completion": "0.0000005",
+      "web_search": "0.01",
+      "input_cache_read": "0.00000001",
+      "input_cache_write": "0.000000125",
+      "overrides": [
+        {
+          "min_prompt_tokens": 272000,
+          "prompt": "0.0000002",
+          "completion": "0.00000075",
+          "input_cache_read": "0.00000002",
+          "input_cache_write": "0.00000025"
+        }
+      ]
+    },
+    "context_length": 1050000
+  }
+}

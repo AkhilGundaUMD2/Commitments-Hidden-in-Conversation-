@@ -1,0 +1,231 @@
+{
+  "credit_before": {
+    "usage": 0.739314845,
+    "limit": 100,
+    "limit_remaining": 99.260685155
+  },
+  "calls": [
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w1",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2401,
+      "completion_tokens": 142,
+      "reasoning_tokens": 135,
+      "cost": 0.00037105,
+      "seconds": 2.2,
+      "generation_id": "gen-1796719006-U6p3Me95jlI8xG76YrUI"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w2",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2580,
+      "completion_tokens": 2259,
+      "reasoning_tokens": 1908,
+      "cost": 0.00121054,
+      "seconds": 14.0,
+      "generation_id": "gen-1796719008-rTQ5vM0HZXh5OF27shgF"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w3",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2388,
+      "completion_tokens": 34,
+      "reasoning_tokens": 27,
+      "cost": 7.404e-05,
+      "seconds": 1.2,
+      "generation_id": "gen-1796719022-Kr9yyiLfzT9v0INO8V13"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w4",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2812,
+      "completion_tokens": 1075,
+      "reasoning_tokens": 832,
+      "cost": 0.00064754,
+      "seconds": 6.6,
+      "generation_id": "gen-1796719023-DQCYHiHNX90rXdUhqIMV"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w5",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 2874,
+      "completion_tokens": 4438,
+      "reasoning_tokens": 3432,
+      "cost": 0.00233679,
+      "seconds": 25.0,
+      "generation_id": "gen-1796719030-MX1nk7kN9hKn9JTpyg5a"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w6",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3210,
+      "completion_tokens": 1686,
+      "reasoning_tokens": 1424,
+      "cost": 0.00100279,
+      "seconds": 10.0,
+      "generation_id": "gen-1796719055-m5Iy7nkmV5nRJWO9N0Fm"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w7",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3516,
+      "completion_tokens": 1359,
+      "reasoning_tokens": 1140,
+      "cost": 0.00087754,
+      "seconds": 9.2,
+      "generation_id": "gen-1796719065-atorKJi6jn7XoBGl3L5n"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w8",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3599,
+      "completion_tokens": 3180,
+      "reasoning_tokens": 2889,
+      "cost": 0.001798415,
+      "seconds": 20.0,
+      "generation_id": "gen-1796719074-vrBFZt9N1RGXaSdIVYTj"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w9",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3488,
+      "completion_tokens": 745,
+      "reasoning_tokens": 464,
+      "cost": 0.00056704,
+      "seconds": 5.4,
+      "generation_id": "gen-1796719094-S2SoyN1k8wq7yQJNbYkb"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w10",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3903,
+      "completion_tokens": 2019,
+      "reasoning_tokens": 1548,
+      "cost": 0.001255915,
+      "seconds": 12.1,
+      "generation_id": "gen-1796719100-ANF8hyhVj5V00OaVeIkh"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w11",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4110,
+      "completion_tokens": 1285,
+      "reasoning_tokens": 959,
+      "cost": 0.00091479,
+      "seconds": 10.1,
+      "generation_id": "gen-1796719112-SlkIfhqJNpOasuZtrPkC"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w12",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4324,
+      "completion_tokens": 835,
+      "reasoning_tokens": 828,
+      "cost": 0.00071654,
+      "seconds": 8.0,
+      "generation_id": "gen-1796719122-CV9CjhMQVcR6HYnYRiQn"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w13",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4316,
+      "completion_tokens": 3647,
+      "reasoning_tokens": 2588,
+      "cost": 0.00212154,
+      "seconds": 20.1,
+      "generation_id": "gen-1796719130-dDbFvoBp9jfuYPguZIef"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w14",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4822,
+      "completion_tokens": 1786,
+      "reasoning_tokens": 1619,
+      "cost": 0.00125429,
+      "seconds": 12.2,
+      "generation_id": "gen-1796719150-66mGbJjmVcc9cpFV4AOG"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w15",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4618,
+      "completion_tokens": 179,
+      "reasoning_tokens": 172,
+      "cost": 0.00042529,
+      "seconds": 3.2,
+      "generation_id": "gen-1796719162-FZQMuke011yj1ygdyYXH"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w16",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5075,
+      "completion_tokens": 1487,
+      "reasoning_tokens": 1363,
+      "cost": 0.001136415,
+      "seconds": 10.3,
+      "generation_id": "gen-1796719165-XXG4a4ZMu3wvdMCcOvQX"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w17",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 4774,
+      "completion_tokens": 638,
+      "reasoning_tokens": 396,
+      "cost": 0.00067429,
+      "seconds": 4.4,
+      "generation_id": "gen-1796719176-f0CO6wDGRW0cxZtxZRe2"
+    },
+    {
+      "uid": "KingCountyCC_07012019_2019-0245#w18",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5066,
+      "completion_tokens": 1592,
+      "reasoning_tokens": 1353,
+      "cost": 0.00118779,
+      "seconds": 9.3,
+      "generation_id": "gen-1796719180-B87JGJ3zsd5tyMomQw3X"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.778268065,
+    "limit": 100,
+    "limit_remaining": 99.221731935
+  },
+  "stopped": null
+}

@@ -1,0 +1,27 @@
+{
+  "credit_before": {
+    "usage": 0.8211471,
+    "limit": 100,
+    "limit_remaining": 99.1788529
+  },
+  "calls": [
+    {
+      "uid": "ES2010",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 23881,
+      "completion_tokens": 17478,
+      "reasoning_tokens": 9085,
+      "cost": 0.00897808,
+      "seconds": 103.0,
+      "generation_id": "gen-1796719581-63Kh7CVAMqMUDUh4fJxp"
+    }
+  ],
+  "credit_after": {
+    "usage": 0.8211471,
+    "limit": 100,
+    "limit_remaining": 99.1788529
+  },
+  "stopped": null
+}

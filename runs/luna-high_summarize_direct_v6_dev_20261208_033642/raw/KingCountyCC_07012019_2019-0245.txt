@@ -1,0 +1,282 @@
+[
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prioritize",
+    "object": "investments with lasting impact over spreading funds thinly",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members emphasized making investments with lasting impact over spreading funds thinly"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "identify",
+    "object": "specific strategies and amounts in the legislation",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "several supported identifying specific strategies and amounts in the legislation rather than leaving all choices to the executive branch."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "ensure",
+    "object": "investments across early learning, K–12, and postsecondary education reach the populations identified in the legislation",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "A recurring priority was ensuring that investments across early learning, K–12, and postsecondary education reach the populations identified in the legislation"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "use",
+    "object": "equity-focused decision-making",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members also called for equity-focused decision-making"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "measurable outcomes",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members also called for equity-focused decision-making, measurable outcomes"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "evaluate",
+    "object": "investments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "during the funding period",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "evaluation during the funding period so investments can be adjusted if they are not working"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "make",
+    "object": "capital investments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Suggested approaches included capital investments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "create",
+    "object": "endowments",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Suggested approaches included capital investments, endowments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "unknown",
+    "action": "support",
+    "object": "home-based childcare providers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "support for home-based childcare providers"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "services for young people in county custody",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "services for young people in county custody"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "targeted support for foster youth",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "targeted support for foster youth"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "unknown",
+    "action": "return",
+    "object": "draft framework to committee",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "July 15",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The chair said a draft framework is expected to return to committee on July 15."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "chair, interested councilmembers",
+    "action": "work through",
+    "object": "how to specify beneficiary criteria across all three education areas",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "Before then",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before then, the chair and interested councilmembers will continue working through issues raised in the discussion, including how to specify beneficiary criteria across all three education areas"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07012019_2019-0245",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "chair, interested councilmembers",
+    "action": "work through",
+    "object": "how to account for connections between them",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "Before then",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before then, the chair and interested councilmembers will continue working through issues raised in the discussion, including how to specify beneficiary criteria across all three education areas and how to account for connections between them."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

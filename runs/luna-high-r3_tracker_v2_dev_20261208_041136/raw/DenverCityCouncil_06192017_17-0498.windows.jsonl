@@ -1,0 +1,9 @@
+{"window": 1, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 77, "retried": false, "output": "[]"}
+{"window": 2, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 396, "retried": false, "output": "[]"}
+{"window": 3, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 369, "retried": false, "output": "[]"}
+{"window": 4, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 41, "retried": false, "output": "[]"}
+{"window": 5, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 397, "retried": false, "output": "[{\"op\":\"create\",\"record\":{\"owner\":\"unknown\",\"action\":\"change\",\"object\":\"zoning\",\"commitment_force\":\"suggestion\",\"conditions_cnf\":[],\"deadline\":null,\"status\":\"proposed\",\"uncertainty\":false},\"evidence\":[\"I'd like to change the zoning\"]}]"}
+{"window": 6, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 385, "retried": false, "output": "[]"}
+{"window": 7, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 304, "retried": false, "output": "[]"}
+{"window": 8, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 398, "retried": false, "output": "[]"}
+{"window": 9, "uid": "DenverCityCouncil_06192017_17-0498", "new_words": 104, "retried": false, "output": "[{\"op\":\"complete\",\"id\":\"C001\",\"evidence\":[\"Council Bill 498 has passed.\"]}]"}

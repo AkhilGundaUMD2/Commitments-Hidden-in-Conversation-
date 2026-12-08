@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "DenverCityCouncil_07082019_19-0296",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "periodic project updates to council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "at some point",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "at some point asking council to have project updates on where we're at in the scope of the project."
+      },
+      {
+        "source": "transcript",
+        "text": "having those periodic updates to council is going to be important"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

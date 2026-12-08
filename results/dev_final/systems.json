@@ -1,0 +1,41 @@
+{
+  "title": "The three systems on DEV with the final settings (luna-high, 3 runs each)",
+  "out": "results/dev_final/systems.md",
+  "notes": [
+    "Final settings, frozen before TEST: direct = direct_v7; summarize-then-extract = summary_v1 + direct_v7 on the summaries; tracker = tracker_v4 with 1000-word windows and 200 words of context. Model: gpt-6-luna, reasoning effort high (config.yaml).",
+    "Summarize-then-extract quotes the summaries, so its evidence is 'unsupported' by design and the evidence matcher (match) understates it; compare it under match2.",
+    "Repeated runs of one system differ (reasoning models take no temperature); group rows give the mean and range. The paired bootstrap pools each system's 3 runs per meeting.",
+    "DEV was used to tune all three systems, so these numbers are optimistic; TEST gives the real comparison."
+  ],
+  "groups": {
+    "direct": [
+      "runs/luna-high-r1_direct_v7_dev_20261208_035155",
+      "runs/luna-high-r2_direct_v7_dev_20261208_035155",
+      "runs/luna-high-r3_direct_v7_dev_20261208_035155"
+    ],
+    "summarize-then-extract": [
+      "runs/luna-high_summarize_direct_v7_dev_20261208_040435",
+      "runs/luna-high-r2_summarize_direct_v7_dev_20261208_040754",
+      "runs/luna-high-r3_summarize_direct_v7_dev_20261208_040754"
+    ],
+    "tracker": [
+      "runs/luna-high-r1_tracker_v4_dev_20261208_045541",
+      "runs/luna-high-r2_tracker_v4_dev_20261208_045541",
+      "runs/luna-high-r3_tracker_v4_dev_20261208_045541"
+    ]
+  },
+  "paired": [
+    [
+      "direct",
+      "summarize-then-extract"
+    ],
+    [
+      "direct",
+      "tracker"
+    ],
+    [
+      "tracker",
+      "summarize-then-extract"
+    ]
+  ]
+}

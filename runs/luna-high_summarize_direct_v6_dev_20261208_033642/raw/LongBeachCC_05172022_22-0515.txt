@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "conduct",
+    "object": "audit of social equity funding",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requested an audit"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "detailed accounting of planned expenditures",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requested ... a detailed accounting of planned expenditures"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "dismiss",
+    "object": "the cannabis program manager",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "called for the cannabis program manager’s dismissal"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "change",
+    "object": "location-buffer rules",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "urged changes to location-buffer rules"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "change",
+    "object": "residency criteria, including recognition of longer-term residents",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "urged changes to ... residency criteria, including recognition of longer-term residents"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "return",
+    "object": "the ordinance for final reading",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "a later regular council meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The next steps are to return the ordinance for final reading"
+      },
+      {
+        "source": "transcript",
+        "text": "with final reading scheduled for a later regular council meeting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "City Manager",
+    "action": "establish",
+    "object": "the RFP process under the authorizing resolution",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "for the City Manager to establish the RFP process under the authorizing resolution"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

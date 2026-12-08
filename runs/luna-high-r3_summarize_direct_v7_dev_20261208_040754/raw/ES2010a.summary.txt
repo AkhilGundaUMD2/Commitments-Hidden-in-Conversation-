@@ -1,0 +1,5 @@
+The kickoff meeting introduced the team, reviewed the design process, and set a goal of creating an original, trendy, user-friendly remote control. The team discussed making it a single remote for multiple devices, while recognizing that compatibility across different brands and signals—and clear setup instructions—would be important. They also emphasized an ergonomic shape and a high-tech appearance that remains simple to use.
+
+The commercial targets are a selling price of €25 per remote, a maximum production cost of €12.50 per unit, and a profit aim of €50 million. The product is intended for markets in the US, Europe, and Asia. Battery type and size were raised as design considerations, but no choice was made. The group also chose not to use the whiteboard because its writing was not visible.
+
+**Action items for the next meeting, scheduled in 30 minutes:** the industrial designer will develop the working design; the user interface designer will develop the technical and functional design; and marketing (Courtney) will prepare the user requirements specification. More specific instructions will be sent by email.

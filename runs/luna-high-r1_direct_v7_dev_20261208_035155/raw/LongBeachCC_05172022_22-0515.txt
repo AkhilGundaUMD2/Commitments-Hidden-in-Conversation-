@@ -1,0 +1,194 @@
+[
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "conduct",
+    "object": "an audit of funding intended to assist black social equity entrepreneurs",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we are requesting a full audit towards every means of funding that was appointed or supposed to be allotted to assist black social equity entrepreneurs in moving this process forward."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "prepare",
+    "object": "a report on how the $3 million in the pipeline for social equity planning will be expended",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Also, we want a fully drawn out report of how those funds, the $3 million in the pipeline for social equity planning on being expended also for the records."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "reduce",
+    "object": "the buffer between dispensaries",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there's a 200 gap within the buffer of other dispensaries."
+      },
+      {
+        "source": "transcript",
+        "text": "And so I would like that buffer to be set down so that."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "land based social equity entrepreneurs at the table for social equity matters",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "Going forward",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Going forward. Anything happening with social equity? We want to be at the table. You have to have us here."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "dismiss",
+    "object": "Emily Armstrong",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "immediately",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I want to recommend that you immediately dismiss her."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Jillian Xavier",
+    "action": "have an investigation done",
+    "object": "Emily Armstrong",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'll have an investigation done on her"
+      },
+      {
+        "source": "transcript",
+        "text": "I'm Jillian Xavier."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "bring",
+    "object": "someone with empathy for social equity applicants, such as an Indigenous person or a Latina",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "You need to bring somebody that look like me. Look like you. You know, indigenous person, a Latina. Valencia. Anybody besides somebody that has no empathy for us."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "set",
+    "object": "the residency requirement at ten years",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Currently, what is being proposed is a five year residency requirement. I believe this does not take into account the gentrification that has occurred in the city over the last 5 to 15 years. Ten years of residency is a better indicator of who has actually lived in disproportionate areas in the city of Long Beach."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "LongBeachCC_05172022_22-0515",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "additional scoring points for individuals who have lived in the areas for ten years or more",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "the ordinance does not reflect the ten year residency requirement"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "If the ordinance is not going to reflect the ten year residency requirement, at least the scoring system for the eight social equity dispensaries should provide additional points for those individuals that have lived in these areas for ten years or more."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]
