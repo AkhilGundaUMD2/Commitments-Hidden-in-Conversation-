@@ -12,7 +12,7 @@ from pathlib import Path
 
 import yaml
 
-from .load import load_gold, load_transcripts
+from .load import load_gold, load_transcripts, split_uids
 from .match import grounding_score, match, norm
 from .metrics import aggregate, score_pair
 from .model import get_model
@@ -82,6 +82,8 @@ def main():
     ap.add_argument("--config", default="config.yaml")
     ap.add_argument("--mock", action="store_true", help="use the mock model (no API calls)")
     ap.add_argument("--limit", type=int, help="only run the first N meetings")
+    ap.add_argument("--split", default="dev", choices=["dev", "test", "all"],
+                    help="meetings from config.yaml splits (default dev). Run test once, after the freeze")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
@@ -90,14 +92,22 @@ def main():
         cfg["mock"] = True
 
     gold = load_gold(cfg["gold_path"])
-    # Meetings with no gold records still count, so false positives are measured.
-    uids = sorted(set(cfg.get("uids") or []) | gold.keys())
+    if cfg.get("splits"):
+        # Every meeting of the split counts, with or without gold records, so false positives
+        # are measured.
+        uids = split_uids(cfg, args.split)
+        gold = {u: v for u, v in gold.items() if u in set(uids)}
+        cfg["split"] = args.split
+    else:
+        # Configs without splits (midterm runs): gold meetings plus the extra `uids`.
+        uids = sorted(set(cfg.get("uids") or []) | gold.keys())
     uids = uids[: args.limit] if args.limit else uids
     transcripts = load_transcripts(uids, cfg)
     model = get_model(cfg, gold)
 
     name = "mock" if cfg.get("mock") else re.sub(r"[^\w.-]", "_", cfg["model"])
-    out_dir = Path(cfg.get("runs_dir", "runs")) / f"{name}_{time.strftime('%Y%m%d_%H%M%S')}"
+    tag = f"{name}_{cfg['split']}" if cfg.get("split") else name
+    out_dir = Path(cfg.get("runs_dir", "runs")) / f"{tag}_{time.strftime('%Y%m%d_%H%M%S')}"
     raw_dir = out_dir / "raw"
     raw_dir.mkdir(parents=True)
     (out_dir / "config.json").write_text(json.dumps({**cfg, "prompt_version": PROMPT_VERSION}, indent=2))

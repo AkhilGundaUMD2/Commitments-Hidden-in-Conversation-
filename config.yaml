@@ -8,10 +8,36 @@ model_kwargs: {}
 
 gold_path: data/gold/gold.json
 
-# Meetings to evaluate in addition to those in the gold file. List meetings
-# with no commitments here so they are still scored for false positives.
+# Only used when `splits` (below) is absent, i.e. to reproduce midterm runs: meetings to
+# evaluate in addition to those in the gold file.
 uids:
   - DenverCityCouncil_06192017_17-0498
+
+# Data splits, fixed Dec 8 2026. Entries are adjudicated gold files: a MeetingBank meeting ID or
+# an AMI series (ES2010 = ES2010a-d, see data/ami/series.json). DEV is for tuning, as often as
+# needed; TEST is run once, after the freeze.
+splits:
+  dev:
+    - DenverCityCouncil_06192017_17-0498
+    - DenverCityCouncil_07082019_19-0296
+    - DenverCityCouncil_11302015_15-0868
+    - KingCountyCC_07012019_2019-0245
+    - LongBeachCC_05172022_22-0515
+    - ES2010
+  test:
+    - AlamedaCC_07072015_2015-1793
+    - AlamedaCC_12032019_2019-7447
+    - AlamedaCC_12202016_2016-3633
+    - DenverCityCouncil_03292022_22-0278
+    - DenverCityCouncil_04062020_20-0262
+    - KingCountyCC_07202022_2022-0197
+    - SeattleCityCouncil_09242018_Res 31841
+    - ES2006
+    - ES2007
+# Labeled by both annotators (so it counts in results/agreement/) but never adjudicated, so it is
+# in no split and not in gold.json.
+excluded:
+  - DenverCityCouncil_06152020_20-0488
 
 # Leave null to pull transcripts from Hugging Face MeetingBank (cached locally).
 # Or point at a JSON file of {uid: transcript}.

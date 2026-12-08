@@ -31,6 +31,16 @@ def load_gold(path):
     return dict(by_uid)
 
 
+def split_uids(cfg, split):
+    """Meeting IDs of a split in cfg['splits'] ('all' = every split). AMI series expand to their
+    meetings (data/ami/series.json), so 'ES2010' gives ES2010a-d."""
+    if split != "all" and split not in cfg["splits"]:
+        raise KeyError(f"No split {split!r} in config; have {sorted(cfg['splits'])}")
+    series = json.loads(Path(cfg.get("ami_series", "data/ami/series.json")).read_text(encoding="utf-8"))
+    names = [s for k, v in cfg["splits"].items() if split in (k, "all") for s in v]
+    return [u for s in names for u in series.get(s, [s])]
+
+
 SPEAKER_DATASET = "lytang/MeetingBank-transcript"
 SPEAKER_CSVS = ("train.csv", "val.csv", "test.csv")
 

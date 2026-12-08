@@ -36,11 +36,16 @@ AMI meetings (series ES2006, ES2007, ES2010, meetings a–d) come from QMSum and
 (Project Manager, Marketing, User Interface, Industrial Designer). The loader picks AMI IDs
 like `ES2006a` up automatically.
 
+Gold: humans write `data/gold/adjudicated/`; `python -m src.validate_gold` checks it strictly and
+`python -m src.build_gold` builds `data/gold/gold.json` (statistics in `results/gold/`). DEV and
+TEST meetings are listed under `splits` in `config.yaml`.
+
 ## Run
 ```
 python -m src.run --config config.yaml --mock   # smoke test; no API calls
-python -m src.run --config config.yaml          # real run
+python -m src.run --config config.yaml          # real run on DEV (the default split)
 python -m src.run --config config.yaml --limit 2
+python -m src.run --config config.yaml --split test   # once, after the freeze
 ```
 Mock mode with the bundled sample transcript: set `transcripts_path: data/sample_transcripts.json`.
 

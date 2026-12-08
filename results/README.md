@@ -6,6 +6,7 @@ it can be regenerated; nothing here is edited by hand. Raw system outputs stay i
 | Folder | What | Made by | Status |
 |---|---|---|---|
 | `agreement/` | Inter-annotator agreement on the frozen first pass (tag `first-pass`), plus the adjudication worksheets | `python -m src.agreement` | done |
+| `gold/` | Statistics of the adjudicated gold (`data/gold/gold.json`) for the paper's data section | `python -m src.build_gold` | done |
 
 ## `agreement/`
 
@@ -30,3 +31,14 @@ it can be regenerated; nothing here is edited by hand. Raw system outputs stay i
 
 **Reproduce:** check out tag `first-pass`, then run `python -m src.agreement`. Output is
 deterministic (seed 0). `report.md` records whether the annotation files matched the tag.
+
+## `gold/`
+
+| File | Contents |
+|---|---|
+| `report.md` | Dataset table (meetings, words, records, revisions per split and corpus), label distributions, gold vs. each first pass, per-file counts, notes for the paper |
+| `stats.json` | The same numbers, plus provenance (commit, sha256 of `gold.json` and `gold_midterm.json`, splits) |
+
+`gold.json` is built from `data/gold/adjudicated/` after the strict check in
+`python -m src.validate_gold`; the splits and the one excluded meeting are in `config.yaml`.
+Rebuilding gives the same output.

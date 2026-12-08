@@ -1,7 +1,9 @@
 # Gold annotations
 
 ```
-gold.json                 gold the pipeline scores against (config: gold_path)
+gold.json                 gold the pipeline scores against (config: gold_path); built from
+                          adjudicated/ by `python -m src.build_gold`, never edited by hand
+gold_midterm.json         gold used for the midterm runs, kept unchanged
 legacy_pre_guide.json     first gold, before the Annotation Guide (history only)
 annotations/
   annotator_a/
