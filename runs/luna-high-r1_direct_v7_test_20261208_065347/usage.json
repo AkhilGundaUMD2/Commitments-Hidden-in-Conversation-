@@ -1,0 +1,123 @@
+{
+  "credit_before": {
+    "usage": 1.864419,
+    "limit": 100,
+    "limit_remaining": 98.135581
+  },
+  "calls": [
+    {
+      "uid": "AlamedaCC_07072015_2015-1793",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3904,
+      "completion_tokens": 7060,
+      "reasoning_tokens": 5839,
+      "cost": 0.00356931,
+      "seconds": 40.6,
+      "generation_id": "gen-1796730831-GCDY3720Sw791wvMLcHO"
+    },
+    {
+      "uid": "AlamedaCC_12032019_2019-7447",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3518,
+      "completion_tokens": 3125,
+      "reasoning_tokens": 2631,
+      "cost": 0.00159795,
+      "seconds": 18.3,
+      "generation_id": "gen-1796730871-ajxdBbu69ya198ugdyMY"
+    },
+    {
+      "uid": "AlamedaCC_12202016_2016-3633",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3461,
+      "completion_tokens": 6022,
+      "reasoning_tokens": 4998,
+      "cost": 0.00304588,
+      "seconds": 35.0,
+      "generation_id": "gen-1796730889-MgHPIPDaZ9NeIX744baz"
+    },
+    {
+      "uid": "DenverCityCouncil_03292022_22-0278",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3594,
+      "completion_tokens": 3971,
+      "reasoning_tokens": 3106,
+      "cost": 0.00202171,
+      "seconds": 23.5,
+      "generation_id": "gen-1796730924-iygLcY7LM9kdVuPzfKSK"
+    },
+    {
+      "uid": "DenverCityCouncil_04062020_20-0262",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3451,
+      "completion_tokens": 495,
+      "reasoning_tokens": 488,
+      "cost": 0.00028228,
+      "seconds": 4.1,
+      "generation_id": "gen-1796730948-GlhvY2isIzWvueSfc0FM"
+    },
+    {
+      "uid": "KingCountyCC_07202022_2022-0197",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 5374,
+      "completion_tokens": 10218,
+      "reasoning_tokens": 8087,
+      "cost": 0.00516301,
+      "seconds": 58.4,
+      "generation_id": "gen-1796730952-se636W3wnQxgnjmSYl5u"
+    },
+    {
+      "uid": "SeattleCityCouncil_09242018_Res 31841",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 3670,
+      "completion_tokens": 4709,
+      "reasoning_tokens": 3646,
+      "cost": 0.00239147,
+      "seconds": 27.2,
+      "generation_id": "gen-1796731010-EdCnJdKcw8qIUQRoz3bp"
+    },
+    {
+      "uid": "ES2006",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 34614,
+      "completion_tokens": 16902,
+      "reasoning_tokens": 10091,
+      "cost": 0.0125563,
+      "seconds": 93.8,
+      "generation_id": "gen-1796731038-7OM59vkYyvS09VagIvw5"
+    },
+    {
+      "uid": "ES2007",
+      "model": "openai/gpt-6-luna",
+      "provider": "OpenAI",
+      "finish_reason": "stop",
+      "prompt_tokens": 26050,
+      "completion_tokens": 20203,
+      "reasoning_tokens": 14970,
+      "cost": 0.0131363,
+      "seconds": 115.1,
+      "generation_id": "gen-1796731133-svRMWHqItQMlVEcdWGcl"
+    }
+  ],
+  "credit_after": {
+    "usage": 2.050990305,
+    "limit": 100,
+    "limit_remaining": 97.949009695
+  },
+  "stopped": null
+}

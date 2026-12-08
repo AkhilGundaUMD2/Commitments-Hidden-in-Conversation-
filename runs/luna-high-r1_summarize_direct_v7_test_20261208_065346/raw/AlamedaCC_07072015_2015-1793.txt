@@ -1,0 +1,102 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "explore raising",
+    "object": "the transient occupancy tax above its current 10%",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The council considered a proposal to explore raising the transient occupancy tax above its current 10%"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "allow",
+    "object": "the public time to review the supporting exhibits",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members said they had received supporting exhibits too late to review them and wanted the public to have time to do so."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "the council",
+    "action": "bring back",
+    "object": "the matter with revised wording",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "in September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The council agreed to bring the matter back in September with revised wording."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "a letter from local property owners as an exhibit",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "A councilmember also requested that a letter from local property owners be included as an exhibit."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "the council",
+    "action": "consider",
+    "object": "Oakland’s tourism model",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "During public comment, a speaker supported an increase and urged the council to consider Oakland’s tourism model"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

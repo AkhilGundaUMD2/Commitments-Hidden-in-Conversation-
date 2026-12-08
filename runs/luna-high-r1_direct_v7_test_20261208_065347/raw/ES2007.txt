@@ -1,0 +1,718 @@
+[
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Team",
+    "action": "develop",
+    "object": "rough conception",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "by the end of this meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "by the end of this meeting we should have at least a a rough conception"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Team",
+    "action": "develop",
+    "object": "rough conception",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "by the end of this meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we definitely know how it's powered, we definitely know that um it's gonna be a simple buttons, we're not gonna be going for the new technological chip on print expensive things, so we've we're keeping the costs down. It's this rubber casing"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "work out",
+    "object": "buttons needed",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "so you gotta you go, you're you're gonna be the one that's working out what what buttons we need."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "design",
+    "object": "user interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C002",
+    "version": 3,
+    "owner": "User Interface",
+    "action": "design",
+    "object": "user interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the thumb button is the power button."
+      },
+      {
+        "source": "transcript",
+        "text": "Your index finger is channel up, middle finger is channel down, ring finger is volume up, your pinkie is volume down."
+      },
+      {
+        "source": "transcript",
+        "text": "there's a numeric keypad on the top so you can key directly to the to the channel if you want."
+      }
+    ],
+    "revision_of": "C002-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "work out",
+    "object": "the box the remote goes in",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Industrial Designer, you are the one, you know, you're gonna be working out kind of box it goes in"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "look and feel design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "from you Catherine wi your y y you know you're gonna be working on the the look and feel design."
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C003",
+    "version": 3,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "look and feel design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "We've got a cool prototype."
+      },
+      {
+        "source": "transcript",
+        "text": "we wanted it to be ergonomic and to be made out of rubber, very simple and easy to use"
+      },
+      {
+        "source": "transcript",
+        "text": "yeah, double curved"
+      }
+    ],
+    "revision_of": "C003-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "research",
+    "object": "what people want in a remote and which buttons are used more often",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "You're the one that's gotta go and find out do th do the research, see what people want in a remote, what buttons are used more often"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C004",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "present",
+    "object": "marketing research findings",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "for our marketing report uh we observed remote control users in a usability lab, and also gave so this is research and we also gave participants um questionnaires to fill out."
+      },
+      {
+        "source": "transcript",
+        "text": "these were the findings."
+      }
+    ],
+    "revision_of": "C004-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "make",
+    "object": "meeting notes",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm gonna be making notes"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "send",
+    "object": "meeting notes",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "sending them off to the powers that be"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "send",
+    "object": "an e-mail with their e-mail addresses",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Can you all d e-mail me your e-mail addresses?"
+      },
+      {
+        "source": "transcript",
+        "text": "but we'll send you an e-mail."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "come up with",
+    "object": "a couple of different ideas",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "next meeting",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Well, maybe you can come up with a few with a couple of different ideas?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "Team",
+    "action": "look into",
+    "object": "medical background on R_S_I_",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "see have a look if um there's any w any medical background we can find out about this."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "contact",
+    "object": "the legal department",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'll see if I can get see if I can get hold of them for the next meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Team",
+    "action": "choose",
+    "object": "energy source",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So we'll go for the battery."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C011",
+    "version": 2,
+    "owner": "Team",
+    "action": "choose",
+    "object": "energy source",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we're gonna go go back to um going with the kinetic thing"
+      },
+      {
+        "source": "transcript",
+        "text": "Yep."
+      },
+      {
+        "source": "transcript",
+        "text": "Yeah, that's great."
+      }
+    ],
+    "revision_of": "C011-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Team",
+    "action": "choose",
+    "object": "case material",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we've decided that we going for rubber for the case material."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Team",
+    "action": "choose",
+    "object": "case shape",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Yeah, so we want it rub rubber double curved."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Team",
+    "action": "choose",
+    "object": "simple rubber push-buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Yep, but we're going for the simple buttons."
+      },
+      {
+        "source": "transcript",
+        "text": "So rubber rubber keys, yeah."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "Team",
+    "action": "look into",
+    "object": "the lock key facility",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we're gonna as a sort of extra something on it, you know what what extra things are there extra things this product have? We'll look into this lock key facility"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C015",
+    "version": 2,
+    "owner": "Team",
+    "action": "look into",
+    "object": "the lock key facility",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "That's the lock button, has a L_ L_ on it"
+      }
+    ],
+    "revision_of": "C015-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "User Interface",
+    "action": "speak with",
+    "object": "the button department",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can speak with the button department"
+      },
+      {
+        "source": "transcript",
+        "text": "Yeah, the button that just does that, yeah."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "User Interface",
+    "action": "design",
+    "object": "user interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "look and feel design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "by the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "from you Catherine wi your y y you know you're gonna be working on the the look and feel design."
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface",
+    "action": "prepare",
+    "object": "physical ideas to show",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "you two are gonna be working together on this."
+      },
+      {
+        "source": "transcript",
+        "text": "for the next meeting be able to come in and show us some some i some physical ideas."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C017",
+    "version": 2,
+    "owner": "Industrial Designer, User Interface",
+    "action": "prepare",
+    "object": "physical ideas to show",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "We've got a cool prototype."
+      },
+      {
+        "source": "transcript",
+        "text": "So that's that's our end of things"
+      }
+    ],
+    "revision_of": "C017-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "carry out",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And you're gonna be working on the product evaluation."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C018",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "carry out",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Okay. So, evaluation. We're gonna do it all together so we evaluate each criteria."
+      },
+      {
+        "source": "transcript",
+        "text": "So, that's the evaluation, so I'd say Yay."
+      }
+    ],
+    "revision_of": "C018-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "talk to",
+    "object": "the bosses",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And I will be uh talking to the bosses, basically"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Team",
+    "action": "review",
+    "object": "costs",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "One thing I do need to do we need to look at, is the costs."
+      },
+      {
+        "source": "transcript",
+        "text": "That's gonna cost uh ten ten Euro seventy cents a unit to make."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "e-mail",
+    "object": "the cost information",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Let's just save this so I can e-mail it to you."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

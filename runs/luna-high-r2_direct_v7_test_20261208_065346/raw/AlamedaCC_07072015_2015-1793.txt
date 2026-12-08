@@ -1,0 +1,134 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city manager",
+    "action": "draft",
+    "object": "policy to increase the transient occupancy tax above 10% and dedicate revenues above the original 10% to specified visitor-serving activities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Considered directing the city manager to draft a policy to increase the transient occupancy tax above the current rate of 10%, with a portion of all of revenues attributable to the rate above the original 10% dedicated to specified voter serving activities."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "continue",
+    "object": "this matter",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "another council meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would respectfully request that this matter be continued to another council meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "attach",
+    "object": "letter as an exhibit",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I actually would like to see that letter attached as an exhibit"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "unknown",
+    "action": "bring back",
+    "object": "this matter for consideration",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "not until September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would suggest that it come back, but not until September."
+      },
+      {
+        "source": "transcript",
+        "text": "Yes."
+      },
+      {
+        "source": "transcript",
+        "text": "All right. But with the modification. So that it's something that we can consider."
+      },
+      {
+        "source": "transcript",
+        "text": "Sounds good to me. I'm fine."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "look at",
+    "object": "the Oakland model",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it would be nice if you could all in addition, look at the oakland model."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "a hotel tax increase as a possibility for Alameda",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I hope that we move forward and look at that look at this as a great possibility for Alameda."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

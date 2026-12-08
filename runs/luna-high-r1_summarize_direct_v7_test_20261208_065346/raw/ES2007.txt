@@ -1,0 +1,942 @@
+[
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "design",
+    "object": "a remote that controls a TV and connected devices",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Ideas included a remote that controls a TV and connected devices"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "use",
+    "object": "a compact sliding or flip-open design",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "a compact sliding or flip-open design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "a lock feature to prevent accidental button presses",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "a lock feature to prevent accidental button presses"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Team",
+    "action": "include",
+    "object": "a lock button",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "a numeric keypad, lock and mute buttons"
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "explore",
+    "object": "additional device control",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "additional device control remains an idea to explore"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "identify",
+    "object": "a distinctive market niche, such as users who benefit from larger or more accessible buttons",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "A distinctive market niche, such as users who benefit from larger or more accessible buttons, was also suggested."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Team",
+    "action": "prioritize",
+    "object": "a good-looking, ergonomic, easy-to-use TV remote",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The group leaned toward prioritizing a good-looking, ergonomic, easy-to-use TV remote"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "research",
+    "object": "user needs and commonly used buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "those designers will work together on research into user needs and commonly used buttons"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "focus on",
+    "object": "the physical form",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will focus on the physical form"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "User-Interface Designer",
+    "action": "consider",
+    "object": "the controls and layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the user-interface designer will consider the controls and layout"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "contribute to",
+    "object": "user requirements and market positioning",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "marketing will contribute to user requirements and market positioning"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Team",
+    "action": "continue",
+    "object": "the discussion",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for 30 minutes later",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team planned to continue the discussion at the next meeting, scheduled for 30 minutes later."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C006",
+    "version": 2,
+    "owner": "Team",
+    "action": "focus on",
+    "object": "a straightforward, affordable TV remote that is easy to use, ergonomic, and visually appealing",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The group agreed to focus on a straightforward, affordable TV remote that is easy to use, ergonomic, and visually appealing."
+      }
+    ],
+    "revision_of": "C006-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C011",
+    "version": 2,
+    "owner": "Team",
+    "action": "continue",
+    "object": "the discussion",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for 30 minutes later",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team reviewed the industrial design, user interface, and marketing research for a new television remote."
+      }
+    ],
+    "revision_of": "C011-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Team",
+    "action": "use",
+    "object": "infrared and batteries",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Infrared and batteries were preferred over Bluetooth and other more complex options."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "User-Interface Designer",
+    "action": "prioritize",
+    "object": "core controls such as volume, channel navigation, number keys, and mute",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The interface should prioritize core controls such as volume, channel navigation, number keys, and mute"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Catherine",
+    "action": "continue developing",
+    "object": "the physical design around the agreed basic approach",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Catherine will continue developing the physical design around the agreed basic approach."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "Gabriel",
+    "action": "refine",
+    "object": "the user-centered, ergonomic layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Gabriel will refine the user-centered, ergonomic layout"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "Gabriel",
+    "action": "look into",
+    "object": "a simple lock feature",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "look into a simple lock feature"
+      },
+      {
+        "source": "transcript",
+        "text": "a lock button was also left for further investigation"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Team",
+    "action": "look for",
+    "object": "medical guidance on potential repetitive-strain concerns",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the team will also look for medical guidance on potential repetitive-strain concerns"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "try to consult",
+    "object": "Legal",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "before the next meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the project manager will try to consult Legal before the next meeting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "consider ways to incorporate",
+    "object": "the company identity",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The designer and interface lead should consider ways to incorporate the company identity"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Team",
+    "action": "email",
+    "object": "their addresses to the project manager",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "participants will email their addresses to the project manager"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C006",
+    "version": 3,
+    "owner": "Team",
+    "action": "develop",
+    "object": "the TV remote design and prototype",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C006-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C012",
+    "version": 2,
+    "owner": "Team",
+    "action": "use",
+    "object": "a kinetic power source",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "later discussion shifted toward a kinetic power source—possibly generated by squeezing or handling the rubber casing"
+      },
+      {
+        "source": "transcript",
+        "text": "That idea was welcomed, but its feasibility still needs to be checked."
+      }
+    ],
+    "revision_of": "C012-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C013",
+    "version": 2,
+    "owner": "User-Interface Designer",
+    "action": "prioritize",
+    "object": "an uncluttered interface with a limited set of controls including power, channel and volume buttons, and a number pad",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The interface should stay uncluttered, with a limited set of controls including power, channel and volume buttons, and a number pad."
+      }
+    ],
+    "revision_of": "C013-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C014",
+    "version": 2,
+    "owner": "Catherine",
+    "action": "continue developing",
+    "object": "the physical design around the agreed basic approach",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Catherine will continue developing the physical design around the agreed basic approach."
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C014-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C015",
+    "version": 2,
+    "owner": "Gabriel",
+    "action": "refine",
+    "object": "the user-centered, ergonomic layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Gabriel will refine the user-centered, ergonomic layout"
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C015-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C019",
+    "version": 2,
+    "owner": "Team",
+    "action": "reflect",
+    "object": "the company’s recognizable branding",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The design should also reflect the company’s recognizable branding"
+      }
+    ],
+    "revision_of": "C019-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Team",
+    "action": "select",
+    "object": "a double-curved rubber case with simple rubber push-buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team agreed on a double-curved rubber case with simple rubber push-buttons"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C022",
+    "version": 1,
+    "owner": "unknown",
+    "action": "check",
+    "object": "the feasibility of a kinetic power source",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "its feasibility still needs to be checked"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C023",
+    "version": 1,
+    "owner": "Team",
+    "action": "offer",
+    "object": "a choice of restrained, bright or natural colors",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team favored offering a choice of restrained, bright or natural colors"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C024",
+    "version": 1,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "work together on",
+    "object": "the remote’s look, feel, and interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the industrial designer and user-interface designer will work together on the remote’s look, feel, and interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C025",
+    "version": 1,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "bring",
+    "object": "physical concepts or clay models",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "and bring physical concepts or clay models"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C026",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "work on",
+    "object": "product evaluation, including customer and color preferences",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will work on product evaluation, including customer and color preferences."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C027",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "speak with",
+    "object": "senior management",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will speak with senior management"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C028",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "keep",
+    "object": "the project coordinated",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "keep the project coordinated"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C008",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "focus on",
+    "object": "the physical form",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will focus on the physical form"
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C008-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C009",
+    "version": 2,
+    "owner": "User-Interface Designer",
+    "action": "consider",
+    "object": "the controls and layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the user-interface designer will consider the controls and layout"
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C009-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C012",
+    "version": 3,
+    "owner": "Team",
+    "action": "use",
+    "object": "a kinetic power source",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team initially favored standard batteries, but later discussion shifted toward a kinetic power source"
+      },
+      {
+        "source": "transcript",
+        "text": "The concept uses kinetic power and simple electronics."
+      }
+    ],
+    "revision_of": "C012-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C024",
+    "version": 2,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "work together on",
+    "object": "the remote’s look, feel, and interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the industrial designer and user-interface designer will work together on the remote’s look, feel, and interface"
+      },
+      {
+        "source": "transcript",
+        "text": "The team considered the product design and prototype complete"
+      }
+    ],
+    "revision_of": "C024-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C025",
+    "version": 2,
+    "owner": "Industrial Designer, User-Interface Designer",
+    "action": "bring",
+    "object": "physical concepts or clay models",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "and bring physical concepts or clay models"
+      },
+      {
+        "source": "transcript",
+        "text": "The team reviewed a prototype for a distinctive, ergonomic TV remote"
+      }
+    ],
+    "revision_of": "C025-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C029",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "save",
+    "object": "the costing information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will save"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C030",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "email",
+    "object": "the costing information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "email the costing information"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C031",
+    "version": 1,
+    "owner": "another department",
+    "action": "handle",
+    "object": "sales and profit forecasts",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "sales and profit forecasts will be handled by another department"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

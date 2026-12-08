@@ -1,0 +1,102 @@
+[
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Seattle Department of Transportation, Department of Construction Inspections, Seattle Center",
+    "action": "provide",
+    "object": "reports on transportation projects, their construction status and funding, and the process for administering the Transportation Management Plan",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "twice a year starting in June of 2019",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requesting reports from the Seattle Department of Transportation and the Department of Construction Inspections and the Seattle Center"
+      },
+      {
+        "source": "transcript",
+        "text": "It asks for some reporting back on the status of the construction of those projects and the funding associated with them, and ask those reports to be given back to the council twice a year starting in June of 2019."
+      },
+      {
+        "source": "transcript",
+        "text": "Those in favor of adopting the resolution as amended? Please vote I. I opposed the ayes have it."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Department of Transportation",
+    "action": "report",
+    "object": "missing network connections and planned streets for safe pedestrian and bike access throughout the Seattle Center area",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "ask the Department of Transportation to come back and say there are other connections to the network as there would be anywhere that are still missing. And we would like to make sure we have clarity on what those pieces are, what streets we had planned to build those to make sure there's there's a safe pedestrian and bike access throughout the whole Seattle center area."
+      },
+      {
+        "source": "transcript",
+        "text": "All those in favor of the amendment. Please vote I. I oppose. The ayes have it. The resolution is amended."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Department of Transportation",
+    "action": "make",
+    "object": "regular reports back to the council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "in the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the amendment also adds in some specific language about an expectation and requirement for the department to make regular reports back to the council"
+      },
+      {
+        "source": "transcript",
+        "text": "All those in favor of the amendment. Please vote I. I oppose. The ayes have it. The resolution is amended."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Department of Transportation",
+    "action": "work with",
+    "object": "the community in the transportation plan process",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "in the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the department to make regular reports back to the council and to work with the community in that process in the next two years."
+      },
+      {
+        "source": "transcript",
+        "text": "All those in favor of the amendment. Please vote I. I oppose. The ayes have it. The resolution is amended."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

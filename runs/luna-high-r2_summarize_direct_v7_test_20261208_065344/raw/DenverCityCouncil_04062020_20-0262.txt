@@ -1,0 +1,22 @@
+[
+  {
+    "uid": "DenverCityCouncil_04062020_20-0262",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "address",
+    "object": "technology or participation issue",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "before the April 13 consideration of Council Bill 262",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Address the technology or participation issue before the April 13 consideration of Council Bill 262"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

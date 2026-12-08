@@ -83,6 +83,8 @@ are in the sections below.
     saved only by the parse retry. ES2006 is 1.5× ES2010 (25.2k words, 68 gold records), so a
     cut-off answer there could lose half of the TEST gold. The cap only cuts output off, and the
     final DEV runs never reached it, so their results stand. The provider's maximum is 128,000.
+    *Afterwards:* on TEST the largest output was 27,347 tokens, so the old cap would not have
+    been reached either; the change removed a risk but changed no result.
 19. **TEST analysis plan, fixed before TEST** (Dec 8; decision rule confirmed by the team):
     - Per system, mean (min–max) over 3 runs: P/R/F1 under both matchers, overall and per
       corpus; revision-link F1 and cross-meeting link recall; named-owner and status accuracy;
@@ -244,6 +246,65 @@ are in the sections below.
 - DEV tuned all three systems (direct: 5 prompt versions; tracker: 4 versions + window size;
   summarize-then-extract: none beyond the shared extraction prompt), so DEV numbers are
   optimistic. TEST decides.
+
+## The three systems on TEST (run once, Dec 8) → `results/test/systems.md`
+
+Run once after the freeze, 3 runs per system, all 9 in parallel from commit `dbea2f3`. All 9
+passed `python -m src.freeze check` (settings, prompt fingerprints, gold hash, and git: frozen
+code, no uncommitted changes). No cut-off outputs (largest 27,347 tokens), no parse failures,
+no retries, no invalid records. Mean (min–max) over the 3 runs:
+
+| | `match` F1 | `match2` F1 | MeetingBank F1 | AMI F1 | Link F1 | Cross-mtg link R | Named owner acc | Status acc | Cost / run |
+|---|---|---|---|---|---|---|---|---|---|
+| direct | 0.585 (0.565–0.611) | 0.534 (0.524–0.551) | 0.567 | 0.592 | **0.30** | **0.37** | **0.80** | **0.82** | $0.045 |
+| tracker | **0.634** (0.623–0.651) | **0.552** (0.529–0.589) | **0.568** | **0.649** | 0.27 | 0.32 | 0.66 | 0.71 | $0.096 |
+| summarize-then-extract | 0.260 (0.227–0.283) | 0.347 (0.314–0.386) | 0.258 | 0.260 | 0.06 | 0.04 | 0.72 | 0.43 | $0.039 |
+
+**Planned comparisons** (paired bootstrap over the 15 TEST meetings, runs pooled; rule from
+decision log #19: claim a difference only if the 95% CI excludes 0 under both matchers):
+
+| Comparison | `match` A − B [95% CI] | `match2` A − B [95% CI] | Verdict |
+|---|---|---|---|
+| direct − summarize-then-extract | +0.325 [+0.252, +0.398] | +0.185 [+0.146, +0.228] | **direct better** |
+| tracker − summarize-then-extract | +0.374 [+0.273, +0.463] | +0.204 [+0.133, +0.268] | **tracker better** |
+| direct − tracker | −0.048 [−0.104, +0.011], p = 0.12 | −0.019 [−0.067, +0.046], p = 0.52 | **no difference detected** |
+
+(Pooled F1 in the bootstrap: direct 0.586 / 0.534, tracker 0.634 / 0.553, summarize 0.261 /
+0.348; it pools the runs' counts, so it can differ from the mean of runs in the third decimal.)
+
+**Descriptive observations (not tested; for the results and discussion sections):**
+- **Direct vs. tracker:** every tracker run beat every direct run on `match` F1 (0.623–0.651
+  vs. 0.565–0.611), but not on `match2` (ranges overlap), and the CI includes 0, so by the
+  rule we claim no difference. The tracker predicts more (150 vs. 119 records for 137 gold):
+  higher recall (0.664 vs. 0.547), slightly lower precision (0.607 vs. 0.630). Its edge is on
+  AMI (F1 0.649 vs. 0.592), not MeetingBank (0.568 vs. 0.567). One possible reason, to check
+  in the error analysis: direct reads a whole series (ES2006: 25k words) in one call and
+  under-extracts (on DEV it predicted 93 for 87 gold; on TEST 119 for 137), while the tracker
+  reads 1000-word windows.
+- **Direct is better on the fields of matched pairs:** named-owner accuracy 0.80 vs. 0.66,
+  status accuracy 0.82 vs. 0.71 (force equal, 0.73).
+- **Revision links are hard for every system:** link F1 0.30 / 0.27 / 0.06, cross-meeting link
+  recall 0.37 / 0.32 / 0.04 (direct / tracker / summarize), far below DEV (direct 0.60,
+  tracker 0.53). Described only (decision log #19). The tracker, built to follow commitments
+  over time, does not link revisions better than reading the whole series at once.
+- **Summarize-then-extract is far behind even under `match2`** (0.347): the summaries drop
+  commitments (`match2` recall 0.30). Its status accuracy is 0.43.
+- **DEV → TEST (`match` F1):** direct 0.687 → 0.585, tracker 0.670 → 0.634, summarize 0.351 →
+  0.260. Direct had the most DEV tuning (5 prompt versions) and dropped most, consistent with
+  DEV numbers being optimistic (#15); TEST also has more AMI (80%) and a longer series. The
+  two causes can't be separated.
+- **Robustness (decision log #9):** both matchers rank the systems the same way on TEST
+  (tracker ≥ direct ≫ summarize). On DEV it was direct ≥ tracker ≫ summarize: the order of the
+  top two flips between splits, consistent with no real difference between them; "both ≫
+  summarize-then-extract" holds everywhere.
+- **Reference point:** the annotators' first passes agreed at record F1 0.574 (`match`, draft
+  rules). Systems on TEST reach 0.585–0.634 against the adjudicated gold. Not the same
+  comparison (humans vs. each other, systems vs. gold), so mention with that caveat only.
+- **Tracker validation on TEST:** 10 of 460 operations rejected (7 creates and 2 completions
+  whose evidence was not in the transcript, 1 revision of a cancelled record). As on DEV, the
+  validation layer guarantees properties more than it catches errors.
+- **Cost and time per run:** direct $0.045, ~8 min; summarize $0.039, ~7 min; tracker $0.096,
+  ~18 min. TEST total $0.540 (9 runs).
 
 ## Network and cost bookkeeping
 

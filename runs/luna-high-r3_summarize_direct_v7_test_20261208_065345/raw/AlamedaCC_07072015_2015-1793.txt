@@ -1,0 +1,106 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "explore",
+    "object": "raising the transient occupancy tax above its current 10%, with revenue from any increase dedicated to visitor-serving activities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The council considered a referral to explore raising the transient occupancy tax above its current 10%, with revenue from any increase dedicated to visitor-serving activities."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "clarify",
+    "object": "the proposal’s wording and process",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "before the council considers directing staff to do further work",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the proposal’s wording and process should be clarified before the council considers directing staff to do further work."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "unknown",
+    "action": "revise",
+    "object": "referral language",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "for the September discussion",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The council agreed to postpone the discussion until September and return with revised referral language."
+      },
+      {
+        "source": "transcript",
+        "text": "Revise the referral language for the September discussion"
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "the materials",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "in advance",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "provide the materials in advance."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "a letter from local property owners as an exhibit",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "A councilmember also requested that a letter from local property owners be included as an exhibit; the transcript does not record a decision on that request."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

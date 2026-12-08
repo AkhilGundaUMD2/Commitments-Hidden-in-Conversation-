@@ -1,0 +1,138 @@
+[
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "report back",
+    "object": "Council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "no later than the first meeting in February",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "one council member urged staff to report back no later than the first meeting in February"
+      },
+      {
+        "source": "transcript",
+        "text": "another said they were satisfied with the update and did not favor setting a firm reporting date"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "FAS",
+    "action": "obtain",
+    "object": "audited financials",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "FAS is to obtain and provide its audited financials"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "FAS",
+    "action": "provide",
+    "object": "audited financials",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "FAS is to obtain and provide its audited financials"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "city consultant, city staff",
+    "action": "complete",
+    "object": "analysis",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "the full financial picture is available"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Staff said the analysis is waiting on FAS’s audited financial statements."
+      },
+      {
+        "source": "transcript",
+        "text": "Once the full financial picture is available, the consultant expects the work to take several weeks to about a month."
+      },
+      {
+        "source": "transcript",
+        "text": "the city’s consultant and staff are to complete the analysis"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "city consultant, city staff",
+    "action": "continue",
+    "object": "discussions with FAS",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the city’s consultant and staff are to complete the analysis and continue discussions with FAS"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "city consultant, city staff",
+    "action": "update",
+    "object": "Council",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "as soon as possible—ideally before March 1",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the city’s consultant and staff are to complete the analysis and continue discussions with FAS, then update Council as soon as possible—ideally before March 1"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  }
+]

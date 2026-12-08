@@ -1,0 +1,654 @@
+[
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "working design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, the Industrial Designer will work on the working design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "work on",
+    "object": "working design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer outlined the remote’s core components and how they interact"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "User Interface Designer",
+    "action": "work on",
+    "object": "technical-functions design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, the User Interface Designer on the technical-functions design"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "User Interface Designer",
+    "action": "work on",
+    "object": "technical-functions design",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The UI presentation identified power, channel selection and volume as the main functions"
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Marketing Expert",
+    "action": "work on",
+    "object": "user-requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before the next meeting, the Marketing Expert on the user-requirements specification"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Marketing Expert",
+    "action": "work on",
+    "object": "user-requirements specification",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before the next meeting",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The marketing presentation highlighted users’ interest in attractive, minimalist remotes"
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Team",
+    "action": "think about",
+    "object": "distinctive features for the remote",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Team members should also think about distinctive features for the remote."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "provide",
+    "object": "more specific instructions",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The Project Manager will provide more specific instructions"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006a",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Team",
+    "action": "meet",
+    "object": "again",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "in 30 minutes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the group is due to meet again in 30 minutes."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "components concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the components concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "look into",
+    "object": "the feasibility of voice recognition",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "look into the feasibility of voice recognition."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "UI designer",
+    "action": "work on",
+    "object": "a conceptual interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The UI designer will work on a conceptual interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "UI designer",
+    "action": "monitor",
+    "object": "relevant trends",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "and monitor relevant trends."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Team",
+    "action": "place",
+    "object": "their presentation in the shared project documents folder",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Each participant will place their presentation in the shared project documents folder."
+      },
+      {
+        "source": "transcript",
+        "text": "Anyone who has not yet done so should add their presentation to the project documents."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Team",
+    "action": "complete",
+    "object": "the questionnaire",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before lunch",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before lunch, the team will complete the questionnaire"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C012",
+    "version": 2,
+    "owner": "Team",
+    "action": "complete",
+    "object": "the final questionnaire",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "the final questionnaire is sent"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will complete the final questionnaire and meeting summary when they are sent"
+      }
+    ],
+    "revision_of": "C012-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Team",
+    "action": "prepare",
+    "object": "a short summary",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "Before lunch",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Before lunch, the team will complete the questionnaire and prepare a short summary"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C013",
+    "version": 2,
+    "owner": "Team",
+    "action": "complete",
+    "object": "the meeting summary",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "the meeting summary is sent"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will complete the final questionnaire and meeting summary when they are sent"
+      }
+    ],
+    "revision_of": "C013-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "compile",
+    "object": "the meeting minutes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the project manager will compile and share the meeting minutes"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "share",
+    "object": "the meeting minutes",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the project manager will compile and share the meeting minutes"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "notify",
+    "object": "the team by email that the meeting minutes are available",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "when they are available",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the project manager will compile and share the meeting minutes, notifying the team by email when they are available."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006b",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Team",
+    "action": "do",
+    "object": "individual work for 30 minutes",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "After lunch",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "After lunch, the team will have 30 minutes for individual work."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006c",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the look and feel",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "For the next stage, the Industrial Designer will develop the look and feel"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006c",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "User Interface Designer",
+    "action": "develop",
+    "object": "the interface",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the User Interface Designer will develop the interface"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006c",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Marketing Expert",
+    "action": "evaluate",
+    "object": "the product",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the Marketing Expert will evaluate the product."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006c",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface Designer",
+    "action": "work together on",
+    "object": "a modelling-clay prototype based on the agreed concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The two designers will also work together on a modelling-clay prototype based on the agreed concept"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C021",
+    "version": 2,
+    "owner": "Industrial Designer, User Interface Designer",
+    "action": "work together on",
+    "object": "a modelling-clay prototype based on the agreed concept",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team presented a prototype for a banana/vegetable-inspired rubber remote with a flip-open cover, an LCD, voice control, and a simple exterior button layout."
+      }
+    ],
+    "revision_of": "C021-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C022",
+    "version": 1,
+    "owner": "Team",
+    "action": "replace",
+    "object": "the costly sample speaker with a simple beeper",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the team agreed to drop the costly sample speaker in favor of a simple beeper, preserving a basic locate function"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C023",
+    "version": 1,
+    "owner": "Team",
+    "action": "replace",
+    "object": "the side scroll wheel with volume up/down buttons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "and to replace the side scroll wheel with volume up/down buttons."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C024",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "send",
+    "object": "the revised cost estimate to management",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will send the revised cost estimate to management"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C025",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "clarify",
+    "object": "whether the chosen color adds cost",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will send the revised cost estimate to management and clarify whether the chosen color adds cost."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2006d",
+    "commitment_id": "C026",
+    "version": 1,
+    "owner": "unknown",
+    "action": "follow up on",
+    "object": "left-handed usability",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "left-handed usability was flagged for possible follow-up."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

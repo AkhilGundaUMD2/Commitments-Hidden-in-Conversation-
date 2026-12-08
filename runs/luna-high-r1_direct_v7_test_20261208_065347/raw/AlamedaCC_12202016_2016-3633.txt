@@ -1,0 +1,114 @@
+[
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "report back",
+    "object": "an update to council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "no later than the first meeting in February",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would like to know when staff is planning to come back to give us an update"
+      },
+      {
+        "source": "transcript",
+        "text": "I think it's very important that staff report back to council and I would say no later than the I would actually say first meeting in February with an update"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "figure out",
+    "object": "a way to protect the animals in the shelter",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "lack of funds"
+      ]
+    ],
+    "deadline": "when March comes",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there is an interest on both sides to make sure that when March comes, if there is a lack of funds, that our first goal is to make sure that those animals are cared for"
+      },
+      {
+        "source": "transcript",
+        "text": "both sides are trying to figure out a way to protect the animals in the shelter"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "city staff",
+    "action": "collect",
+    "object": "the complete picture of the financial situation, including the audited financials",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "What we are trying to do right now is collect the information, the complete picture of the financial situation, and that includes the audited financials."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "city staff",
+    "action": "report back",
+    "object": "an update to council",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "as soon as possible",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "it's hard to actually predict. Well, exactly. You know, where we when we can return back to council, but we want to do it as soon as possible."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "city staff",
+    "action": "prepare and return",
+    "object": "an analysis declaring Sanctuary City policies and a resolution reaffirming the city's commitment to lesbian, gay, bisexual and transgender rights, religious freedoms, and social and economic justice",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "directing staff to return to council with an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register individuals based on their religious beliefs, and a resolution reaffirming the city's commitment to lesbian, gay, bisexual and transgender rights. Religious freedoms and social and economic justice."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  }
+]

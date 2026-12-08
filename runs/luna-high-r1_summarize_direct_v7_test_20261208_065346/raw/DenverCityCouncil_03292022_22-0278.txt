@@ -1,0 +1,82 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "court administrator",
+    "action": "provide",
+    "object": "demographic information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "offered to provide demographic information"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Councilmember Torres",
+    "action": "send",
+    "object": "the court its questions and parameters for the requested information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Councilmember Torres will send the court its questions and parameters for the requested information."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "the court",
+    "action": "gather",
+    "object": "the answers",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns to the agenda next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The court will gather and provide the answers—including relevant delinquency, balance, and demographic information—to the full council before the resolution returns to the agenda next week."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "the court",
+    "action": "provide",
+    "object": "the answers—including relevant delinquency, balance, and demographic information—to the full council",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns to the agenda next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The court will gather and provide the answers—including relevant delinquency, balance, and demographic information—to the full council before the resolution returns to the agenda next week."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

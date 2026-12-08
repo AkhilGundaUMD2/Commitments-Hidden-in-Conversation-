@@ -1,0 +1,66 @@
+[
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City departments",
+    "action": "report",
+    "object": "project status, funding, and coordination",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "twice a year, beginning in June 2019",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "City departments are to report to the council twice a year, beginning in June 2019, on project status, funding, and coordination."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "report",
+    "object": "missing network connections and how remaining needs could be prioritized through the Bike Master Plan and funded",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "over the following two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The amendment calls for SDOT to identify gaps in bike and pedestrian connections around Seattle Center, and to clarify how remaining needs could be prioritized through the Bike Master Plan and funded."
+      },
+      {
+        "source": "transcript",
+        "text": "SDOT is to report on missing network connections"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "engage",
+    "object": "the community in the transportation-planning process",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "over the following two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "SDOT is to report on missing network connections and engage the community in the transportation-planning process over the following two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

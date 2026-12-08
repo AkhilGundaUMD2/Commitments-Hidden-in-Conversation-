@@ -1,0 +1,614 @@
+[
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface Designer",
+    "action": "work together on",
+    "object": "user requirements and research, including which buttons people use most",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the User Interface Designer and Industrial Designer will work together on user requirements and research, including which buttons people use most"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "consider",
+    "object": "the product’s physical form",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the Industrial Designer will consider the product’s physical form"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "contribute",
+    "object": "user and market requirements",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will contribute user and market requirements"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Team",
+    "action": "refine",
+    "object": "the concept",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for about 30 minutes later",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will refine the concept"
+      },
+      {
+        "source": "transcript",
+        "text": "at the next meeting, scheduled for about 30 minutes later"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Team",
+    "action": "check feasibility",
+    "object": "the concept against the cost limit",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for about 30 minutes later",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "check feasibility against the cost limit"
+      },
+      {
+        "source": "transcript",
+        "text": "at the next meeting, scheduled for about 30 minutes later"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007a",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Team",
+    "action": "check",
+    "object": "the cost and feasibility of multi-device control",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Multi-device control remains an idea, but cost and feasibility need checking."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Team",
+    "action": "pursue",
+    "object": "a basic, affordable television remote that is safe, stylish, and easy to use",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team agreed to pursue a basic, affordable television remote that is safe, stylish, and easy to use."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "User Interface Designer",
+    "action": "look further into",
+    "object": "a simple lock mechanism",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The user-interface designer will look further into a simple lock mechanism"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "User Interface Designer",
+    "action": "look further into",
+    "object": "ergonomic layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The user-interface designer will look further into a simple lock mechanism and ergonomic layout."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C010",
+    "version": 1,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the product design, considering battery options and how to incorporate the company’s visual identity",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the product design, considering battery options and how to incorporate the company’s visual identity."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C011",
+    "version": 1,
+    "owner": "Marketing, Project Manager",
+    "action": "look into",
+    "object": "possible repetitive-strain concerns, including relevant medical guidance",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing and the project manager will look into possible repetitive-strain concerns, including relevant medical guidance and legal input."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C012",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "seek",
+    "object": "legal input",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the next meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will seek legal input before the next meeting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C013",
+    "version": 1,
+    "owner": "Team",
+    "action": "email",
+    "object": "contact details",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "asked team members to email their contact details"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007b",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Marketing",
+    "action": "contribute",
+    "object": "user and market requirements",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will contribute user and market requirements"
+      },
+      {
+        "source": "transcript",
+        "text": "Marketing reported findings from 100 participants"
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C014",
+    "version": 1,
+    "owner": "unknown",
+    "action": "position",
+    "object": "the product around comfort and reduced strain",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing also proposed positioning the product around comfort and reduced strain"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C015",
+    "version": 1,
+    "owner": "unknown",
+    "action": "substantiate",
+    "object": "the comfort and reduced-strain claim",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "that claim will need substantiation"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C016",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface Designer",
+    "action": "work together on",
+    "object": "the look, feel, and button layout",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the industrial designer and user-interface designer will work together on the look, feel, and button layout"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C017",
+    "version": 1,
+    "owner": "Industrial Designer, User Interface Designer",
+    "action": "bring",
+    "object": "physical concepts or clay models",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "to the next meeting",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "bring physical concepts or clay models to the next meeting"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C018",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "work on",
+    "object": "product evaluation",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will work on product evaluation and color considerations."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C019",
+    "version": 1,
+    "owner": "Marketing",
+    "action": "work on",
+    "object": "color considerations",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Marketing will work on product evaluation and color considerations."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C020",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "update",
+    "object": "senior staff",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The project manager will update senior staff"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C021",
+    "version": 1,
+    "owner": "Project Manager",
+    "action": "coordinate",
+    "object": "the work",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "coordinate the work"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C022",
+    "version": 1,
+    "owner": "Team",
+    "action": "confirm",
+    "object": "the feasibility and cost of kinetic power",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The feasibility and cost of kinetic power"
+      },
+      {
+        "source": "transcript",
+        "text": "remain to be confirmed"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007c",
+    "commitment_id": "C023",
+    "version": 1,
+    "owner": "Team",
+    "action": "confirm",
+    "object": "whether the lock button can be included",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "whether the lock button can be included, remain to be confirmed"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C024",
+    "version": 1,
+    "owner": "unknown",
+    "action": "hand over",
+    "object": "the product and its commercial and profit calculations to other departments",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the product and its commercial and profit calculations will be handed to other departments"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "consider",
+    "object": "the product’s physical form",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the Industrial Designer will consider the product’s physical form"
+      },
+      {
+        "source": "transcript",
+        "text": "The team presented a prototype for a distinctive, ergonomic TV remote: a double-curved rubber body with push-buttons arranged for finger access"
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C004",
+    "version": 2,
+    "owner": "Team",
+    "action": "refine",
+    "object": "the concept",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for about 30 minutes later",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The team will refine the concept"
+      },
+      {
+        "source": "transcript",
+        "text": "The project manager concluded that the prototype is complete"
+      }
+    ],
+    "revision_of": "C004-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C005",
+    "version": 2,
+    "owner": "Team",
+    "action": "check feasibility",
+    "object": "the concept against the cost limit",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "at the next meeting, scheduled for about 30 minutes later",
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "check feasibility against the cost limit"
+      },
+      {
+        "source": "transcript",
+        "text": "The estimated manufacturing cost is €10.70 per unit, below the €12.50 target."
+      }
+    ],
+    "revision_of": "C005-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "ES2007d",
+    "commitment_id": "C010",
+    "version": 2,
+    "owner": "Industrial Designer",
+    "action": "develop",
+    "object": "the product design, considering battery options and how to incorporate the company’s visual identity",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "completed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The industrial designer will develop the product design, considering battery options and how to incorporate the company’s visual identity."
+      },
+      {
+        "source": "transcript",
+        "text": "The project manager concluded that the prototype is complete"
+      }
+    ],
+    "revision_of": "C010-v1",
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "HR director, city manager",
+    "action": "research",
+    "object": "possible approaches for using accrued paid leave to supplement pay while receiving California paid family leave benefits",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The city manager and HR director will research possible approaches"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "HR director, city manager",
+    "action": "return",
+    "object": "options for council consideration",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "likely early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The city manager and HR director will research possible approaches and return with options for council consideration, likely early next year."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

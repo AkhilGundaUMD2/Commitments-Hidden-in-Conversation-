@@ -1,0 +1,66 @@
+[
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Department of Construction and Inspections, SDOT, Seattle Center",
+    "action": "report",
+    "object": "nearby project status, funding, and interdepartmental coordination",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "twice a year, beginning in June 2019",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "SDOT, the Department of Construction and Inspections, and Seattle Center are to report to the council twice a year, beginning in June 2019, on nearby project status, funding, and interdepartmental coordination."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "identify",
+    "object": "remaining network gaps",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "over the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "SDOT is also to identify remaining network gaps"
+      },
+      {
+        "source": "transcript",
+        "text": "over the next two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "work with",
+    "object": "the community on transportation-plan updates",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "over the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "work with the community on transportation-plan updates over the next two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Kristin Wood, court administrator for Denver County Court",
+    "action": "provide",
+    "object": "information on the average amount owed for amounts under $300",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm happy to provide that information. We would run a script to get you that information from our database."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Council Pro-Tem Torres",
+    "action": "send",
+    "object": "the questions",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can send you the the questions that that I've got"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Kristin Wood, court administrator for Denver County Court",
+    "action": "provide",
+    "object": "demographic information about individuals owing amounts referred to collections",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "Council Pro-Tem Torres sends the parameters for what she is looking for"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "the court",
+    "action": "respond",
+    "object": "to the full body with the answers to the questions",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Would the court please in responding, will you respond to the full body? I'm I'm interested in the answers to the questions as well."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "request",
+    "object": "that the court send the information to the entire council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "the court has gathered the information"
+      ]
+    ],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Will that make sure and request the court send that information over to the entire council once they've gathered it?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

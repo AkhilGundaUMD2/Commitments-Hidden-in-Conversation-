@@ -1,0 +1,102 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "provide",
+    "object": "information on the average amount owed for amounts under $300",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "And for for those who owe less than 300, is there an average of what is owed or is it is it run that spectrum?"
+      },
+      {
+        "source": "transcript",
+        "text": "I'm happy to provide that information. We would run a script to get you that information from our database."
+      },
+      {
+        "source": "transcript",
+        "text": "Kristin Wood, I'm the court administrator for Denver County Court."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Council Pro-Tem Torres",
+    "action": "send",
+    "object": "the questions she has for the court",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'd actually like to postpone this to next week, and I can send you the the questions that that I've got"
+      },
+      {
+        "source": "transcript",
+        "text": "After Council Pro-Tem Torres's questions are answered."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Kristin Wood",
+    "action": "provide",
+    "object": "demographic information about individuals referred to collections",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "you send me those parameters on what you're looking for"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "We can certainly factor in some information with respect to the individuals that are owing that are referred to collections. And I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for. We're happy to include that in the query."
+      },
+      {
+        "source": "transcript",
+        "text": "Kristin Wood, I'm the court administrator for Denver County Court."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "the court",
+    "action": "send",
+    "object": "that information to the entire council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "once they've gathered it",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Will that make sure and request the court send that information over to the entire council once they've gathered it?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

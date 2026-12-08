@@ -1,0 +1,250 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Executive",
+    "action": "develop",
+    "object": "operational plan for sheltering the most vulnerable King County residents in the event of extreme cold, heat, or wildfire smoke",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "February 28th, 2023",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requesting that the executive develop an operational plan for sheltering the most vulnerable King County residents in the event of extreme cold heat or wildlife smoke"
+      },
+      {
+        "source": "transcript",
+        "text": "the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "Executive",
+    "action": "develop",
+    "object": "operational plan for disaster and extreme weather sheltering",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "June 30th, 2024",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The most substantive change is the body of work is expanded to include planning for disaster shelters, not just extreme weather shelters."
+      },
+      {
+        "source": "transcript",
+        "text": "the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Executive",
+    "action": "conduct",
+    "object": "community outreach in low income communities in unincorporated King County to gather information on locations and features that would result in the highest shelter utilization",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the requirement for the executive to conduct community outreach in low income communities and unhoused communities in unincorporated King County, to gather information on the location and features that would result in the highest shelter utilization."
+      },
+      {
+        "source": "transcript",
+        "text": "the outreach to unhoused communities is removed"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Executive",
+    "action": "conduct",
+    "object": "outreach to unhoused communities in unincorporated King County",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the requirement for the executive to conduct community outreach in low income communities and unhoused communities in unincorporated King County, to gather information on the location and features that would result in the highest shelter utilization."
+      },
+      {
+        "source": "transcript",
+        "text": "the outreach to unhoused communities is removed"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C003",
+    "version": 2,
+    "owner": "Regional Homelessness Authority",
+    "action": "conduct",
+    "object": "outreach to unhoused communities in unincorporated King County",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the outreach to unhoused communities is removed, and instead such outreach is encouraged by the Regional Homelessness Authority."
+      }
+    ],
+    "revision_of": "C003-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Executive",
+    "action": "prepare",
+    "object": "plan to offer hotel vouchers",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The request for a plan to offer hotel vouchers that was part of the motion as well as introduced"
+      },
+      {
+        "source": "transcript",
+        "text": "it's now a request to consider with the Regional Homelessness Authority and City Partners the use of vouchers for accommodations"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C004",
+    "version": 2,
+    "owner": "Executive",
+    "action": "consider",
+    "object": "use of vouchers for accommodations for the most vulnerable residents, with the Regional Homelessness Authority and City Partners",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "it's now a request to consider with the Regional Homelessness Authority and City Partners the use of vouchers for accommodations, or they use activities for the most vulnerable residents."
+      }
+    ],
+    "revision_of": "C004-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "call out",
+    "object": "heating, cooling, and air filtering equipment in the motion",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "language specific to providing equipment heating, cooling and air filtering equipment."
+      },
+      {
+        "source": "transcript",
+        "text": "I'm just wondering if it can be called out more specifically"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "conduct",
+    "object": "needs assessment",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So we will be doing a needs assessment."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "look at",
+    "object": "every potential option",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we want to look at every potential option that's out there."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "unknown",
+    "action": "address",
+    "object": "the lack of air conditioning in long term health care and resident facilities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "there are many long term health care facilities and resident facilities that do not have air conditioning."
+      },
+      {
+        "source": "transcript",
+        "text": "I'm hopeful that this issue will also be addressed."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

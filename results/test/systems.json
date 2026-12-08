@@ -1,0 +1,42 @@
+{
+  "title": "The three systems on TEST (luna-high, 3 runs each, run once after the freeze)",
+  "out": "results/test/systems.md",
+  "notes": [
+    "TEST was run once, after the freeze (results/freeze/, commit dbea2f3); every run passed `python -m src.freeze check`. Final settings: direct = direct_v7; summarize-then-extract = summary_v1 + direct_v7 on the summaries; tracker = tracker_v4 with 1000-word windows and 200 words of context. Model: gpt-6-luna, reasoning effort high, max_tokens 100000.",
+    "Analysis plan fixed before TEST (results/paper_notes.md, decision log #19): a difference is claimed only if its 95% CI excludes 0 under both matchers. Revision links are described, not tested.",
+    "Summarize-then-extract quotes the summaries, so its evidence is 'unsupported' by design and the evidence matcher (match) understates it; compare it under match2.",
+    "TEST gold: 137 records in 15 meetings, 80% AMI (ES2006 68, ES2007 41; MeetingBank 28 in 7 meetings), so overall numbers mostly reflect AMI. 44 revision links, 31 across meetings.",
+    "Repeated runs of one system differ (reasoning models take no temperature); group rows give the mean and range. The paired bootstrap pools each system's 3 runs per meeting; AMI meetings of one series are not independent, so its CIs are somewhat too narrow."
+  ],
+  "groups": {
+    "direct": [
+      "runs/luna-high-r1_direct_v7_test_20261208_065347",
+      "runs/luna-high-r2_direct_v7_test_20261208_065346",
+      "runs/luna-high-r3_direct_v7_test_20261208_065345"
+    ],
+    "summarize-then-extract": [
+      "runs/luna-high-r1_summarize_direct_v7_test_20261208_065346",
+      "runs/luna-high-r2_summarize_direct_v7_test_20261208_065344",
+      "runs/luna-high-r3_summarize_direct_v7_test_20261208_065345"
+    ],
+    "tracker": [
+      "runs/luna-high-r1_tracker_v4_test_20261208_065344",
+      "runs/luna-high-r2_tracker_v4_test_20261208_065346",
+      "runs/luna-high-r3_tracker_v4_test_20261208_065345"
+    ]
+  },
+  "paired": [
+    [
+      "direct",
+      "summarize-then-extract"
+    ],
+    [
+      "direct",
+      "tracker"
+    ],
+    [
+      "tracker",
+      "summarize-then-extract"
+    ]
+  ]
+}

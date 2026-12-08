@@ -1,0 +1,174 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "executive",
+    "action": "develop",
+    "object": "operational plan",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "June 30, 2024",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the executive is to develop the operational plan"
+      },
+      {
+        "source": "transcript",
+        "text": "moves the operational plan deadline to June 30, 2024."
+      },
+      {
+        "source": "transcript",
+        "text": "the motion, as amended, passed 8–0"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "executive",
+    "action": "assess",
+    "object": "available budget and staffing",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the executive is to develop the operational plan, assess available budget and staffing"
+      },
+      {
+        "source": "transcript",
+        "text": "the motion, as amended, passed 8–0"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "executive",
+    "action": "coordinate",
+    "object": "relevant partners",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "coordinate with relevant partners"
+      },
+      {
+        "source": "transcript",
+        "text": "the executive is to develop the operational plan"
+      },
+      {
+        "source": "transcript",
+        "text": "the motion, as amended, passed 8–0"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "conduct",
+    "object": "needs assessment",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "as part of the planning",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "they expect to conduct a needs assessment"
+      },
+      {
+        "source": "transcript",
+        "text": "as part of the planning"
+      },
+      {
+        "source": "transcript",
+        "text": "Executive staff said they expect"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "consider",
+    "object": "community needs",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "as part of the planning",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "consider community needs as part of the planning"
+      },
+      {
+        "source": "transcript",
+        "text": "Executive staff said they expect"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "unknown",
+    "action": "provide",
+    "object": "more detailed information about County-owned and other potential shelter facilities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "asks for more detailed information about County-owned and other potential shelter facilities"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "accommodation vouchers with the Regional Homelessness Authority and city partners",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "a request to consider accommodation vouchers with the Regional Homelessness Authority and city partners"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

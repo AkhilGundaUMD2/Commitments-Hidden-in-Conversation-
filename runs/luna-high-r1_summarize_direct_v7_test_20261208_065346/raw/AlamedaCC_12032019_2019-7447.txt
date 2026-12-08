@@ -1,0 +1,42 @@
+[
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city staff",
+    "action": "study",
+    "object": "the options",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "likely early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "City staff will study the options"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "city staff",
+    "action": "return",
+    "object": "proposals for council consideration",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "likely early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "return with proposals for council consideration, likely early next year."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

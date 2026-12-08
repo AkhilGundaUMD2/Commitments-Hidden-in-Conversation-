@@ -1,0 +1,70 @@
+[
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "explore",
+    "object": "whether city employees on paid family leave could use other forms of accrued paid leave to supplement the partial wage replacement",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Councilmember Vela proposed exploring whether city employees on paid family leave could use other forms of accrued paid leave—such as sick or vacation time—to supplement the partial wage replacement provided through California’s program."
+      },
+      {
+        "source": "transcript",
+        "text": "The council unanimously approved moving the item forward with that clarification."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "City Manager, HR director",
+    "action": "review",
+    "object": "available options for using accrued paid leave to supplement partial wage replacement",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "anticipated early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The City Manager and HR director will review the available options and bring proposals back to the council, anticipated early next year."
+      },
+      {
+        "source": "transcript",
+        "text": "Councilmember Vela proposed exploring whether city employees on paid family leave could use other forms of accrued paid leave—such as sick or vacation time—to supplement the partial wage replacement provided through California’s program."
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "City Manager, HR director",
+    "action": "bring back",
+    "object": "proposals",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "anticipated early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The City Manager and HR director will review the available options and bring proposals back to the council, anticipated early next year."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

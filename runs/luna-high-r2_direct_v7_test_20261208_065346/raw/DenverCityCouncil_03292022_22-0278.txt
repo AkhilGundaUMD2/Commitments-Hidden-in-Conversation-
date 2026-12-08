@@ -1,0 +1,122 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Kristin Wood, court administrator",
+    "action": "provide",
+    "object": "information about what percentage of amounts over $300 go beyond 90 days",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can get that information for you with respect to the amount that is over, that $300"
+      },
+      {
+        "source": "transcript",
+        "text": "What percentage go beyond 90 days?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": true
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Kristin Wood, court administrator",
+    "action": "provide",
+    "object": "information about the average amount owed for amounts under $300",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm happy to provide that information. We would run a script to get you that information from our database."
+      },
+      {
+        "source": "transcript",
+        "text": "And for for those who owe less than 300, is there an average of what is owed or is it is it run that spectrum?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Kristin Wood, court administrator",
+    "action": "provide",
+    "object": "demographic information about individuals referred to collections",
+    "commitment_force": "conditional_promise",
+    "conditions_cnf": [
+      [
+        "Councilmember Torres sends the parameters for the information she is looking for"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for."
+      },
+      {
+        "source": "transcript",
+        "text": "We're happy to include that in the query."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Councilmember Torres",
+    "action": "send",
+    "object": "her questions",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I can send you the the questions that that I've got"
+      },
+      {
+        "source": "transcript",
+        "text": "That's not a problem."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "the court",
+    "action": "send",
+    "object": "that information to the entire council",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "once they've gathered it",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Will that make sure and request the court send that information over to the entire council once they've gathered it?"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

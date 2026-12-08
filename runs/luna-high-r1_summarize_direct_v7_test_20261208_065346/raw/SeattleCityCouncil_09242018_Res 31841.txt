@@ -1,0 +1,202 @@
+[
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "coordinate",
+    "object": "transportation projects near the arena",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Members emphasized the need to coordinate transportation projects near the arena"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "clarify",
+    "object": "the funding and timelines for transportation projects",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "clarify their funding and timelines"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "encourage",
+    "object": "people traveling to the arena and arena and construction workers to use transit, carpool, walk, or bike rather than drive alone",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "encourage people traveling to the arena—as well as arena and construction workers—to use transit, carpool, walk, or bike rather than drive alone."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Relevant city departments",
+    "action": "report",
+    "object": "transportation projects and funding",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "twice yearly, beginning in June 2019",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The resolution calls for regular updates on project status, funding, and administration of the arena’s Transportation Management Plan."
+      },
+      {
+        "source": "transcript",
+        "text": "Relevant city departments are to report to the council twice yearly, beginning in June 2019, on transportation projects and funding."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "identify",
+    "object": "transportation-network gaps, including connections needed for safe pedestrian and bicycle access",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The amendment asks SDOT to identify transportation-network gaps, including connections needed for safe pedestrian and bicycle access"
+      },
+      {
+        "source": "transcript",
+        "text": "The council approved a substitute version and adopted the resolution with an amendment from Councilmember O’Brien."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "clarify",
+    "object": "how transportation-network needs could be considered through the Bike Master Plan process",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "and to clarify how those needs could be considered through the Bike Master Plan process."
+      },
+      {
+        "source": "transcript",
+        "text": "The council approved a substitute version and adopted the resolution with an amendment from Councilmember O’Brien."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "engage",
+    "object": "the community",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "over the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "It also provides for continued community input"
+      },
+      {
+        "source": "transcript",
+        "text": "SDOT is to report on missing network connections and related planning, with regular community engagement and council updates over the next two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C008",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "provide",
+    "object": "council updates as the Transportation Management Plan evolves",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "over the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "council updates as the Transportation Management Plan evolves."
+      },
+      {
+        "source": "transcript",
+        "text": "SDOT is to report on missing network connections and related planning, with regular community engagement and council updates over the next two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "SeattleCityCouncil_09242018_Res 31841",
+    "commitment_id": "C009",
+    "version": 1,
+    "owner": "SDOT",
+    "action": "report",
+    "object": "missing network connections and related planning",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "over the next two years",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "SDOT is to report on missing network connections and related planning, with regular community engagement and council updates over the next two years."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

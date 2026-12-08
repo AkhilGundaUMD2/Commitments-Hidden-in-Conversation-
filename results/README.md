@@ -17,6 +17,7 @@ the annotators.
 | `model_selection/` | Model choice and midterm-vs-final prompt ablation (C1), baseline on DEV, with measured cost | `python -m src.model_selection` | done |
 | `dev_final/` | After the model choice: final prompt (v5 vs. v6 vs. v7), tracker development, and the three final systems on DEV (3 runs each, paired bootstrap) | `python -m src.compare_runs results/dev_final/<spec>.json` | done |
 | `freeze/` | Every setting and prompt fingerprint the TEST runs must use (frozen Dec 8) | `python -m src.freeze write` / `check` | frozen |
+| `test/` | **The three systems on TEST**, run once after the freeze, 3 runs each, with the planned paired comparisons | `python -m src.compare_runs results/test/systems.json` | done |
 
 ## `agreement/`
 
@@ -79,6 +80,14 @@ Each table has a spec (`<name>.json`: the run folders, grouped, plus notes) and 
 | `prompt_choice` | `direct_v5` (comparison prompt) vs. `v6` vs. `v7` (final), luna-high, 1-4 runs each, and the decision |
 | `tracker_choice` | Tracker prompt `v1`-`v4` and window size (400 vs. 1000 words), and the decision (`v4`, 1000) |
 | `systems` | **The three final systems on DEV**, 3 runs each, with paired bootstrap over meetings |
+
+## `test/`
+
+`systems.json` (the 9 TEST run folders, grouped by system, the planned comparisons and notes),
+`systems.md` / `systems.csv` (generated: one row per run, mean and range per system, paired
+bootstrap over meetings under both matchers). The analysis plan and decision rule were fixed
+before TEST (`paper_notes.md`, decision log #19); the results and verdicts are summarized in
+`paper_notes.md`. TEST is not re-run.
 
 ## `freeze/`
 

@@ -1,0 +1,26 @@
+[
+  {
+    "uid": "DenverCityCouncil_04062020_20-0262",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "take up",
+    "object": "Council Bill 262",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": "April 13",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The council voted 7–0 to postpone Council Bill 262 until April 13."
+      },
+      {
+        "source": "transcript",
+        "text": "Take up Council Bill 262 on April 13"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,7 @@
+The team presented a banana-inspired, rubber-bodied remote with a flip-open cover, an LCD menu, channel buttons, voice control and a volume control. The design was reviewed against the user requirements. The group liked its appearance and features, while noting that the layout may be less intuitive for some users and could favor right-handed operation. The evaluation scores averaged roughly 6.4 out of 7 (described in the meeting as about 6.5).
+
+The initial design exceeded the €12.50 budget. To bring costs down, the team dropped the more expensive sample speaker and sensor, replacing the locator’s speaker with a simple beeper, and replaced the side scroll wheel with volume-up and volume-down buttons. The LCD and voice control were retained, and the revised design was judged to remain within budget, with about €1 left for unforeseen costs. The final cost of a special case colour was still uncertain.
+
+In the project review, the team felt that regular meetings, collaborative tools and the leadership worked well, though time pressure was a challenge. They also noted that having cost information earlier would have helped avoid late design changes.
+
+**Action items:** The Project Manager will check with management whether the chosen colour adds cost and ensure the final costs are documented. The evaluation scores are to be kept with the project documents. The team will complete the final questionnaire and meeting summary once they are sent; left-handed usability and interface intuitiveness were also flagged as points to consider.

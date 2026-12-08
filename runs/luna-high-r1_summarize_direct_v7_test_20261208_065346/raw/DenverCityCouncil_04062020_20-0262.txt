@@ -1,0 +1,22 @@
+[
+  {
+    "uid": "DenverCityCouncil_04062020_20-0262",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "address",
+    "object": "the meeting’s technology issues",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "before then",
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the meeting’s technology issues should be addressed before then."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "Councilmember Torres",
+    "action": "send",
+    "object": "her questions and requested parameters to the court",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Torres will send the court her questions and requested parameters"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "the court",
+    "action": "gather",
+    "object": "the available data, including demographic information",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the court will gather the available data, including demographic information"
+      },
+      {
+        "source": "transcript",
+        "text": "before the resolution returns next week"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "the court",
+    "action": "share",
+    "object": "its response with the full Council",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "share its response with the full Council before the resolution returns next week"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "postpone",
+    "object": "discussion",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "A councilmember asked to postpone the discussion because materials arrived late and needed review"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "letter from local property owners as an exhibit",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "requested that a letter from local property owners be included as an exhibit"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Council",
+    "action": "bring back",
+    "object": "tax referral",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The Council agreed to bring the tax referral back in September"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "Council",
+    "action": "revise",
+    "object": "wording of the tax referral",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The Council agreed to bring the tax referral back in September, with its wording revised to better reflect what the Council could consider."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "unknown",
+    "action": "confirm",
+    "object": "how the requested letter will be included in the record",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "confirm how the requested letter will be included in the record"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

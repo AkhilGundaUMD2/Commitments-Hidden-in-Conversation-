@@ -1,0 +1,178 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "the executive",
+    "action": "plan",
+    "object": "sheltering vulnerable King County residents during extreme cold, heat, wildfire smoke, and other emergencies",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "February 28, 2023",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "motion directing the executive to plan for sheltering vulnerable King County residents during extreme cold, heat, wildfire smoke, and other emergencies."
+      },
+      {
+        "source": "transcript",
+        "text": "The operational plan’s due date moves from February 28, 2023, to June 30, 2024."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "conduct",
+    "object": "a needs assessment as part of their outreach",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Executive staff said they would conduct a needs assessment as part of their outreach"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "Executive staff",
+    "action": "take a comprehensive look at",
+    "object": "possible responses",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Executive staff said they would conduct a needs assessment as part of their outreach and take a comprehensive look at possible responses."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "the executive",
+    "action": "develop",
+    "object": "the operational plan for emergency and disaster sheltering generally",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "June 30, 2024",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The committee adopted a striking amendment that broadens the work from extreme-weather shelters to emergency and disaster sheltering generally."
+      },
+      {
+        "source": "transcript",
+        "text": "The operational plan’s due date moves from February 28, 2023, to June 30, 2024."
+      },
+      {
+        "source": "transcript",
+        "text": "The executive is to develop the operational plan"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "accommodation vouchers with the Regional Homelessness Authority and city partners",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "changes the hotel-voucher proposal to a request to consider accommodation vouchers with the Regional Homelessness Authority and city partners."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "the executive",
+    "action": "gather",
+    "object": "information on shelter facilities and potential improvements",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "adds detail to the requested inventory of county and non-county facilities"
+      },
+      {
+        "source": "transcript",
+        "text": "The executive is to develop the operational plan, assess available budget and staffing (staff anticipated at least one dedicated resource), gather information on shelter facilities and potential improvements, and conduct needs assessment and outreach."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C006",
+    "version": 1,
+    "owner": "the executive",
+    "action": "assess",
+    "object": "available budget and staffing",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The executive is to develop the operational plan, assess available budget and staffing (staff anticipated at least one dedicated resource), gather information on shelter facilities and potential improvements, and conduct needs assessment and outreach."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C007",
+    "version": 1,
+    "owner": "Regional Homelessness Authority",
+    "action": "conduct",
+    "object": "outreach to unhoused communities",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The Regional Homelessness Authority is encouraged to conduct outreach to unhoused communities."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,2737 @@
+{
+  "prompt": "direct_v7",
+  "complete": true,
+  "documents": [
+    {
+      "name": "AlamedaCC_07072015_2015-1793",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_07072015_2015-1793"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_07072015_2015-1793",
+          "n_records": 7,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "continue",
+          "object": "matter",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "another council meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I would respectfully request that this matter be continued to another council meeting."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "unknown",
+          "action": "bring back",
+          "object": "matter",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [
+            [
+              "time available for our second regular meeting this July"
+            ]
+          ],
+          "condition": "time available for our second regular meeting this July",
+          "deadline": "second regular meeting this July",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'm fine with pushing this off. I just want to know if we can if if there's time available for our second regular meeting this July"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C001",
+          "version": 3,
+          "owner": "unknown",
+          "action": "bring back",
+          "object": "matter",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "when we will be looking at the proposed utility tax",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I would prefer that this come back when we will be looking at the proposed utility tax"
+            }
+          ],
+          "revision_of": "C001-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C001",
+          "version": 4,
+          "owner": "unknown",
+          "action": "bring back",
+          "object": "matter for consideration",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "not until September",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I would suggest that it come back, but not until September."
+            },
+            {
+              "source": "transcript",
+              "text": "Yes."
+            },
+            {
+              "source": "transcript",
+              "text": "All right. But with the modification. So that it's something that we can consider."
+            }
+          ],
+          "revision_of": "C001-v3",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "unknown",
+          "action": "attach",
+          "object": "letter as an exhibit",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I actually would like to see that letter attached as an exhibit to councilman."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "unknown",
+          "action": "look at",
+          "object": "Oakland model",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I think it would be nice if you could all in addition, look at the oakland model."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "unknown",
+          "action": "consider",
+          "object": "hotel tax increase to fund a Visit Alameda campaign",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I am totally in support of a hotel tax increase to pay for our visit alameda type campaign."
+            },
+            {
+              "source": "transcript",
+              "text": "I hope that we move forward and look at that look at this as a great possibility for Alameda."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "AlamedaCC_12032019_2019-7447",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_12032019_2019-7447"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_12032019_2019-7447",
+          "n_records": 2,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_12032019_2019-7447",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "city manager, H.R. director",
+          "action": "look into",
+          "object": "options for supplementing paid family leave with other paid leave, including feasibility and pros and cons",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "direct staff to look at this option as well as other options and look into whether or not this is possible and the pros and cons of it."
+            },
+            {
+              "source": "transcript",
+              "text": "we're supportive of that concept of looking at the different options"
+            },
+            {
+              "source": "transcript",
+              "text": "he and our H.R. director, Nancy Bronstein, who's in the audience, are amenable to doing some some research on this"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12032019_2019-7447",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "city manager, H.R. director",
+          "action": "bring back",
+          "object": "proposals with options for the council's consideration",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "early next year",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we're supportive of that concept of looking at the different options and bringing back proposals with options for the council's consideration."
+            },
+            {
+              "source": "transcript",
+              "text": "he and our H.R. director, Nancy Bronstein, who's in the audience, are amenable to doing some some research on this and bring it back to us early next year"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "AlamedaCC_12202016_2016-3633",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_12202016_2016-3633"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_12202016_2016-3633",
+          "n_records": 5,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "city staff",
+          "action": "report back",
+          "object": "an update to council",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "no later than the first meeting in February",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I would like to know when staff is planning to come back to give us an update"
+            },
+            {
+              "source": "transcript",
+              "text": "I think it's very important that staff report back to council and I would say no later than the I would actually say first meeting in February with an update"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "unknown",
+          "action": "figure out",
+          "object": "a way to protect the animals in the shelter",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "lack of funds"
+            ]
+          ],
+          "condition": "lack of funds",
+          "deadline": "when March comes",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "there is an interest on both sides to make sure that when March comes, if there is a lack of funds, that our first goal is to make sure that those animals are cared for"
+            },
+            {
+              "source": "transcript",
+              "text": "both sides are trying to figure out a way to protect the animals in the shelter"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "city staff",
+          "action": "collect",
+          "object": "the complete picture of the financial situation, including the audited financials",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "What we are trying to do right now is collect the information, the complete picture of the financial situation, and that includes the audited financials."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "city staff",
+          "action": "report back",
+          "object": "an update to council",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "as soon as possible",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "it's hard to actually predict. Well, exactly. You know, where we when we can return back to council, but we want to do it as soon as possible."
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "city staff",
+          "action": "prepare and return",
+          "object": "an analysis declaring Sanctuary City policies and a resolution reaffirming the city's commitment to lesbian, gay, bisexual and transgender rights, religious freedoms, and social and economic justice",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "directing staff to return to council with an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register individuals based on their religious beliefs, and a resolution reaffirming the city's commitment to lesbian, gay, bisexual and transgender rights. Religious freedoms and social and economic justice."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": true
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_03292022_22-0278",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_03292022_22-0278"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_03292022_22-0278",
+          "n_records": 5,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Kristin Wood, court administrator for Denver County Court",
+          "action": "provide",
+          "object": "information on the average amount owed for amounts under $300",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'm happy to provide that information. We would run a script to get you that information from our database."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Council Pro-Tem Torres",
+          "action": "send",
+          "object": "the questions",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I can send you the the questions that that I've got"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Kristin Wood, court administrator for Denver County Court",
+          "action": "provide",
+          "object": "demographic information about individuals owing amounts referred to collections",
+          "commitment_force": "conditional_promise",
+          "conditions_cnf": [
+            [
+              "Council Pro-Tem Torres sends the parameters for what she is looking for"
+            ]
+          ],
+          "condition": "Council Pro-Tem Torres sends the parameters for what she is looking for",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I can provide some demographic information for you if you'd like to send me those parameters on what you're looking for."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "the court",
+          "action": "respond",
+          "object": "to the full body with the answers to the questions",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Would the court please in responding, will you respond to the full body? I'm I'm interested in the answers to the questions as well."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "unknown",
+          "action": "request",
+          "object": "that the court send the information to the entire council",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [
+            [
+              "the court has gathered the information"
+            ]
+          ],
+          "condition": "the court has gathered the information",
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Will that make sure and request the court send that information over to the entire council once they've gathered it?"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_04062020_20-0262",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_04062020_20-0262"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_04062020_20-0262",
+          "n_records": 0,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "KingCountyCC_07202022_2022-0197",
+      "corpus": "meetingbank",
+      "uids": [
+        "KingCountyCC_07202022_2022-0197"
+      ],
+      "units": [
+        {
+          "unit": "KingCountyCC_07202022_2022-0197",
+          "n_records": 11,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Executive",
+          "action": "develop",
+          "object": "operational plan for sheltering the most vulnerable King County residents in the event of extreme cold, heat, or wildfire smoke",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "February 28th, 2023",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "requesting that the executive develop an operational plan for sheltering the most vulnerable King County residents in the event of extreme cold heat or wildlife smoke"
+            },
+            {
+              "source": "transcript",
+              "text": "the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "Executive",
+          "action": "develop",
+          "object": "operational plan for disaster and extreme weather sheltering",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "June 30th, 2024",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The most substantive change is the body of work is expanded to include planning for disaster shelters, not just extreme weather shelters."
+            },
+            {
+              "source": "transcript",
+              "text": "the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Executive",
+          "action": "conduct",
+          "object": "community outreach in low income communities in unincorporated King County to gather information on locations and features that would result in the highest shelter utilization",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the requirement for the executive to conduct community outreach in low income communities and unhoused communities in unincorporated King County, to gather information on the location and features that would result in the highest shelter utilization."
+            },
+            {
+              "source": "transcript",
+              "text": "the outreach to unhoused communities is removed"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Executive",
+          "action": "conduct",
+          "object": "outreach to unhoused communities in unincorporated King County",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the requirement for the executive to conduct community outreach in low income communities and unhoused communities in unincorporated King County, to gather information on the location and features that would result in the highest shelter utilization."
+            },
+            {
+              "source": "transcript",
+              "text": "the outreach to unhoused communities is removed"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Regional Homelessness Authority",
+          "action": "conduct",
+          "object": "outreach to unhoused communities in unincorporated King County",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the outreach to unhoused communities is removed, and instead such outreach is encouraged by the Regional Homelessness Authority."
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Executive",
+          "action": "prepare",
+          "object": "plan to offer hotel vouchers",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The request for a plan to offer hotel vouchers that was part of the motion as well as introduced"
+            },
+            {
+              "source": "transcript",
+              "text": "it's now a request to consider with the Regional Homelessness Authority and City Partners the use of vouchers for accommodations"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C004",
+          "version": 2,
+          "owner": "Executive",
+          "action": "consider",
+          "object": "use of vouchers for accommodations for the most vulnerable residents, with the Regional Homelessness Authority and City Partners",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "it's now a request to consider with the Regional Homelessness Authority and City Partners the use of vouchers for accommodations, or they use activities for the most vulnerable residents."
+            }
+          ],
+          "revision_of": "C004-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "unknown",
+          "action": "call out",
+          "object": "heating, cooling, and air filtering equipment in the motion",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "language specific to providing equipment heating, cooling and air filtering equipment."
+            },
+            {
+              "source": "transcript",
+              "text": "I'm just wondering if it can be called out more specifically"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "Executive staff",
+          "action": "conduct",
+          "object": "needs assessment",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So we will be doing a needs assessment."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Executive staff",
+          "action": "look at",
+          "object": "every potential option",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we want to look at every potential option that's out there."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "unknown",
+          "action": "address",
+          "object": "the lack of air conditioning in long term health care and resident facilities",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "there are many long term health care facilities and resident facilities that do not have air conditioning."
+            },
+            {
+              "source": "transcript",
+              "text": "I'm hopeful that this issue will also be addressed."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "SeattleCityCouncil_09242018_Res 31841",
+      "corpus": "meetingbank",
+      "uids": [
+        "SeattleCityCouncil_09242018_Res 31841"
+      ],
+      "units": [
+        {
+          "unit": "SeattleCityCouncil_09242018_Res 31841",
+          "n_records": 5,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Department of Construction Inspections, Seattle Center, Seattle Department of Transportation",
+          "action": "provide",
+          "object": "reports identifying transportation projects, their construction status and funding, and the process for administering the Seattle Center Arena Transportation Management Plan",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "twice a year starting in June of 2019",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "requesting reports from the Seattle Department of Transportation and the Department of Construction Inspections and the Seattle Center identifying transportation projects in the vicinity of the Seattle Center Arena area, and describing the process for administering the Seattle Center Arena Transportation Management Plan."
+            },
+            {
+              "source": "transcript",
+              "text": "It asks for some reporting back on the status of the construction of those projects and the funding associated with them, and ask those reports to be given back to the council twice a year starting in June of 2019."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Department of Transportation",
+          "action": "report back",
+          "object": "missing network connections and the streets planned to be built to provide safe pedestrian and bike access throughout the Seattle Center area",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "one thing this amendment does is ask the Department of Transportation to come back and say there are other connections to the network as there would be anywhere that are still missing."
+            },
+            {
+              "source": "transcript",
+              "text": "we would like to make sure we have clarity on what those pieces are, what streets we had planned to build those to make sure there's there's a safe pedestrian and bike access throughout the whole Seattle center area."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "unknown",
+          "action": "go through",
+          "object": "the bike masterplan process to identify priorities and future funding opportunities",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And then we can go through the bike masterplan process to figure out where that falls, the priorities and where there might be future opportunities to fund those."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Department of Transportation",
+          "action": "make",
+          "object": "regular reports back to the council",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the next two years",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the amendment also adds in some specific language about an expectation and requirement for the department to make regular reports back to the council"
+            },
+            {
+              "source": "transcript",
+              "text": "in the next two years."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Department of Transportation",
+          "action": "work with",
+          "object": "the community in the transportation management plan process",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the next two years",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "to work with the community in that process in the next two years."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "ES2006",
+      "corpus": "ami",
+      "uids": [
+        "ES2006a",
+        "ES2006b",
+        "ES2006c",
+        "ES2006d"
+      ],
+      "units": [
+        {
+          "unit": "ES2006",
+          "n_records": 43,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "prepare",
+          "object": "working design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you're looking at the working design"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "prepare",
+          "object": "working design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I've identified um a few basic uh components of the remote"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "prepare",
+          "object": "technical functions design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you're looking at the technical functions design"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C002",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "prepare",
+          "object": "technical functions design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the main function of the remote control is is just sending messages to the television set"
+            },
+            {
+              "source": "transcript",
+              "text": "the must-have buttons would be on off and then the channel numbers"
+            }
+          ],
+          "revision_of": "C002-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Marketing Expert",
+          "action": "prepare",
+          "object": "user requirements specification",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "for you it's the user requirements specification"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Marketing Expert",
+          "action": "prepare",
+          "object": "user requirements specification",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "what I have, wh where I've got my information from is a survey"
+            },
+            {
+              "source": "transcript",
+              "text": "these are my personal preferences"
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "put",
+          "object": "agenda in the shared project documents folder",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll try and do that for the next meeting as well"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C004",
+          "version": 2,
+          "owner": "Project Manager",
+          "action": "put",
+          "object": "agenda in the shared project documents folder",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for the next meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the agenda, I put it in the sh shared documents folder"
+            }
+          ],
+          "revision_of": "C004-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "email",
+          "object": "notification that the agenda is available",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "next time",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll do that next time."
+            },
+            {
+              "source": "transcript",
+              "text": "Is it best if I send you an email maybe, to let you know it's there?"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "take",
+          "object": "meeting minutes",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "as we go through",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll act as secretary for this meeting and just take minutes as we go through"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "send",
+          "object": "meeting minutes",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "after the meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "then I'll send them to you after the meeting"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C007",
+          "version": 2,
+          "owner": "Project Manager",
+          "action": "put",
+          "object": "meeting minutes in the project documents folder",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "as soon as I've written them",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll put the minutes in that project documents folder"
+            },
+            {
+              "source": "transcript",
+              "text": "So I'll put it I'll put them there as soon as I've written them."
+            }
+          ],
+          "revision_of": "C007-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "email",
+          "object": "notification that the minutes are available",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "when I do it",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll send you an email when I do it"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C009",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "target group",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of the meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "by the end of the meeting come to some kind of decision on who our target group's going to be"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C009",
+          "version": 2,
+          "owner": "Team",
+          "action": "decide",
+          "object": "target group",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of the meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "if we go for the the fifteen to thirty five age group"
+            }
+          ],
+          "revision_of": "C009-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C010",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "functions of the remote control",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of the meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "by the end of the meeting come to some kind of decision on"
+            },
+            {
+              "source": "transcript",
+              "text": "target group and functions of the remote control"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C010",
+          "version": 2,
+          "owner": "Team",
+          "action": "decide",
+          "object": "functions of the remote control",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of the meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we want it to look simple, but still have the buttons so it's easy to use, but only those key buttons, the major buttons and then one sort of menu one, and then voice recognition included as an option"
+            }
+          ],
+          "revision_of": "C010-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C011",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "questionnaire",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before lunch",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "before lunch we just have to complete the questionnaire"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C012",
+          "version": 1,
+          "owner": "Team",
+          "action": "prepare",
+          "object": "summary",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before lunch",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "before lunch we just have to complete the questionnaire and some sort of summary."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C013",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "send",
+          "object": "questionnaire and summary",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "immediately by email",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "some sort of summarisation, which you'll get immediately by email"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C014",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "check",
+          "object": "feasibility of voice recognition",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "maybe if you wanna look into that just to just to check."
+            },
+            {
+              "source": "transcript",
+              "text": "yeah."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C015",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "look at",
+          "object": "components concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you're going to look at the components concept."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C015",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "look at",
+          "object": "components concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "so these are the different options that we have."
+            },
+            {
+              "source": "transcript",
+              "text": "the batteries, I'll start with the battery"
+            }
+          ],
+          "revision_of": "C015-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C016",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "look at",
+          "object": "user interface concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "You'll be looking you'll be looking at the user interface concept"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C016",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "look at",
+          "object": "user interface concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the personal preferences are pretty much the same as as as last time"
+            },
+            {
+              "source": "transcript",
+              "text": "It it has to be small, simple."
+            }
+          ],
+          "revision_of": "C016-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C017",
+          "version": 1,
+          "owner": "Marketing Expert",
+          "action": "watch",
+          "object": "trends",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "and you're watching trends"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C017",
+          "version": 2,
+          "owner": "Marketing Expert",
+          "action": "watch",
+          "object": "trends",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "what I did was to search the internet to come up with market trends"
+            }
+          ],
+          "revision_of": "C017-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C018",
+          "version": 1,
+          "owner": "Team",
+          "action": "decide",
+          "object": "key remote control concepts",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the end of the meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "at the end of that we need to discuss what you've come up with, so that we can make a decision on the key remote control concepts"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C018",
+          "version": 2,
+          "owner": "Team",
+          "action": "select",
+          "object": "remote control concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the end of the meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we've basically worked out that we're going with a simple battery, the advanced chip"
+            },
+            {
+              "source": "transcript",
+              "text": "We're having push-buttons on the outside and then on the inside an L_C_D_ with spinning wheel, and we're incorporating voice recognition."
+            }
+          ],
+          "revision_of": "C018-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C018",
+          "version": 3,
+          "owner": "Team",
+          "action": "select",
+          "object": "final remote control concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the sample sensor will have to go"
+            },
+            {
+              "source": "transcript",
+              "text": "Instead of scrolling here we have two buttons here, up for up and down."
+            },
+            {
+              "source": "transcript",
+              "text": "There we go. Oh look, we're way under budget"
+            },
+            {
+              "source": "transcript",
+              "text": "But yeah, it's it's not like sample speaker, but it will just beep, so we still have the locate."
+            }
+          ],
+          "revision_of": "C018-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C019",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "work on",
+          "object": "look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the Industrial Designer over here is gonna work on the look and feel design"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C019",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "work on",
+          "object": "look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "going with our trend of vegetables and we selected the colour and approximate shape of banana."
+            }
+          ],
+          "revision_of": "C019-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C020",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "work on",
+          "object": "user interface design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the User Interface Designer will work on the user interface design"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C020",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "work on",
+          "object": "user interface design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we have that n uh channels here starting from um uh one two three"
+            },
+            {
+              "source": "transcript",
+              "text": "there you have the screen and and you have the mm spinning wheel with options to choose."
+            }
+          ],
+          "revision_of": "C020-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C021",
+          "version": 1,
+          "owner": "Marketing Expert",
+          "action": "work on",
+          "object": "product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the Marketing Expert is going to work on product evaluation"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C021",
+          "version": 2,
+          "owner": "Marketing Expert",
+          "action": "work on",
+          "object": "product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "in the meantime",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "what I did was I went through all the like user requirements and things that we've done and we've worked on and like made a list of them."
+            },
+            {
+              "source": "transcript",
+              "text": "so that'll be a seven for A_."
+            }
+          ],
+          "revision_of": "C021-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C022",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface",
+          "action": "work together on",
+          "object": "prototype",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before our next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the two designers are going to work together on our prototype following those instructions that we've just come up with using modelling clay"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C022",
+          "version": 2,
+          "owner": "Industrial Designer, User Interface",
+          "action": "work together on",
+          "object": "prototype",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before our next meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So, you said um are are we starting with the the"
+            },
+            {
+              "source": "transcript",
+              "text": "the prototype presentation from you two"
+            },
+            {
+              "source": "transcript",
+              "text": "So, basically going with our trend of vegetables and we selected the colour and approximate shape of banana."
+            }
+          ],
+          "revision_of": "C022-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C023",
+          "version": 1,
+          "owner": "Team",
+          "action": "calculate",
+          "object": "production costs",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And now we have to calculate the production costs."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C023",
+          "version": 2,
+          "owner": "Team",
+          "action": "calculate",
+          "object": "production costs",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So, as we can see, that's way too expensive down here."
+            },
+            {
+              "source": "transcript",
+              "text": "There we go. Oh look, we're way under budget"
+            }
+          ],
+          "revision_of": "C023-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C024",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "send",
+          "object": "cost information to management, including whether the colour costs extra",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll take I can send it back to management and say we weren't quite sure about the colour"
+            },
+            {
+              "source": "transcript",
+              "text": "if that costs extra then we've still got some space for it"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C025",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "final questionnaire",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "the questionnaire is sent"
+            ]
+          ],
+          "condition": "the questionnaire is sent",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we have to complete the final questionnaire and meeting summary when they send it."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C026",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "final meeting summary",
+          "commitment_force": "intention",
+          "conditions_cnf": [
+            [
+              "the summary is sent"
+            ]
+          ],
+          "condition": "the summary is sent",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we have to complete the final questionnaire and meeting summary when they send it."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 2
+    },
+    {
+      "name": "ES2007",
+      "corpus": "ami",
+      "uids": [
+        "ES2007a",
+        "ES2007b",
+        "ES2007c",
+        "ES2007d"
+      ],
+      "units": [
+        {
+          "unit": "ES2007",
+          "n_records": 33,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false
+        }
+      ],
+      "records": [
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Team",
+          "action": "develop",
+          "object": "rough conception",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of this meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "by the end of this meeting we should have at least a a rough conception"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "Team",
+          "action": "develop",
+          "object": "rough conception",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the end of this meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we definitely know how it's powered, we definitely know that um it's gonna be a simple buttons, we're not gonna be going for the new technological chip on print expensive things, so we've we're keeping the costs down. It's this rubber casing"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "work out",
+          "object": "buttons needed",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "so you gotta you go, you're you're gonna be the one that's working out what what buttons we need."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C002",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "user interface",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+            }
+          ],
+          "revision_of": "C002-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C002",
+          "version": 3,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "user interface",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the thumb button is the power button."
+            },
+            {
+              "source": "transcript",
+              "text": "Your index finger is channel up, middle finger is channel down, ring finger is volume up, your pinkie is volume down."
+            },
+            {
+              "source": "transcript",
+              "text": "there's a numeric keypad on the top so you can key directly to the to the channel if you want."
+            }
+          ],
+          "revision_of": "C002-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "work out",
+          "object": "the box the remote goes in",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Industrial Designer, you are the one, you know, you're gonna be working out kind of box it goes in"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "from you Catherine wi your y y you know you're gonna be working on the the look and feel design."
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C003",
+          "version": 3,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "We've got a cool prototype."
+            },
+            {
+              "source": "transcript",
+              "text": "we wanted it to be ergonomic and to be made out of rubber, very simple and easy to use"
+            },
+            {
+              "source": "transcript",
+              "text": "yeah, double curved"
+            }
+          ],
+          "revision_of": "C003-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "research",
+          "object": "what people want in a remote and which buttons are used more often",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "You're the one that's gotta go and find out do th do the research, see what people want in a remote, what buttons are used more often"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C004",
+          "version": 2,
+          "owner": "Marketing",
+          "action": "present",
+          "object": "marketing research findings",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "for our marketing report uh we observed remote control users in a usability lab, and also gave so this is research and we also gave participants um questionnaires to fill out."
+            },
+            {
+              "source": "transcript",
+              "text": "these were the findings."
+            }
+          ],
+          "revision_of": "C004-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "make",
+          "object": "meeting notes",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'm gonna be making notes"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "send",
+          "object": "meeting notes",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "sending them off to the powers that be"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "send",
+          "object": "an e-mail with their e-mail addresses",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Can you all d e-mail me your e-mail addresses?"
+            },
+            {
+              "source": "transcript",
+              "text": "but we'll send you an e-mail."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "come up with",
+          "object": "a couple of different ideas",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "next meeting",
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Well, maybe you can come up with a few with a couple of different ideas?"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C009",
+          "version": 1,
+          "owner": "Team",
+          "action": "look into",
+          "object": "medical background on R_S_I_",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "see have a look if um there's any w any medical background we can find out about this."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C010",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "contact",
+          "object": "the legal department",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for the next meeting",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I'll see if I can get see if I can get hold of them for the next meeting."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C011",
+          "version": 1,
+          "owner": "Team",
+          "action": "choose",
+          "object": "energy source",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "So we'll go for the battery."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C011",
+          "version": 2,
+          "owner": "Team",
+          "action": "choose",
+          "object": "energy source",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we're gonna go go back to um going with the kinetic thing"
+            },
+            {
+              "source": "transcript",
+              "text": "Yep."
+            },
+            {
+              "source": "transcript",
+              "text": "Yeah, that's great."
+            }
+          ],
+          "revision_of": "C011-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C012",
+          "version": 1,
+          "owner": "Team",
+          "action": "choose",
+          "object": "case material",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we've decided that we going for rubber for the case material."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C013",
+          "version": 1,
+          "owner": "Team",
+          "action": "choose",
+          "object": "case shape",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Yeah, so we want it rub rubber double curved."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C014",
+          "version": 1,
+          "owner": "Team",
+          "action": "choose",
+          "object": "simple rubber push-buttons",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Yep, but we're going for the simple buttons."
+            },
+            {
+              "source": "transcript",
+              "text": "So rubber rubber keys, yeah."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C015",
+          "version": 1,
+          "owner": "Team",
+          "action": "look into",
+          "object": "the lock key facility",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "we're gonna as a sort of extra something on it, you know what what extra things are there extra things this product have? We'll look into this lock key facility"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C015",
+          "version": 2,
+          "owner": "Team",
+          "action": "look into",
+          "object": "the lock key facility",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "That's the lock button, has a L_ L_ on it"
+            }
+          ],
+          "revision_of": "C015-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C016",
+          "version": 1,
+          "owner": "User Interface",
+          "action": "speak with",
+          "object": "the button department",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "I can speak with the button department"
+            },
+            {
+              "source": "transcript",
+              "text": "Yeah, the button that just does that, yeah."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C002",
+          "version": 2,
+          "owner": "User Interface",
+          "action": "design",
+          "object": "user interface",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Gabriel, you're gonna be working on, you know come up with the the user interface design."
+            }
+          ],
+          "revision_of": "C002-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "look and feel design",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "by the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "from you Catherine wi your y y you know you're gonna be working on the the look and feel design."
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C017",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface",
+          "action": "prepare",
+          "object": "physical ideas to show",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for the next meeting",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "you two are gonna be working together on this."
+            },
+            {
+              "source": "transcript",
+              "text": "for the next meeting be able to come in and show us some some i some physical ideas."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C017",
+          "version": 2,
+          "owner": "Industrial Designer, User Interface",
+          "action": "prepare",
+          "object": "physical ideas to show",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "for the next meeting",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "We've got a cool prototype."
+            },
+            {
+              "source": "transcript",
+              "text": "So that's that's our end of things"
+            }
+          ],
+          "revision_of": "C017-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C018",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "carry out",
+          "object": "product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And you're gonna be working on the product evaluation."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C018",
+          "version": 2,
+          "owner": "Marketing",
+          "action": "carry out",
+          "object": "product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Okay. So, evaluation. We're gonna do it all together so we evaluate each criteria."
+            },
+            {
+              "source": "transcript",
+              "text": "So, that's the evaluation, so I'd say Yay."
+            }
+          ],
+          "revision_of": "C018-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C019",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "talk to",
+          "object": "the bosses",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "And I will be uh talking to the bosses, basically"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C020",
+          "version": 1,
+          "owner": "Team",
+          "action": "review",
+          "object": "costs",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "One thing I do need to do we need to look at, is the costs."
+            },
+            {
+              "source": "transcript",
+              "text": "That's gonna cost uh ten ten Euro seventy cents a unit to make."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C021",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "e-mail",
+          "object": "the cost information",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Let's just save this so I can e-mail it to you."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    }
+  ]
+}

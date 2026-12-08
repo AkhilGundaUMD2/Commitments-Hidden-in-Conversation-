@@ -1,0 +1,138 @@
+[
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "city, consultant",
+    "action": "complete",
+    "object": "analysis",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "complete financial information is available"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Once the complete financial information is available, the consultant expects the analysis to take several weeks to about a month."
+      },
+      {
+        "source": "transcript",
+        "text": "the city and its consultant are to complete the analysis"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "staff",
+    "action": "provide",
+    "object": "update",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "by the first council meeting in February",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "One council member requested an update by the first council meeting in February"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C002",
+    "version": 2,
+    "owner": "staff",
+    "action": "provide",
+    "object": "update",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "as soon as possible",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "No final decision was made about the service or a firm date for a report."
+      },
+      {
+        "source": "transcript",
+        "text": "Staff said they would return as soon as possible."
+      }
+    ],
+    "revision_of": "C002-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "FAS, city",
+    "action": "ensure",
+    "object": "animals remain cared for",
+    "commitment_force": "intention",
+    "conditions_cnf": [
+      [
+        "funding is insufficient in March"
+      ]
+    ],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Both sides are also working to ensure the animals remain cared for if funding is insufficient in March."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "FAS",
+    "action": "provide",
+    "object": "audited financials",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "FAS is to provide its audited financials"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12202016_2016-3633",
+    "commitment_id": "C005",
+    "version": 1,
+    "owner": "city, consultant",
+    "action": "continue",
+    "object": "negotiations",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "the city and its consultant are to complete the analysis and continue negotiations"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "unknown",
+    "action": "continue",
+    "object": "matter",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "another council meeting",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would respectfully request that this matter be continued to another council meeting."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "unknown",
+    "action": "bring back",
+    "object": "matter",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [
+      [
+        "time available for our second regular meeting this July"
+      ]
+    ],
+    "deadline": "second regular meeting this July",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I'm fine with pushing this off. I just want to know if we can if if there's time available for our second regular meeting this July"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 3,
+    "owner": "unknown",
+    "action": "bring back",
+    "object": "matter",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "when we will be looking at the proposed utility tax",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would prefer that this come back when we will be looking at the proposed utility tax"
+      }
+    ],
+    "revision_of": "C001-v2",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C001",
+    "version": 4,
+    "owner": "unknown",
+    "action": "bring back",
+    "object": "matter for consideration",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "not until September",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I would suggest that it come back, but not until September."
+      },
+      {
+        "source": "transcript",
+        "text": "Yes."
+      },
+      {
+        "source": "transcript",
+        "text": "All right. But with the modification. So that it's something that we can consider."
+      }
+    ],
+    "revision_of": "C001-v3",
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "attach",
+    "object": "letter as an exhibit",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I actually would like to see that letter attached as an exhibit to councilman."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "unknown",
+    "action": "look at",
+    "object": "Oakland model",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I think it would be nice if you could all in addition, look at the oakland model."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_07072015_2015-1793",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "unknown",
+    "action": "consider",
+    "object": "hotel tax increase to fund a Visit Alameda campaign",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I am totally in support of a hotel tax increase to pay for our visit alameda type campaign."
+      },
+      {
+        "source": "transcript",
+        "text": "I hope that we move forward and look at that look at this as a great possibility for Alameda."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

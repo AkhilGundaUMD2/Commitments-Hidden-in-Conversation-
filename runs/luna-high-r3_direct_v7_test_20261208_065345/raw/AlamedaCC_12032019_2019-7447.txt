@@ -1,0 +1,54 @@
+[
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "City Manager, HR Director",
+    "action": "look into",
+    "object": "paid leave options, including their feasibility, pros, and cons",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "direct staff to look at this option as well as other options and look into whether or not this is possible and the pros and cons of it."
+      },
+      {
+        "source": "transcript",
+        "text": "we're supportive of that concept of looking at the different options"
+      },
+      {
+        "source": "transcript",
+        "text": "he and our H.R. director, Nancy Bronstein, who's in the audience, are amenable to doing some some research on this and bring it back to us early next year"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "AlamedaCC_12032019_2019-7447",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "City Manager, HR Director",
+    "action": "bring back",
+    "object": "proposals with options for the council's consideration",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "early next year",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "we're supportive of that concept of looking at the different options and bringing back proposals with options for the council's consideration."
+      },
+      {
+        "source": "transcript",
+        "text": "he and our H.R. director, Nancy Bronstein, who's in the audience, are amenable to doing some some research on this and bring it back to us early next year"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "court administrator",
+    "action": "gather",
+    "object": "requested information on collection outcomes, average balances under $300, and demographic impacts",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns to the agenda next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Torres requested more information on collection outcomes, average balances under $300, and demographic impacts."
+      },
+      {
+        "source": "transcript",
+        "text": "The court administrator will gather the requested information"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "DenverCityCouncil_03292022_22-0278",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "court administrator",
+    "action": "send",
+    "object": "requested information to the full council",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": "before the resolution returns to the agenda next week",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "Councilmember Hines asked that the responses be shared with the full council."
+      },
+      {
+        "source": "transcript",
+        "text": "The court administrator will gather the requested information and send it to the full council before the resolution returns to the agenda next week."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

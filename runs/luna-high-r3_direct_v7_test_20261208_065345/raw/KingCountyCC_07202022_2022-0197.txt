@@ -1,0 +1,126 @@
+[
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 1,
+    "owner": "the executive",
+    "action": "develop",
+    "object": "an operational plan for sheltering the most vulnerable residents during extreme cold, heat, or wildfire smoke",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "February 28th, 2023",
+    "status": "revised",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The proposed motion requested the executive develop an operational plan for sheltering the most vulnerable residents in the event of extreme cold heat or wildfire smoke."
+      },
+      {
+        "source": "transcript",
+        "text": "And the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C001",
+    "version": 2,
+    "owner": "the executive",
+    "action": "develop",
+    "object": "an operational plan for disaster and extreme weather shelters, including consideration of vouchers with the Regional Homelessness Authority and City Partners",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": "June 30th, 2024",
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "The most substantive change is the body of work is expanded to include planning for disaster shelters, not just extreme weather shelters."
+      },
+      {
+        "source": "transcript",
+        "text": "The request for a plan to offer hotel vouchers that was part of the motion as well as introduced is changed so that it's now a request to consider with the Regional Homelessness Authority and City Partners the use of vouchers for accommodations, or they use activities for the most vulnerable residents."
+      },
+      {
+        "source": "transcript",
+        "text": "And the due date for the operational plan is changed from February 28th, 2023 to June 30th, 2024."
+      },
+      {
+        "source": "transcript",
+        "text": "With our vote we've approved proposed motion 2020 20197 as amended"
+      }
+    ],
+    "revision_of": "C001-v1",
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C002",
+    "version": 1,
+    "owner": "unknown",
+    "action": "include",
+    "object": "specific heating, cooling, and air-filtering equipment in the motion",
+    "commitment_force": "suggestion",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "proposed",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I had mentioned language specific to providing equipment heating, cooling and air filtering equipment."
+      },
+      {
+        "source": "transcript",
+        "text": "I'm just wondering if there's a place in this to call those specific things out"
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C003",
+    "version": 1,
+    "owner": "executive staff",
+    "action": "conduct",
+    "object": "a needs assessment",
+    "commitment_force": "firm_commitment",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "So we will be doing a needs assessment."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  },
+  {
+    "uid": "KingCountyCC_07202022_2022-0197",
+    "commitment_id": "C004",
+    "version": 1,
+    "owner": "OPM Director Brendan McCluskey",
+    "action": "look at",
+    "object": "every potential option",
+    "commitment_force": "intention",
+    "conditions_cnf": [],
+    "deadline": null,
+    "status": "active",
+    "evidence": [
+      {
+        "source": "transcript",
+        "text": "I don't know, Brendan, if you want to add to that"
+      },
+      {
+        "source": "transcript",
+        "text": "I think that, you know, we want to take a very comprehensive and complete approach to this so that we want to look at every potential option that's out there."
+      }
+    ],
+    "revision_of": null,
+    "uncertainty": false
+  }
+]

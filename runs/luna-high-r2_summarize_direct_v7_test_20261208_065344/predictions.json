@@ -1,0 +1,2260 @@
+{
+  "prompt": "direct_v7",
+  "complete": true,
+  "documents": [
+    {
+      "name": "AlamedaCC_07072015_2015-1793",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_07072015_2015-1793"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_07072015_2015-1793",
+          "n_records": 5,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "AlamedaCC_07072015_2015-1793": 204
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "postpone",
+          "object": "discussion",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "A councilmember asked to postpone the discussion because materials arrived late and needed review"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "unknown",
+          "action": "include",
+          "object": "letter from local property owners as an exhibit",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "requested that a letter from local property owners be included as an exhibit"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Council",
+          "action": "bring back",
+          "object": "tax referral",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "September",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The Council agreed to bring the tax referral back in September"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Council",
+          "action": "revise",
+          "object": "wording of the tax referral",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "September",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The Council agreed to bring the tax referral back in September, with its wording revised to better reflect what the Council could consider."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_07072015_2015-1793",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "unknown",
+          "action": "confirm",
+          "object": "how the requested letter will be included in the record",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "confirm how the requested letter will be included in the record"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "AlamedaCC_12032019_2019-7447",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_12032019_2019-7447"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_12032019_2019-7447",
+          "n_records": 3,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "AlamedaCC_12032019_2019-7447": 140
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_12032019_2019-7447",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "explore",
+          "object": "whether city employees on paid family leave could use other forms of accrued paid leave to supplement the partial wage replacement",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Councilmember Vela proposed exploring whether city employees on paid family leave could use other forms of accrued paid leave\u2014such as sick or vacation time\u2014to supplement the partial wage replacement provided through California\u2019s program."
+            },
+            {
+              "source": "transcript",
+              "text": "The council unanimously approved moving the item forward with that clarification."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12032019_2019-7447",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "City Manager, HR director",
+          "action": "review",
+          "object": "available options for using accrued paid leave to supplement partial wage replacement",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "anticipated early next year",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The City Manager and HR director will review the available options and bring proposals back to the council, anticipated early next year."
+            },
+            {
+              "source": "transcript",
+              "text": "Councilmember Vela proposed exploring whether city employees on paid family leave could use other forms of accrued paid leave\u2014such as sick or vacation time\u2014to supplement the partial wage replacement provided through California\u2019s program."
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12032019_2019-7447",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "City Manager, HR director",
+          "action": "bring back",
+          "object": "proposals",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "anticipated early next year",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The City Manager and HR director will review the available options and bring proposals back to the council, anticipated early next year."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "AlamedaCC_12202016_2016-3633",
+      "corpus": "meetingbank",
+      "uids": [
+        "AlamedaCC_12202016_2016-3633"
+      ],
+      "units": [
+        {
+          "unit": "AlamedaCC_12202016_2016-3633",
+          "n_records": 7,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "AlamedaCC_12202016_2016-3633": 205
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "provide",
+          "object": "update",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before funding might run out around March 1",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "A councilmember asked for an update before funding might run out around March 1, so the Council could decide how to proceed."
+            },
+            {
+              "source": "transcript",
+              "text": "One councilmember urged staff to report back by the first Council meeting in February"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "staff",
+          "action": "report back",
+          "object": "update to Council",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "the first Council meeting in February",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "One councilmember urged staff to report back by the first Council meeting in February"
+            },
+            {
+              "source": "transcript",
+              "text": "another said the update was sufficient and preferred not to set a fixed deadline."
+            },
+            {
+              "source": "transcript",
+              "text": "Staff said it would return as soon as possible"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C001",
+          "version": 3,
+          "owner": "consultant, staff",
+          "action": "report back",
+          "object": "update to Council",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "as soon as possible",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Staff said it would return as soon as possible"
+            },
+            {
+              "source": "transcript",
+              "text": "Staff and the consultant will obtain the outstanding financial records, complete the analysis and negotiations, and report back to Council"
+            }
+          ],
+          "revision_of": "C001-v2",
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "consultant, staff",
+          "action": "obtain",
+          "object": "outstanding financial records",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Staff and the consultant will obtain the outstanding financial records"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "consultant, staff",
+          "action": "complete",
+          "object": "analysis",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [
+            [
+              "remaining information is received"
+            ]
+          ],
+          "condition": "remaining information is received",
+          "deadline": "weeks to a month after the remaining information is received",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "complete the analysis"
+            },
+            {
+              "source": "transcript",
+              "text": "the analysis could take weeks to a month after the remaining information is received."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "consultant, staff",
+          "action": "complete",
+          "object": "negotiations",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "complete the analysis and negotiations"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "AlamedaCC_12202016_2016-3633",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "city, FAS",
+          "action": "continue planning",
+          "object": "the animals\u2019 care",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the city and FAS will continue planning to protect the animals\u2019 care."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_03292022_22-0278",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_03292022_22-0278"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_03292022_22-0278",
+          "n_records": 3,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "DenverCityCouncil_03292022_22-0278": 210
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Councilmember Torres",
+          "action": "send",
+          "object": "her questions and requested parameters to the court",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Torres will send the court her questions and requested parameters"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "the court",
+          "action": "gather",
+          "object": "the available data, including demographic information",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before the resolution returns next week",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the court will gather the available data, including demographic information"
+            },
+            {
+              "source": "transcript",
+              "text": "before the resolution returns next week"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "DenverCityCouncil_03292022_22-0278",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "the court",
+          "action": "share",
+          "object": "its response with the full Council",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before the resolution returns next week",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "share its response with the full Council before the resolution returns next week"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "DenverCityCouncil_04062020_20-0262",
+      "corpus": "meetingbank",
+      "uids": [
+        "DenverCityCouncil_04062020_20-0262"
+      ],
+      "units": [
+        {
+          "unit": "DenverCityCouncil_04062020_20-0262",
+          "n_records": 1,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "DenverCityCouncil_04062020_20-0262": 152
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "DenverCityCouncil_04062020_20-0262",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "unknown",
+          "action": "address",
+          "object": "technology or participation issue",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before the April 13 consideration of Council Bill 262",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Address the technology or participation issue before the April 13 consideration of Council Bill 262"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "KingCountyCC_07202022_2022-0197",
+      "corpus": "meetingbank",
+      "uids": [
+        "KingCountyCC_07202022_2022-0197"
+      ],
+      "units": [
+        {
+          "unit": "KingCountyCC_07202022_2022-0197",
+          "n_records": 8,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "KingCountyCC_07202022_2022-0197": 250
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "the executive",
+          "action": "plan",
+          "object": "sheltering vulnerable King County residents during extreme cold, heat, wildfire smoke, and other emergencies",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "February 28, 2023",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "motion directing the executive to plan for sheltering vulnerable King County residents during extreme cold, heat, wildfire smoke, and other emergencies."
+            },
+            {
+              "source": "transcript",
+              "text": "The operational plan\u2019s due date moves from February 28, 2023, to June 30, 2024."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Executive staff",
+          "action": "conduct",
+          "object": "a needs assessment as part of their outreach",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Executive staff said they would conduct a needs assessment as part of their outreach"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Executive staff",
+          "action": "take a comprehensive look at",
+          "object": "possible responses",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Executive staff said they would conduct a needs assessment as part of their outreach and take a comprehensive look at possible responses."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C001",
+          "version": 2,
+          "owner": "the executive",
+          "action": "develop",
+          "object": "the operational plan for emergency and disaster sheltering generally",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "June 30, 2024",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The committee adopted a striking amendment that broadens the work from extreme-weather shelters to emergency and disaster sheltering generally."
+            },
+            {
+              "source": "transcript",
+              "text": "The operational plan\u2019s due date moves from February 28, 2023, to June 30, 2024."
+            },
+            {
+              "source": "transcript",
+              "text": "The executive is to develop the operational plan"
+            }
+          ],
+          "revision_of": "C001-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "unknown",
+          "action": "consider",
+          "object": "accommodation vouchers with the Regional Homelessness Authority and city partners",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "changes the hotel-voucher proposal to a request to consider accommodation vouchers with the Regional Homelessness Authority and city partners."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "the executive",
+          "action": "gather",
+          "object": "information on shelter facilities and potential improvements",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "adds detail to the requested inventory of county and non-county facilities"
+            },
+            {
+              "source": "transcript",
+              "text": "The executive is to develop the operational plan, assess available budget and staffing (staff anticipated at least one dedicated resource), gather information on shelter facilities and potential improvements, and conduct needs assessment and outreach."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "the executive",
+          "action": "assess",
+          "object": "available budget and staffing",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The executive is to develop the operational plan, assess available budget and staffing (staff anticipated at least one dedicated resource), gather information on shelter facilities and potential improvements, and conduct needs assessment and outreach."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "KingCountyCC_07202022_2022-0197",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Regional Homelessness Authority",
+          "action": "conduct",
+          "object": "outreach to unhoused communities",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The Regional Homelessness Authority is encouraged to conduct outreach to unhoused communities."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "SeattleCityCouncil_09242018_Res 31841",
+      "corpus": "meetingbank",
+      "uids": [
+        "SeattleCityCouncil_09242018_Res 31841"
+      ],
+      "units": [
+        {
+          "unit": "SeattleCityCouncil_09242018_Res 31841",
+          "n_records": 3,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "SeattleCityCouncil_09242018_Res 31841": 187
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Department of Construction and Inspections, SDOT, Seattle Center",
+          "action": "report",
+          "object": "nearby project status, funding, and interdepartmental coordination",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "twice a year, beginning in June 2019",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "SDOT, the Department of Construction and Inspections, and Seattle Center are to report to the council twice a year, beginning in June 2019, on nearby project status, funding, and interdepartmental coordination."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "SDOT",
+          "action": "identify",
+          "object": "remaining network gaps",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "over the next two years",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "SDOT is also to identify remaining network gaps"
+            },
+            {
+              "source": "transcript",
+              "text": "over the next two years."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "SeattleCityCouncil_09242018_Res 31841",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "SDOT",
+          "action": "work with",
+          "object": "the community on transportation-plan updates",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "over the next two years",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "work with the community on transportation-plan updates over the next two years."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "ES2006",
+      "corpus": "ami",
+      "uids": [
+        "ES2006a",
+        "ES2006b",
+        "ES2006c",
+        "ES2006d"
+      ],
+      "units": [
+        {
+          "unit": "ES2006",
+          "n_records": 33,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "ES2006a": 237,
+            "ES2006b": 222,
+            "ES2006c": 208,
+            "ES2006d": 241
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "prepare",
+          "object": "user requirements specification",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "Before the next meeting",
+          "status": "uncertain",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Before the next meeting, team members should develop their assigned work: Marketing will prepare the user requirements specification"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "consider",
+          "object": "trends",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "Before the next meeting",
+          "status": "uncertain",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Before the next meeting, team members should develop their assigned work: Marketing will prepare the user requirements specification and consider trends"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Interface Designer",
+          "action": "work on",
+          "object": "technical functions and interface concepts",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "Before the next meeting",
+          "status": "uncertain",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Before the next meeting"
+            },
+            {
+              "source": "transcript",
+              "text": "the Interface Designer will work on technical functions and interface concepts"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "the product and its functional details",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "Before the next meeting",
+          "status": "uncertain",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Before the next meeting"
+            },
+            {
+              "source": "transcript",
+              "text": "the Industrial Designer will develop the product and its functional details"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006a",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "coordinate",
+          "object": "the work",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The Project Manager will coordinate the work."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "unknown",
+          "action": "investigate",
+          "object": "cost",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Cost and compatibility still need investigation."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "unknown",
+          "action": "investigate",
+          "object": "compatibility",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Cost and compatibility still need investigation."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "Team",
+          "action": "explore",
+          "object": "voice recognition as an optional extra",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "It agreed to retain physical buttons for familiar, reliable use and to explore voice recognition as an optional extra\u2014not as a replacement for buttons\u2014subject to feasibility."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C009",
+          "version": 1,
+          "owner": "Team",
+          "action": "upload",
+          "object": "each member's presentation to the shared project documents folder",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Each team member will put their presentation in the shared project documents folder."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C010",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "prepare",
+          "object": "the minutes",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The project manager will prepare and circulate the minutes"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C011",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "circulate",
+          "object": "the minutes",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The project manager will prepare and circulate the minutes"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C012",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "notify",
+          "object": "the team that the minutes are available",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "when they are available",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "notify the team when they are available"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C013",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "send",
+          "object": "the questionnaire and summary instructions",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "send the questionnaire and summary instructions"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C014",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "the component concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The industrial designer will develop the component concept"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C015",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "look into",
+          "object": "technical feasibility",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "look into technical feasibility"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C016",
+          "version": 1,
+          "owner": "User Interface Designer",
+          "action": "develop",
+          "object": "a conceptual interface",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the user-interface designer will develop a conceptual interface"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C017",
+          "version": 1,
+          "owner": "User Interface Designer",
+          "action": "monitor",
+          "object": "relevant trends",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "monitor relevant trends"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C018",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "the questionnaire",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before lunch",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team will complete the questionnaire and summary before lunch"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C019",
+          "version": 1,
+          "owner": "Team",
+          "action": "complete",
+          "object": "the summary",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before lunch",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team will complete the questionnaire and summary before lunch"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006b",
+          "commitment_id": "C020",
+          "version": 1,
+          "owner": "Team",
+          "action": "spend",
+          "object": "30 minutes on individual work",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "afterward",
+          "status": "uncertain",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "then spend 30 minutes on individual work afterward"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C021",
+          "version": 1,
+          "owner": "Team",
+          "action": "include",
+          "object": "the speaker feedback feature",
+          "commitment_force": "conditional_promise",
+          "conditions_cnf": [
+            [
+              "speaker feedback adds little cost"
+            ]
+          ],
+          "condition": "speaker feedback adds little cost",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team also agreed to include the speaker feedback feature if it adds little cost."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C022",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "the look and feel",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The Industrial Designer will develop the look and feel"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C023",
+          "version": 1,
+          "owner": "User Interface Designer",
+          "action": "develop",
+          "object": "the interface",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the User Interface Designer will develop the interface"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C024",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "evaluate",
+          "object": "the product",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing will evaluate the product."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C025",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface Designer",
+          "action": "work together on",
+          "object": "a modeling-clay prototype based on the agreed concept",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The two designers will work together on a modeling-clay prototype based on the agreed concept"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006c",
+          "commitment_id": "C009",
+          "version": 2,
+          "owner": "Team",
+          "action": "upload",
+          "object": "a presentation to the project documents folder",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [
+            [
+              "the presentation has not already been uploaded"
+            ]
+          ],
+          "condition": "the presentation has not already been uploaded",
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Anyone who has not already done so should upload their presentation to the project documents folder."
+            }
+          ],
+          "revision_of": "C009-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C026",
+          "version": 1,
+          "owner": "management",
+          "action": "confirm",
+          "object": "whether a special case colour would add cost",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "whether a special case colour would add cost was left open for management to confirm."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": true
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C027",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "pass",
+          "object": "the cost information to management",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the project manager will pass the cost information to management"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C026",
+          "version": 2,
+          "owner": "Project Manager",
+          "action": "clarify",
+          "object": "any extra charge for colour",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the project manager will pass the cost information to management and clarify any extra charge for colour."
+            }
+          ],
+          "revision_of": "C026-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C028",
+          "version": 1,
+          "owner": "Team",
+          "action": "consider",
+          "object": "left-handed usability",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The left-handed usability and intuitive layout remain points to consider."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C029",
+          "version": 1,
+          "owner": "Team",
+          "action": "consider",
+          "object": "intuitive layout",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The left-handed usability and intuitive layout remain points to consider."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C018",
+          "version": 2,
+          "owner": "Team",
+          "action": "complete",
+          "object": "the final questionnaire",
+          "commitment_force": "conditional_promise",
+          "conditions_cnf": [
+            [
+              "the final questionnaire is sent"
+            ]
+          ],
+          "condition": "the final questionnaire is sent",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the team will complete the final questionnaire and meeting summary when they are sent."
+            }
+          ],
+          "revision_of": "C018-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2006d",
+          "commitment_id": "C019",
+          "version": 2,
+          "owner": "Team",
+          "action": "complete",
+          "object": "the meeting summary",
+          "commitment_force": "conditional_promise",
+          "conditions_cnf": [
+            [
+              "the meeting summary is sent"
+            ]
+          ],
+          "condition": "the meeting summary is sent",
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the team will complete the final questionnaire and meeting summary when they are sent."
+            }
+          ],
+          "revision_of": "C019-v1",
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    },
+    {
+      "name": "ES2007",
+      "corpus": "ami",
+      "uids": [
+        "ES2007a",
+        "ES2007b",
+        "ES2007c",
+        "ES2007d"
+      ],
+      "units": [
+        {
+          "unit": "ES2007",
+          "n_records": 29,
+          "invalid": [],
+          "parse_failed": false,
+          "retried": false,
+          "summary_words": {
+            "ES2007a": 194,
+            "ES2007b": 233,
+            "ES2007c": 219,
+            "ES2007d": 200
+          }
+        }
+      ],
+      "records": [
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C001",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface Designer",
+          "action": "work together on",
+          "object": "user requirements and research, including which buttons people use most",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the User Interface Designer and Industrial Designer will work together on user requirements and research, including which buttons people use most"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C002",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "consider",
+          "object": "the product\u2019s physical form",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the Industrial Designer will consider the product\u2019s physical form"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C003",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "contribute",
+          "object": "user and market requirements",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing will contribute user and market requirements"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C004",
+          "version": 1,
+          "owner": "Team",
+          "action": "refine",
+          "object": "the concept",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the next meeting, scheduled for about 30 minutes later",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team will refine the concept"
+            },
+            {
+              "source": "transcript",
+              "text": "at the next meeting, scheduled for about 30 minutes later"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C005",
+          "version": 1,
+          "owner": "Team",
+          "action": "check feasibility",
+          "object": "the concept against the cost limit",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the next meeting, scheduled for about 30 minutes later",
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "check feasibility against the cost limit"
+            },
+            {
+              "source": "transcript",
+              "text": "at the next meeting, scheduled for about 30 minutes later"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007a",
+          "commitment_id": "C006",
+          "version": 1,
+          "owner": "Team",
+          "action": "check",
+          "object": "the cost and feasibility of multi-device control",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Multi-device control remains an idea, but cost and feasibility need checking."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C007",
+          "version": 1,
+          "owner": "Team",
+          "action": "pursue",
+          "object": "a basic, affordable television remote that is safe, stylish, and easy to use",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team agreed to pursue a basic, affordable television remote that is safe, stylish, and easy to use."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C008",
+          "version": 1,
+          "owner": "User Interface Designer",
+          "action": "look further into",
+          "object": "a simple lock mechanism",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The user-interface designer will look further into a simple lock mechanism"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C009",
+          "version": 1,
+          "owner": "User Interface Designer",
+          "action": "look further into",
+          "object": "ergonomic layout",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The user-interface designer will look further into a simple lock mechanism and ergonomic layout."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C010",
+          "version": 1,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "the product design, considering battery options and how to incorporate the company\u2019s visual identity",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "revised",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The industrial designer will develop the product design, considering battery options and how to incorporate the company\u2019s visual identity."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C011",
+          "version": 1,
+          "owner": "Marketing, Project Manager",
+          "action": "look into",
+          "object": "possible repetitive-strain concerns, including relevant medical guidance",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing and the project manager will look into possible repetitive-strain concerns, including relevant medical guidance and legal input."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C012",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "seek",
+          "object": "legal input",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "before the next meeting",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The project manager will seek legal input before the next meeting"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C013",
+          "version": 1,
+          "owner": "Team",
+          "action": "email",
+          "object": "contact details",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "asked team members to email their contact details"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007b",
+          "commitment_id": "C003",
+          "version": 2,
+          "owner": "Marketing",
+          "action": "contribute",
+          "object": "user and market requirements",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing will contribute user and market requirements"
+            },
+            {
+              "source": "transcript",
+              "text": "Marketing reported findings from 100 participants"
+            }
+          ],
+          "revision_of": "C003-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C014",
+          "version": 1,
+          "owner": "unknown",
+          "action": "position",
+          "object": "the product around comfort and reduced strain",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing also proposed positioning the product around comfort and reduced strain"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C015",
+          "version": 1,
+          "owner": "unknown",
+          "action": "substantiate",
+          "object": "the comfort and reduced-strain claim",
+          "commitment_force": "suggestion",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "proposed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "that claim will need substantiation"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C016",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface Designer",
+          "action": "work together on",
+          "object": "the look, feel, and button layout",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the industrial designer and user-interface designer will work together on the look, feel, and button layout"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C017",
+          "version": 1,
+          "owner": "Industrial Designer, User Interface Designer",
+          "action": "bring",
+          "object": "physical concepts or clay models",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "to the next meeting",
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "bring physical concepts or clay models to the next meeting"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C018",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "work on",
+          "object": "product evaluation",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing will work on product evaluation and color considerations."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C019",
+          "version": 1,
+          "owner": "Marketing",
+          "action": "work on",
+          "object": "color considerations",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "Marketing will work on product evaluation and color considerations."
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C020",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "update",
+          "object": "senior staff",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The project manager will update senior staff"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C021",
+          "version": 1,
+          "owner": "Project Manager",
+          "action": "coordinate",
+          "object": "the work",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "coordinate the work"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C022",
+          "version": 1,
+          "owner": "Team",
+          "action": "confirm",
+          "object": "the feasibility and cost of kinetic power",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The feasibility and cost of kinetic power"
+            },
+            {
+              "source": "transcript",
+              "text": "remain to be confirmed"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007c",
+          "commitment_id": "C023",
+          "version": 1,
+          "owner": "Team",
+          "action": "confirm",
+          "object": "whether the lock button can be included",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "whether the lock button can be included, remain to be confirmed"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C024",
+          "version": 1,
+          "owner": "unknown",
+          "action": "hand over",
+          "object": "the product and its commercial and profit calculations to other departments",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "active",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the product and its commercial and profit calculations will be handed to other departments"
+            }
+          ],
+          "revision_of": null,
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C002",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "consider",
+          "object": "the product\u2019s physical form",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "the Industrial Designer will consider the product\u2019s physical form"
+            },
+            {
+              "source": "transcript",
+              "text": "The team presented a prototype for a distinctive, ergonomic TV remote: a double-curved rubber body with push-buttons arranged for finger access"
+            }
+          ],
+          "revision_of": "C002-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C004",
+          "version": 2,
+          "owner": "Team",
+          "action": "refine",
+          "object": "the concept",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the next meeting, scheduled for about 30 minutes later",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The team will refine the concept"
+            },
+            {
+              "source": "transcript",
+              "text": "The project manager concluded that the prototype is complete"
+            }
+          ],
+          "revision_of": "C004-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C005",
+          "version": 2,
+          "owner": "Team",
+          "action": "check feasibility",
+          "object": "the concept against the cost limit",
+          "commitment_force": "intention",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": "at the next meeting, scheduled for about 30 minutes later",
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "check feasibility against the cost limit"
+            },
+            {
+              "source": "transcript",
+              "text": "The estimated manufacturing cost is \u20ac10.70 per unit, below the \u20ac12.50 target."
+            }
+          ],
+          "revision_of": "C005-v1",
+          "uncertainty": false
+        },
+        {
+          "uid": "ES2007d",
+          "commitment_id": "C010",
+          "version": 2,
+          "owner": "Industrial Designer",
+          "action": "develop",
+          "object": "the product design, considering battery options and how to incorporate the company\u2019s visual identity",
+          "commitment_force": "firm_commitment",
+          "conditions_cnf": [],
+          "condition": null,
+          "deadline": null,
+          "status": "completed",
+          "evidence": [
+            {
+              "source": "transcript",
+              "text": "The industrial designer will develop the product design, considering battery options and how to incorporate the company\u2019s visual identity."
+            },
+            {
+              "source": "transcript",
+              "text": "The project manager concluded that the prototype is complete"
+            }
+          ],
+          "revision_of": "C010-v1",
+          "uncertainty": false
+        }
+      ],
+      "uid_reassigned": 0
+    }
+  ]
+}
