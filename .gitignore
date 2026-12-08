@@ -40,3 +40,6 @@ desktop.ini
 # Local Claude Code settings
 .claude/settings.local.json
 src/check_evidence.py
+
+# Demo output (python demo/demo.py)
+demo/output/

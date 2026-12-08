@@ -18,7 +18,7 @@ are in the sections below.
    kept unchanged as `gold_midterm.json`, so midterm runs stay reproducible.
 3. **Denver 06152020 dropped from the gold** (Dec 8): it was never adjudicated. It stays in the
    agreement numbers, since both annotators labeled it. *Cost:* 24 gold meetings, not 25.
-4. ★ **Owner of "we should..." (Dec 8):** `unknown` in MeetingBank, `Team` in AMI. In a council,
+4. **Owner of "we should..." (Dec 8; confirmed by the annotators):** `unknown` in MeetingBank, `Team` in AMI. In a council,
    "we" can mean the council, the city, staff or the public; in AMI it is always the project
    team. The gold already followed this, so nothing was re-annotated; it is now written in
    `data/gold/README.md` (rule 3) and in the final prompt.
@@ -74,7 +74,12 @@ are in the sections below.
     runs the check confirms that `src/`, `config.yaml` and the gold were the frozen ones (added
     in the pre-TEST check, Dec 8). Before TEST, a mock dry run (no API calls; the mock echoes
     the gold, so it shows nothing about the systems) put all three systems, the scoring, the
-    comparison table and the freeze check through all 15 TEST meetings without errors.
+    comparison table and the freeze check through all 15 TEST meetings without errors. One gap,
+    found during that run: the mock reads the meeting ID up to the first space
+    (`src/model.py`, `MockModel`), so for `SeattleCityCouncil_09242018_Res 31841` the mock
+    tracker returned nothing. This affects mock mode only: the real TEST runs processed that
+    meeting (tracker 3.7 predictions per run, recall 1.00). Not fixed, since changing `src/`
+    after the freeze for a mock-only issue was not worth a re-freeze.
 17. **TEST: 3 runs of each system** (Dec 8, ~$0.50): mean and range, paired bootstrap over the
     15 TEST meetings, both matchers.
 18. **Output cap raised from 32,000 to 100,000 tokens before TEST** (Dec 8; freeze rewritten).
@@ -158,6 +163,20 @@ way it came out)
     series (ES2010) has no introductions. It would affect `match2` (owner weight 0.2) too, but
     only by raising the tracker's and direct's scores, so it cannot change any verdict.
 
+**After TEST: tests and demo** (Dec 8)
+
+26. **Automated tests and a repeatable demo were added after TEST,** because the final rubric
+    (engineering track) asks for them; `src/` was not changed. 94 pytest tests (about 25 s, no
+    API key or network: the model and HTTP calls are faked) cover the schema and parser, both
+    matchers and the metrics, the tracker's rules (12 kinds of rejected operation), failure handling (parse retry,
+    API retries, cost cap), scoring with cross-meeting links, the gold and splits, the freeze
+    check on every TEST run, re-scoring each saved TEST run to its exact reported numbers, and
+    the whole pipeline in mock mode. All passed; no bug in `src/` was found (one test was wrong
+    and was fixed). `python demo/demo.py` shows the tracker accepting and rejecting scripted
+    operations, the mock pipeline for each system, and the TEST results reproduced; its output
+    is the same on every run. Not covered by a test: real model calls (by design: they cost
+    money and are not repeatable; the `--live` demo option runs one, not run here).
+
 ## Data and gold
 
 - **24 meetings, 224 gold records.** `DenverCityCouncil_06152020_20-0488` was labeled by both
@@ -168,15 +187,31 @@ way it came out)
   ES2007 (15 meetings, 137 records). TEST is run once, after the freeze.
 - **No LLM pre-labeling; only humans edit the gold.** `src/validate_gold.py` checks it, and
   `src/build_gold.py` builds `data/gold/gold.json`.
-- ★ **Adjudication process:** the first passes differed because the rules did not cover enough
-  cases. After comparing their labels, the annotators wrote rules for the cases they had not
-  thought of, agreed on the rules together, then revised their labels to match.
+- **Adjudication process** (confirmed by the annotators, Dec 8): the first passes differed
+  because the rules did not cover enough cases. After comparing their labels, the annotators
+  wrote rules for the cases they had not thought of, agreed on the rules together, then revised
+  their labels to match. The time it took was not recorded (the plan estimated 3–5 hours
+  together); don't state a number.
   → `data/gold/README.md`, `results/gold/report.md`.
-- ★ **MeetingBank owner convention** (decided Dec 8): in MeetingBank, "we should..." or "we need
+- **MeetingBank owner convention** (decided Dec 8; confirmed by the annotators, reason included): in MeetingBank, "we should..." or "we need
   to..." with no named doer gets owner `unknown`, because "we" can mean the council, the city,
   staff or the public. In AMI "we" is always the project team, so it stays `Team`. The gold
   already followed this (0 `Team` owners in DEV MeetingBank gold, 26 `unknown`); a sub-bullet
   under rule 3 in `data/gold/README.md` now says so (a human edit).
+- **Licenses** (official pages, checked Dec 8):
+  - AMI Meeting Corpus: CC BY 4.0 ("The AMI corpus and its annotations are released under the
+    Creative Commons Attribution 4.0 license", groups.inf.ed.ac.uk/ami/corpus/license.shtml).
+  - QMSum (our source of the AMI transcripts): MIT, per its GitHub repo (Yale-LILY/QMSum). The
+    repo does not say how that applies to the AMI transcripts it contains, so we cite AMI too.
+  - MeetingBank: **the official pages disagree.** Zenodo record 7989108 says CC BY 4.0; both
+    Hugging Face pages (`huuuyeah/meetingbank`, `lytang/MeetingBank-transcript`, the one we use)
+    say CC BY-NC-SA 4.0; the project site's license page (meetingbank.github.io/license) says
+    CC BY-NC-ND 4.0. None separates transcripts from audio/video.
+  - What to write: the datasets' licenses as stated, noting MeetingBank's three. Our use fits
+    the most restrictive one (CC BY-NC-ND): non-commercial research, cited, and the MeetingBank
+    transcripts in the repo keep the released wording (`transcripts_txt/` only puts each turn
+    on its own line). Our annotations are our own work and quote short spans.
+    Not legal advice; the dataset authors are the ones who could settle it.
 
 ## Evaluation
 

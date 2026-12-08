@@ -12,6 +12,8 @@ data/
   ami/         same layout plus raw/ QMSum files and series.json
   gold/        gold.json (scored), annotations/annotator_{a,b}/, adjudicated/; see data/gold/README.md
 runs/          one folder per run (metrics, details, raw model output)
+tests/         automated tests (python -m pytest)
+demo/          repeatable demo (python demo/demo.py)
 results/       numbers for the final report, one folder per analysis; see results/README.md
 annotation/    annotation guide
 reports/       proposal/, midterm/, final/ (ICML), shared references.bib
@@ -43,6 +45,65 @@ like `ES2006a` up automatically.
 Gold: humans write `data/gold/adjudicated/`; `python -m src.validate_gold` checks it strictly and
 `python -m src.build_gold` builds `data/gold/gold.json` (statistics in `results/gold/`). DEV and
 TEST meetings are listed under `splits` in `config.yaml`.
+
+## Demo (no API key needed)
+```
+python demo/demo.py          # about 20 s; same output every time
+python demo/demo.py --live   # also runs the real model on one short DEV meeting (needs the key; < $0.01)
+```
+1. **Tracker walkthrough:** the real tracker code on a short two-meeting conversation written for
+   the demo, with a scripted model that proposes fixed operations, some of them bad. It prints
+   every operation, accepted or rejected with the reason, and the version history stored in
+   SQLite (a deadline change, a completion, a conditional promise made firm, a cancellation).
+2. **Whole pipeline, mock model,** for each system on one DEV meeting: load, prompt, parse,
+   place, score, write a run folder.
+3. **TEST results reproduced:** all 9 saved TEST runs re-scored and compared with the reported
+   numbers.
+
+Output goes to `demo/output/` (git-ignored).
+
+## Tests
+```
+python -m pytest                  # all 94 tests, about 25 s
+python -m pytest -m "not slow"    # unit tests only, about 5 s
+```
+No API key or network: the model and the HTTP calls are replaced by fakes. What they cover:
+- `test_schema_parse.py`: the record schema; finding the JSON in model output; invalid records kept
+  apart with their error.
+- `test_matching_metrics.py`: grounding, both matchers (one-to-one, threshold, `match2` fair to
+  paraphrased evidence, owner weight), κ, P/R/F1, owner matching and categories.
+- `test_tracker.py`: the rules the tracker enforces (12 kinds of rejected operation), versions
+  never overwritten, window splitting, retry then skip on unparseable output.
+- `test_pipeline_failures.py`: retry on unparseable output, placing a record in the meeting its
+  evidence comes from, API retries and failures, the cost cap, a missing key.
+- `test_scoring.py`: per-meeting matching, revision links across meetings, unsupported evidence.
+- `test_gold_and_results.py`: the gold validates and is the frozen one; splits; every TEST run
+  passes the freeze check; re-scoring each saved TEST run gives exactly its reported numbers; the
+  TEST table (`results/test/systems.csv`) comes from the runs.
+- `test_end_to_end.py`: `python -m src.run --mock` for each system on one DEV meeting.
+
+## How the system handles failures
+- **Model output is not JSON:** one retry with a repair message; if it fails again, that unit is
+  recorded as a parse failure (direct and summarize: the document gets no records; tracker: the
+  window is skipped and logged) and the run goes on. Raw outputs are kept in `raw/`.
+- **A record fails the schema:** kept in `predictions.json` under `invalid` with the error, not
+  dropped silently.
+- **Evidence not in the transcript:** counted as unsupported (reported metric). The tracker rejects
+  such an operation outright.
+- **Wrong or missing meeting ID:** the record is placed in the meeting where its evidence is found.
+- **Tracker operations:** the model only proposes; code rejects, with a logged reason, unknown
+  operations, missing or ungrounded evidence, evidence outside the new lines, unknown or cancelled
+  targets, changes that change nothing, and a model setting "revised" itself. Every version is
+  kept (`<run>/tracker/<doc>.sqlite`), never overwritten.
+- **API errors:** rate limits, server errors, timeouts and dropped connections are retried up to 5
+  times (waits of 5, 10, 20, 40 s); other errors stop with the provider's message. A missing key
+  fails at start-up.
+- **Output cut off** at `max_tokens`: logged as a warning; `usage.json` keeps each call's finish
+  reason.
+- **Cost:** `--max-cost` stops the run before the next call once spending passes the cap; what
+  was done is scored and the run is marked incomplete.
+- **Wrong settings on TEST:** `python -m src.freeze check` fails if a setting, prompt fingerprint,
+  the gold, or the code commit differs from the freeze.
 
 ## Run
 Activate this project's venv first (`.venv\Scripts\activate`); another project's `python` will

@@ -15,6 +15,9 @@ pandas
 scikit-learn
 matplotlib
 
+# Tests (python -m pytest)
+pytest
+
 # Optional: only for the legacy huuuyeah/meetingbank loader. Pulls in pyarrow,
 # whose current wheels crash on CPUs without AVX2.
 # datasets
