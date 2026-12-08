@@ -1,0 +1,808 @@
+{
+  "gold_agreement": {
+    "one annotator": 65,
+    "agreed (both annotators)": 68,
+    "added in adjudication": 4
+  },
+  "missed": {
+    "match": {
+      "first passes: added in adjudication": {
+        "direct": 0.6666666666666666,
+        "tracker": 0.16666666666666666,
+        "summarize-then-extract": 0.75
+      },
+      "first passes: agreed (both annotators)": {
+        "direct": 0.27941176470588236,
+        "tracker": 0.23529411764705882,
+        "summarize-then-extract": 0.6862745098039216
+      },
+      "first passes: one annotator": {
+        "direct": 0.6205128205128205,
+        "tracker": 0.4512820512820513,
+        "summarize-then-extract": 0.8717948717948718
+      },
+      "status: active": {
+        "direct": 0.39814814814814814,
+        "tracker": 0.2685185185185185,
+        "summarize-then-extract": 0.7592592592592592
+      },
+      "status: cancelled": {
+        "direct": 1.0,
+        "tracker": 0.3333333333333333,
+        "summarize-then-extract": 1.0
+      },
+      "status: completed": {
+        "direct": 0.40170940170940167,
+        "tracker": 0.38461538461538464,
+        "summarize-then-extract": 0.9145299145299145
+      },
+      "status: proposed": {
+        "direct": 0.6274509803921569,
+        "tracker": 0.47058823529411764,
+        "summarize-then-extract": 0.7843137254901961
+      },
+      "status: revised": {
+        "direct": 0.4621212121212121,
+        "tracker": 0.29545454545454547,
+        "summarize-then-extract": 0.6590909090909091
+      },
+      "force: conditional_promise": {
+        "direct": 0.6666666666666667,
+        "tracker": 0.38095238095238093,
+        "summarize-then-extract": 0.7619047619047619
+      },
+      "force: firm_commitment": {
+        "direct": 0.3582089552238806,
+        "tracker": 0.23880597014925373,
+        "summarize-then-extract": 0.7363184079601991
+      },
+      "force: intention": {
+        "direct": 0.4313725490196078,
+        "tracker": 0.35294117647058826,
+        "summarize-then-extract": 0.8529411764705882
+      },
+      "force: suggestion": {
+        "direct": 0.6436781609195402,
+        "tracker": 0.5287356321839081,
+        "summarize-then-extract": 0.7816091954022989
+      },
+      "corpus: AMI": {
+        "direct": 0.46788990825688076,
+        "tracker": 0.30581039755351686,
+        "summarize-then-extract": 0.7889908256880734
+      },
+      "corpus: MeetingBank": {
+        "direct": 0.39285714285714285,
+        "tracker": 0.4523809523809524,
+        "summarize-then-extract": 0.7261904761904762
+      },
+      "owner: ami_role": {
+        "direct": 0.375,
+        "tracker": 0.23958333333333334,
+        "summarize-then-extract": 0.7708333333333334
+      },
+      "owner: person_or_role": {
+        "direct": 0.3218390804597701,
+        "tracker": 0.3103448275862069,
+        "summarize-then-extract": 0.7471264367816093
+      },
+      "owner: team": {
+        "direct": 0.6363636363636364,
+        "tracker": 0.48484848484848486,
+        "summarize-then-extract": 0.8282828282828283
+      },
+      "owner: unknown": {
+        "direct": 0.696969696969697,
+        "tracker": 0.5151515151515151,
+        "summarize-then-extract": 0.7272727272727273
+      },
+      "version: first version": {
+        "direct": 0.48028673835125446,
+        "tracker": 0.31899641577060933,
+        "summarize-then-extract": 0.7526881720430108
+      },
+      "version: later version (has revision_of)": {
+        "direct": 0.3939393939393939,
+        "tracker": 0.37121212121212116,
+        "summarize-then-extract": 0.8257575757575758
+      }
+    },
+    "match2": {
+      "first passes: added in adjudication": {
+        "direct": 0.75,
+        "tracker": 0.4166666666666667,
+        "summarize-then-extract": 0.75
+      },
+      "first passes: agreed (both annotators)": {
+        "direct": 0.33333333333333337,
+        "tracker": 0.28431372549019607,
+        "summarize-then-extract": 0.5882352941176471
+      },
+      "first passes: one annotator": {
+        "direct": 0.6615384615384615,
+        "tracker": 0.5641025641025641,
+        "summarize-then-extract": 0.8153846153846154
+      },
+      "status: active": {
+        "direct": 0.5092592592592592,
+        "tracker": 0.3425925925925926,
+        "summarize-then-extract": 0.6388888888888888
+      },
+      "status: cancelled": {
+        "direct": 1.0,
+        "tracker": 1.0,
+        "summarize-then-extract": 1.0
+      },
+      "status: completed": {
+        "direct": 0.41025641025641024,
+        "tracker": 0.46153846153846156,
+        "summarize-then-extract": 0.8290598290598291
+      },
+      "status: proposed": {
+        "direct": 0.7450980392156863,
+        "tracker": 0.7058823529411765,
+        "summarize-then-extract": 0.7058823529411765
+      },
+      "status: revised": {
+        "direct": 0.4696969696969697,
+        "tracker": 0.32575757575757575,
+        "summarize-then-extract": 0.6287878787878788
+      },
+      "force: conditional_promise": {
+        "direct": 0.7142857142857143,
+        "tracker": 0.38095238095238093,
+        "summarize-then-extract": 0.8095238095238095
+      },
+      "force: firm_commitment": {
+        "direct": 0.4129353233830846,
+        "tracker": 0.3034825870646766,
+        "summarize-then-extract": 0.6467661691542289
+      },
+      "force: intention": {
+        "direct": 0.46078431372549017,
+        "tracker": 0.4313725490196078,
+        "summarize-then-extract": 0.7745098039215685
+      },
+      "force: suggestion": {
+        "direct": 0.7011494252873562,
+        "tracker": 0.6896551724137931,
+        "summarize-then-extract": 0.7126436781609196
+      },
+      "corpus: AMI": {
+        "direct": 0.49235474006116203,
+        "tracker": 0.3761467889908257,
+        "summarize-then-extract": 0.7003058103975535
+      },
+      "corpus: MeetingBank": {
+        "direct": 0.5357142857142857,
+        "tracker": 0.5952380952380952,
+        "summarize-then-extract": 0.7023809523809524
+      },
+      "owner: ami_role": {
+        "direct": 0.375,
+        "tracker": 0.296875,
+        "summarize-then-extract": 0.671875
+      },
+      "owner: person_or_role": {
+        "direct": 0.4942528735632184,
+        "tracker": 0.47126436781609193,
+        "summarize-then-extract": 0.7011494252873562
+      },
+      "owner: team": {
+        "direct": 0.6666666666666666,
+        "tracker": 0.5050505050505051,
+        "summarize-then-extract": 0.7575757575757576
+      },
+      "owner: unknown": {
+        "direct": 0.7575757575757577,
+        "tracker": 0.7575757575757577,
+        "summarize-then-extract": 0.696969696969697
+      },
+      "version: first version": {
+        "direct": 0.4946236559139785,
+        "tracker": 0.3870967741935484,
+        "summarize-then-extract": 0.6881720430107527
+      },
+      "version: later version (has revision_of)": {
+        "direct": 0.5151515151515151,
+        "tracker": 0.49242424242424243,
+        "summarize-then-extract": 0.7272727272727273
+      }
+    }
+  },
+  "extra": {
+    "match": {
+      "contested (an annotator had it; adjudication dropped it)": {
+        "direct": 3.0,
+        "tracker": 1.3333333333333333,
+        "summarize-then-extract": 3.0
+      },
+      "duplicate of a found record": {
+        "direct": 15.0,
+        "tracker": 22.0,
+        "summarize-then-extract": 4.0
+      },
+      "near miss (score 0.4\u20130.6)": {
+        "direct": 24.333333333333332,
+        "tracker": 34.666666666666664,
+        "summarize-then-extract": 60.0
+      },
+      "no counterpart": {
+        "direct": 1.6666666666666667,
+        "tracker": 1.0,
+        "summarize-then-extract": 0.6666666666666666
+      }
+    },
+    "match2": {
+      "contested (an annotator had it; adjudication dropped it)": {
+        "direct": 2.0,
+        "tracker": 2.3333333333333335,
+        "summarize-then-extract": 2.0
+      },
+      "duplicate of a found record": {
+        "direct": 14.666666666666666,
+        "tracker": 25.666666666666668,
+        "summarize-then-extract": 4.333333333333333
+      },
+      "lost in the one-to-one assignment": {
+        "direct": 0.3333333333333333,
+        "tracker": 0.0,
+        "summarize-then-extract": 1.0
+      },
+      "near miss (score 0.4\u20130.6)": {
+        "direct": 26.666666666666668,
+        "tracker": 34.666666666666664,
+        "summarize-then-extract": 38.666666666666664
+      },
+      "no counterpart": {
+        "direct": 7.0,
+        "tracker": 8.0,
+        "summarize-then-extract": 11.333333333333334
+      }
+    }
+  },
+  "owner_errors": {
+    "direct": {
+      "gold person_or_role, predicted unknown": 10,
+      "wrong named owner": 9,
+      "gold unknown, predicted person_or_role": 6,
+      "gold ami_role, predicted team": 7,
+      "gold team, predicted ami_role": 4,
+      "AMI participant's name instead of the role": 10,
+      "gold team, predicted unknown": 2,
+      "gold person_or_role, predicted team": 1
+    },
+    "tracker": {
+      "gold person_or_role, predicted unknown": 8,
+      "wrong named owner": 10,
+      "gold unknown, predicted person_or_role": 4,
+      "AMI participant's name instead of the role": 37,
+      "gold ami_role, predicted team": 10,
+      "gold team, predicted ami_role": 5,
+      "gold person_or_role, predicted team": 3,
+      "gold unknown, predicted ami_role": 1,
+      "gold unknown, predicted team": 2,
+      "gold ami_role, predicted unknown": 3
+    },
+    "summarize-then-extract": {
+      "gold person_or_role, predicted unknown": 2,
+      "wrong named owner": 9,
+      "gold unknown, predicted person_or_role": 7,
+      "gold ami_role, predicted team": 5,
+      "gold team, predicted ami_role": 2,
+      "gold team, predicted person_or_role": 1,
+      "gold ami_role, predicted unknown": 1,
+      "gold team, predicted unknown": 1,
+      "AMI participant's name instead of the role": 2,
+      "gold person_or_role, predicted team": 2,
+      "gold unknown, predicted team": 1
+    }
+  },
+  "status_confusion": {
+    "direct": {
+      "revised \u2192 active": 6,
+      "proposed \u2192 revised": 6,
+      "completed \u2192 proposed": 2,
+      "active \u2192 proposed": 4,
+      "active \u2192 completed": 3,
+      "revised \u2192 completed": 1,
+      "completed \u2192 revised": 14,
+      "revised \u2192 proposed": 3,
+      "completed \u2192 active": 1,
+      "active \u2192 revised": 1
+    },
+    "tracker": {
+      "active \u2192 proposed": 4,
+      "revised \u2192 active": 21,
+      "proposed \u2192 revised": 3,
+      "revised \u2192 proposed": 7,
+      "proposed \u2192 active": 4,
+      "completed \u2192 revised": 12,
+      "active \u2192 revised": 7,
+      "active \u2192 cancelled": 1,
+      "active \u2192 completed": 7,
+      "completed \u2192 active": 6,
+      "revised \u2192 completed": 5,
+      "cancelled \u2192 completed": 2
+    },
+    "summarize-then-extract": {
+      "revised \u2192 active": 29,
+      "proposed \u2192 revised": 3,
+      "proposed \u2192 active": 4,
+      "completed \u2192 proposed": 3,
+      "active \u2192 proposed": 1,
+      "active \u2192 revised": 5,
+      "active \u2192 completed": 1,
+      "completed \u2192 active": 2,
+      "revised \u2192 proposed": 1,
+      "revised \u2192 uncertain": 3
+    }
+  },
+  "owner_naming": {
+    "acc": {
+      "match": {
+        "direct": {
+          "frozen": 0.8013669945873336,
+          "names_mapped": 0.8475208407411797
+        },
+        "tracker": {
+          "frozen": 0.6602240896358543,
+          "names_mapped": 0.8301120448179272
+        },
+        "summarize-then-extract": {
+          "frozen": 0.7169312169312169,
+          "names_mapped": 0.7292768959435626
+        }
+      },
+      "match2": {
+        "direct": {
+          "frozen": 0.8883216179553582,
+          "names_mapped": 0.9327660623998026
+        },
+        "tracker": {
+          "frozen": 0.7387678235135863,
+          "names_mapped": 0.8948076405703524
+        },
+        "summarize-then-extract": {
+          "frozen": 0.8474658869395711,
+          "names_mapped": 0.8562378167641326
+        }
+      }
+    },
+    "tests": {
+      "tracker - direct, frozen, match": {
+        "n": 76,
+        "a": 0.6469298245614035,
+        "b": 0.8004385964912281,
+        "diff": -0.1535087719298246,
+        "lo": -0.2996130952380952,
+        "hi": -0.03448275862068967,
+        "p": 0.0054
+      },
+      "tracker - direct, frozen, match2": {
+        "n": 69,
+        "a": 0.719806763285024,
+        "b": 0.8719806763285024,
+        "diff": -0.15217391304347838,
+        "lo": -0.30851183630438955,
+        "hi": -0.01767089499647647,
+        "p": 0.0244
+      },
+      "tracker - direct, names mapped, match": {
+        "n": 76,
+        "a": 0.8399122807017543,
+        "b": 0.8728070175438598,
+        "diff": -0.03289473684210553,
+        "lo": -0.09999999999999998,
+        "hi": 0.012196616451458616,
+        "p": 0.2058
+      },
+      "tracker - direct, names mapped, match2": {
+        "n": 69,
+        "a": 0.9033816425120772,
+        "b": 0.9323671497584543,
+        "diff": -0.02898550724637705,
+        "lo": -0.09950410286231182,
+        "hi": 0.039008477393617,
+        "p": 0.3994
+      },
+      "tracker - summarize-then-extract, frozen, match": {
+        "n": 34,
+        "a": 0.7352941176470588,
+        "b": 0.6470588235294118,
+        "diff": 0.08823529411764697,
+        "lo": -0.12857142857142856,
+        "hi": 0.27976785714285707,
+        "p": 0.399
+      },
+      "tracker - summarize-then-extract, frozen, match2": {
+        "n": 44,
+        "a": 0.7954545454545454,
+        "b": 0.7954545454545454,
+        "diff": 0.0,
+        "lo": -0.19117647058823528,
+        "hi": 0.16666666666666666,
+        "p": 1.0
+      },
+      "tracker - summarize-then-extract, names mapped, match": {
+        "n": 34,
+        "a": 0.9166666666666667,
+        "b": 0.6470588235294118,
+        "diff": 0.26960784313725494,
+        "lo": 0.10526315789473684,
+        "hi": 0.41025641025641024,
+        "p": 0.0056
+      },
+      "tracker - summarize-then-extract, names mapped, match2": {
+        "n": 44,
+        "a": 0.9318181818181818,
+        "b": 0.8068181818181818,
+        "diff": 0.125,
+        "lo": 0.014285714285714285,
+        "hi": 0.25,
+        "p": 0.0398
+      }
+    }
+  },
+  "revision": {
+    "direct": {
+      "gold_links": {
+        "new version missed": 52,
+        "old version missed": 32,
+        "found": 38,
+        "both found, linked to another record": 6,
+        "both found, not linked": 4
+      },
+      "wrong_pred_links": {
+        "an end matches no gold record": 67,
+        "both ends match gold records the gold does not link": 15
+      }
+    },
+    "tracker": {
+      "gold_links": {
+        "old version missed": 22,
+        "found": 36,
+        "new version missed": 49,
+        "both found, not linked": 9,
+        "both found, linked to another record": 16
+      },
+      "wrong_pred_links": {
+        "an end matches no gold record": 81,
+        "both ends match gold records the gold does not link": 16
+      }
+    },
+    "summarize-then-extract": {
+      "gold_links": {
+        "new version missed": 109,
+        "found": 6,
+        "old version missed": 15,
+        "both found, not linked": 2
+      },
+      "wrong_pred_links": {
+        "an end matches no gold record": 42,
+        "both ends match gold records the gold does not link": 6
+      }
+    }
+  },
+  "long_input_docs": {
+    "DEV DenverCityCouncil_06192017_17-0498": {
+      "direct": {
+        "recall": 0.0,
+        "pred": 2.6666666666666665
+      },
+      "tracker": {
+        "recall": 0.0,
+        "pred": 2.0
+      }
+    },
+    "DEV DenverCityCouncil_07082019_19-0296": {
+      "direct": {
+        "recall": 1.0,
+        "pred": 1.0
+      },
+      "tracker": {
+        "recall": 1.0,
+        "pred": 1.0
+      }
+    },
+    "DEV DenverCityCouncil_11302015_15-0868": {
+      "direct": {
+        "recall": 0.8333333333333334,
+        "pred": 5.0
+      },
+      "tracker": {
+        "recall": 0.6666666666666666,
+        "pred": 4.0
+      }
+    },
+    "DEV KingCountyCC_07012019_2019-0245": {
+      "direct": {
+        "recall": 0.7333333333333333,
+        "pred": 27.666666666666668
+      },
+      "tracker": {
+        "recall": 0.7833333333333333,
+        "pred": 25.666666666666668
+      }
+    },
+    "DEV LongBeachCC_05172022_22-0515": {
+      "direct": {
+        "recall": 0.6,
+        "pred": 9.333333333333334
+      },
+      "tracker": {
+        "recall": 0.6666666666666666,
+        "pred": 9.666666666666666
+      }
+    },
+    "DEV ES2010": {
+      "direct": {
+        "recall": 0.7142857142857143,
+        "pred": 47.0
+      },
+      "tracker": {
+        "recall": 0.7074829931972789,
+        "pred": 55.666666666666664
+      }
+    },
+    "TEST AlamedaCC_07072015_2015-1793": {
+      "direct": {
+        "recall": 0.5,
+        "pred": 6.0
+      },
+      "tracker": {
+        "recall": 0.4444444444444444,
+        "pred": 5.666666666666667
+      }
+    },
+    "TEST AlamedaCC_12032019_2019-7447": {
+      "direct": {
+        "recall": 0.5,
+        "pred": 2.3333333333333335
+      },
+      "tracker": {
+        "recall": 0.25,
+        "pred": 1.3333333333333333
+      }
+    },
+    "TEST AlamedaCC_12202016_2016-3633": {
+      "direct": {
+        "recall": 0.4666666666666667,
+        "pred": 5.333333333333333
+      },
+      "tracker": {
+        "recall": 0.4,
+        "pred": 5.333333333333333
+      }
+    },
+    "TEST DenverCityCouncil_03292022_22-0278": {
+      "direct": {
+        "recall": 0.8666666666666667,
+        "pred": 4.666666666666667
+      },
+      "tracker": {
+        "recall": 0.9333333333333333,
+        "pred": 5.666666666666667
+      }
+    },
+    "TEST DenverCityCouncil_04062020_20-0262": {
+      "direct": {
+        "recall": 0.0,
+        "pred": 0.0
+      },
+      "tracker": {
+        "recall": 0.0,
+        "pred": 0.0
+      }
+    },
+    "TEST KingCountyCC_07202022_2022-0197": {
+      "direct": {
+        "recall": 0.6666666666666666,
+        "pred": 9.333333333333334
+      },
+      "tracker": {
+        "recall": 0.6,
+        "pred": 4.333333333333333
+      }
+    },
+    "TEST SeattleCityCouncil_09242018_Res 31841": {
+      "direct": {
+        "recall": 1.0,
+        "pred": 4.333333333333333
+      },
+      "tracker": {
+        "recall": 1.0,
+        "pred": 3.6666666666666665
+      }
+    },
+    "TEST ES2006": {
+      "direct": {
+        "recall": 0.5392156862745098,
+        "pred": 50.333333333333336
+      },
+      "tracker": {
+        "recall": 0.7696078431372549,
+        "pred": 86.0
+      }
+    },
+    "TEST ES2007": {
+      "direct": {
+        "recall": 0.5203252032520326,
+        "pred": 36.666666666666664
+      },
+      "tracker": {
+        "recall": 0.5691056910569106,
+        "pred": 38.0
+      }
+    }
+  },
+  "long_input": {
+    "ES2010a": {
+      "direct": {
+        "recall": 0.7142857142857143,
+        "pred": 5.666666666666667
+      },
+      "tracker": {
+        "recall": 0.7142857142857143,
+        "pred": 6.0
+      }
+    },
+    "ES2010b": {
+      "direct": {
+        "recall": 0.7708333333333334,
+        "pred": 15.666666666666666
+      },
+      "tracker": {
+        "recall": 0.8333333333333334,
+        "pred": 22.666666666666668
+      }
+    },
+    "ES2010c": {
+      "direct": {
+        "recall": 0.5686274509803921,
+        "pred": 11.333333333333334
+      },
+      "tracker": {
+        "recall": 0.6666666666666666,
+        "pred": 18.0
+      }
+    },
+    "ES2010d": {
+      "direct": {
+        "recall": 0.8888888888888888,
+        "pred": 14.333333333333334
+      },
+      "tracker": {
+        "recall": 0.5555555555555556,
+        "pred": 9.0
+      }
+    },
+    "ES2006a": {
+      "direct": {
+        "recall": 0.5151515151515151,
+        "pred": 6.333333333333333
+      },
+      "tracker": {
+        "recall": 0.7575757575757576,
+        "pred": 9.0
+      }
+    },
+    "ES2006b": {
+      "direct": {
+        "recall": 0.6515151515151515,
+        "pred": 21.333333333333332
+      },
+      "tracker": {
+        "recall": 0.803030303030303,
+        "pred": 30.0
+      }
+    },
+    "ES2006c": {
+      "direct": {
+        "recall": 0.5476190476190477,
+        "pred": 10.333333333333334
+      },
+      "tracker": {
+        "recall": 0.7380952380952381,
+        "pred": 22.0
+      }
+    },
+    "ES2006d": {
+      "direct": {
+        "recall": 0.42857142857142855,
+        "pred": 12.333333333333334
+      },
+      "tracker": {
+        "recall": 0.7619047619047619,
+        "pred": 25.0
+      }
+    },
+    "ES2007a": {
+      "direct": {
+        "recall": 0.36666666666666664,
+        "pred": 5.666666666666667
+      },
+      "tracker": {
+        "recall": 0.5333333333333333,
+        "pred": 6.666666666666667
+      }
+    },
+    "ES2007b": {
+      "direct": {
+        "recall": 0.38095238095238093,
+        "pred": 7.0
+      },
+      "tracker": {
+        "recall": 0.5476190476190477,
+        "pred": 10.0
+      }
+    },
+    "ES2007c": {
+      "direct": {
+        "recall": 0.8333333333333334,
+        "pred": 16.0
+      },
+      "tracker": {
+        "recall": 0.625,
+        "pred": 13.333333333333334
+      }
+    },
+    "ES2007d": {
+      "direct": {
+        "recall": 0.6296296296296297,
+        "pred": 8.0
+      },
+      "tracker": {
+        "recall": 0.5925925925925926,
+        "pred": 8.0
+      }
+    }
+  },
+  "examples": {
+    "Missed, although both annotators had it": [
+      "[direct, ES2007d] gold: Project Manager | email cost sheet to team | intention | active | \"Okay, let's just save this so I can e-mail it to you.\"",
+      "[direct, ES2006b] gold: Project Manager | put minutes in shared folder | firm_commitment | active | deadline: as soon as I've written them | \"Um I'll put the minutes in that project documents folder, / So I'll put it I'll put them there as soon as I've written them.\"",
+      "[direct, ES2006a] gold: User Interface | come up with interface concept | intention | revised | \"I need to um come up with uh interface concept\""
+    ],
+    "Missed, and only one annotator had it": [
+      "[direct, ES2006c] gold: Team | include programmable feedback speaker | suggestion | revised | \"our own manufacturing division ha has uh designed a new um uh programmable speech uh mm sorry uh speaker unit / So I mean this is also one of the n dev new developments which we might consider if w...\"",
+      "[direct, ES2007a] gold: Team | design remote for TV and connected devices | intention | revised | \"but the the functions that we're sure that we want are that it can control the T_V_, but also devices connected to the to the T_V_, I mean, be able to operate / D_V_D_ players, things like that.\"",
+      "[direct, ES2007a] gold: Team | look into whether the ideas are feasible | suggestion | proposed | \"what we're doing at the moment is just saying what what we'd like, and then after we after we've found out what we can like, some different ideas, we can then go and do the research to find out if ...\""
+    ],
+    "Extra prediction, no counterpart": [
+      "[tracker, AlamedaCC_12202016_2016-3633] system: unknown | collect the complete picture of the financial situation, including the audited financials | intention | active | deadline: right now | \"What we are trying to do right now is collect the information, the complete picture of the financial situation, and that includes the audited financials.\"",
+      "[tracker, AlamedaCC_12202016_2016-3633] system: staff | return an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register individuals based on their religious beliefs, and a resolution reaffirming the city's commitment to lesbian, gay, bisexual and transgender rights. Religious freedoms and social and economic justice | suggestion | proposed | \"Considered directing staff to return to council with an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register i...\"",
+      "[direct, AlamedaCC_12202016_2016-3633] system: city staff | return to council an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register individuals based on their religious beliefs | suggestion | proposed | \"directing staff to return to council with an analysis declaring Sanctuary City a policy refusing to honor mandates regarding massive restaurant tournaments policy, refusing to register individuals ...\""
+    ],
+    "Extra prediction, contested (an annotator had it, adjudication dropped it)": [
+      "[direct, ES2006b] system: Marketing Expert | watch trends | firm_commitment | revised | \"you're watching trends to see how we go\"<br>first pass: Marketing | watch trends | suggestion | revised | \"and you're watching trends to see how we go\"",
+      "[direct, AlamedaCC_07072015_2015-1793] system: unknown | bring back this matter with the modification so it can be considered | intention | active | deadline: September | \"I would suggest that it come back, but not until September. / Yes. / All right. But with the modification. So that it's something that we can consider.\"<br>first pass: Councilmember Desai | bring back hotel tax referral | firm_commitment | active | deadline: September | \"it's phrased as to draft a policy and that isn't actually what the council member is seeking in his referral. / I would suggest that it come back, but not until September. / All right. But with the...\"",
+      "[tracker, ES2006b] system: Marketing | conduct trend watching in the conceptual design | firm_commitment | revised | \"and you're watching trends\"<br>first pass: Marketing | watch trends | suggestion | revised | \"and you're watching trends to see how we go\""
+    ],
+    "Extra prediction, near miss": [
+      "[direct, KingCountyCC_07202022_2022-0197] system: OPM Director Brendan McCluskey | look at every potential option | intention | active | \"I don't know, Brendan, if you want to add to that / I think that, you know, we want to take a very comprehensive and complete approach to this so that we want to look at every potential option that...\"<br>closest gold: executive | develop operational extreme weather sheltering plan | suggestion | revised | \"requesting that the executive develop an operational plan for sheltering the most vulnerable King County residents in the event of extreme cold heat or wildlife smoke\"",
+      "[tracker, ES2007c] system: Team | decide the buttons | intention | completed | \"then if we use double curved case, then we have to u choose rubber push-buttons, / Yep, but we're going for the simple buttons. / So rubber rubber keys, yeah.\"<br>closest gold: Team | decide user interface concept | intention | completed | \"And so basically I consulted with our manufacturing division. / Uh I also took uh Reissa's marketing findings from the last meeting into consideration / Okay. Well let's um so w what are our defini...\"",
+      "[direct, SeattleCityCouncil_09242018_Res 31841] system: Department of Transportation | work with the community in the transportation plan process | suggestion | proposed | deadline: in the next two years | \"to work with the community in that process in the next two years. / I want to make sure there's opportunity for neighbors and advocates to be providing continuous input on what is going to be in th...\"<br>closest gold: Department of Construction Inspections, Seattle Center, Seattle Department of Transportation | report on arena transportation projects | firm_commitment | active | \"Resolution 318 41 requesting reports from the Seattle Department of Transportation and the Department of Construction Inspections and the Seattle Center identifying transportation projects in the v...\""
+    ],
+    "Force error: intention vs. firm commitment": [
+      "[direct, ES2006d] system: Team | use a simple beeper for the locator | intention | active | \"We're gonna have a beep. / But yeah, it's it's not like sample speaker, but it will just beep, so we still have the locate.\"<br>gold: Team | use a simple beeper for the locator | firm_commitment | active | \"Well the speaker uh the sample speaker is is expensive, but we could just have some some very very easy device that just beeps. / We're gonna have a beep. / But yeah, it's it's not like sample spea...\"",
+      "[direct, ES2006a] system: Interface Designer Maarika | develop interface concept | firm_commitment | revised | \"in the conceptual design stage I need to um come up with uh interface concept\"<br>gold: User Interface | come up with interface concept | intention | revised | \"I need to um come up with uh interface concept\"",
+      "[direct, ES2007c] system: Project Manager | talk to the bosses | intention | active | \"And I will be uh talking to the bosses, basically\"<br>gold: Project Manager | talk to the bosses | firm_commitment | active | \"And I will be uh / talking to the bosses, basically, and uh\""
+    ],
+    "Owner error": [
+      "[tracker, ES2006a] system: Gaurav | identify functions the product has to perform | intention | active | deadline: during the functional role | \"my name is Gaurav / I'm supposed to design all the details of of the product um ho how it works and whatever it'll mm take during the functional role, what are the various functions that have to be...\"<br>gold: Industrial Designer | design product details | intention | revised | \"I'm supposed to design all the details of of the product um ho how it works and whatever it'll mm take during the functional role / you're looking at the working design, / Alright.\"",
+      "[tracker, ES2006a] system: Maarika | design the technical functions of the remote control | firm_commitment | revised | deadline: at first | \"at first I will be responsible for um for yeah, designing the technical functions of the um um of the remote control\"<br>gold: User Interface | design technical functions of the remote | intention | revised | \"I will be responsible for um for yeah, designing the technical functions of the um um of the remote control / you're looking at the technical functions design,\"",
+      "[direct, ES2007c] system: Team | include a lock button instead of a cover | firm_commitment | revised | \"if we wanna have a lock of some sort it would have to be a button. / Yeah, the button that just does that, yeah.\"<br>gold: User Interface | look into lock button instead of a cover | firm_commitment | revised | \"I I guess the fact uh also that we are having a rubber case uh would prevent us from having the cover function that we thought of before. / I mean, 'cause uh s so if we wanna have a lock of some so...\""
+    ],
+    "Status error": [
+      "[tracker, ES2007c] system: Gabriel | come up with the user interface design | firm_commitment | active | deadline: by the next meeting | \"get together by the next meeting / Um Gabriel, you're gonna be working on, you know come up with the the user interface design. / Okay.\"<br>gold: User Interface | work on user interface design | firm_commitment | revised | deadline: by the next meeting | \"Um Gabriel, you're gonna be working on, you know come up with the the user interface design. / Mm, I think we all know what we need to do now.\"",
+      "[tracker, ES2007b] system: Team | investigate the medical background of repetitive strain injury when designing the ergonomics | intention | active | deadline: when designing the ergonomics of | \"that's something we should have a look into then i when desi when designing the ergonomics of / see have a look if um there's any w any medical background we can find out about this.\"<br>gold: Team | look into RSI medical info | suggestion | proposed | \"so that's something we should have a look into then i when desi when designing the ergonomics of / see have a look if um there's any w any medical background we can find out about this.\"",
+      "[tracker, ES2006c] system: Project Manager | include the speaker | conditional_promise | completed | \"Yeah, but it it I think it should be quite cheap because it's from our own company, yeah. / Yeah, okay, so so th this is in as well then, the sample speaker. Yeah.\"<br>gold: Team | include programmable feedback speaker | firm_commitment | revised | \"Yeah, okay, so so th this is in as well then, the sample speaker.\""
+    ],
+    "Revision not linked (both versions found, no link)": [
+      "[direct, ES2006b] gold old: Industrial Designer, Marketing, User Interface | email presentations | firm_commitment | revised | deadline: once you go back | \"would you three mind emailing me your presentations? Once we you don't have to do it now but when once you go back, / Okay, yeah, afterwards, yeah, okay. / Right sure. / Send me your presentations ...\"<br>gold new: Industrial Designer, Marketing, User Interface | put presentations in shared folder | firm_commitment | active | deadline: once you go back | \"Oh, so y you want our um PowerPoint presentations in there, hey? / Yeah, that would be great. / Oh so so we'll just put them i there, / Oh yeah, put them in there. / then you don't have to email them.\"",
+      "[tracker, ES2006b] gold old: User Interface | come up with interface concept | intention | revised | \"I need to um come up with uh interface concept\"<br>gold new: User Interface | come up with interface concept | firm_commitment | revised | \"You'll be looking you'll be looking at the user interface concept, / Uh something conceptual, yeah.\"",
+      "[direct, ES2006b] gold old: Project Manager | take and send meeting minutes | firm_commitment | revised | deadline: after the meeting | \"Um I'll act as secretary for this meeting and just take minutes as we go through, and then I'll send them to you after the meeting.\"<br>gold new: Project Manager | put minutes in shared folder | firm_commitment | active | deadline: as soon as I've written them | \"Um I'll put the minutes in that project documents folder, / So I'll put it I'll put them there as soon as I've written them.\""
+    ]
+  }
+}

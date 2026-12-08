@@ -133,6 +133,31 @@ way it came out)
     pooled). Uncertainty accuracy is reported but flagged as unreliable, since the annotators'
     own κ on it was ≈ 0.
 
+**After TEST: error analysis** (Dec 8; `python -m src.error_analysis` →
+`results/test/errors.md`; offline)
+
+24. **Errors are sorted into the midterm's categories, and the annotators' first passes are
+    used to separate genuine ambiguity from extraction failure.** The midterm promised exactly
+    this split. A missed gold record counts as "agreed" if both annotators had it in their
+    first pass, "one annotator" if only one did. An extra prediction is a duplicate (second
+    record for a gold record already found), contested (an annotator had it, the adjudication
+    dropped it), a near miss (best score 0.4–0.6), or has no counterpart. The 0.4 cut-off for
+    "near miss" is our choice; it only splits the extra predictions into kinds and changes no
+    score. First passes are read only (tag `first-pass`; unchanged since). Examples in the
+    report are drawn at random (seed 0), not picked, so they can be quoted without
+    cherry-picking.
+25. **Owner naming convention: a post-hoc sensitivity check.** The error analysis showed that
+    most of the tracker's owner errors on AMI are participants' names ("Maarika") where the gold
+    uses the role ("User Interface"). The gold convention (`data/gold/README.md`) is the role.
+    The prompts say to use a person's name if one is said and the role if not, which leaves AMI
+    participants who say their names open. Mapping each name to the role of the speaker who
+    introduces themselves with it (6 names, each with its transcript line in the report), and
+    redoing the named-owner test, explains the frozen "direct better on named owner" result.
+    The frozen scoring stays the reported result; the check is labeled post hoc and not
+    counted as a test. Cost: a prompt/gold mismatch we did not catch on DEV, because DEV's AMI
+    series (ES2010) has no introductions. It would affect `match2` (owner weight 0.2) too, but
+    only by raising the tracker's and direct's scores, so it cannot change any verdict.
+
 ## Data and gold
 
 - **24 meetings, 224 gold records.** `DenverCityCouncil_06152020_20-0488` was labeled by both
@@ -342,7 +367,10 @@ decision log #19: claim a difference only if the 95% CI excludes 0 under both ma
   on F1 and on owner, condition, timing, revision and completion accuracy. On the gold records
   both systems matched:
   - tracker vs. direct: **direct is better on named-owner accuracy** (0.80 vs. 0.65; −0.154
-    [−0.300, −0.034] / −0.152 [−0.309, −0.018]); no difference on condition, deadline
+    [−0.300, −0.034] / −0.152 [−0.309, −0.018]). **But this is mostly a naming convention**
+    (error analysis, decision log #25): the tracker writes AMI participants' names where the
+    gold has roles; with names mapped to roles the difference is −0.033 [−0.100, +0.012] /
+    −0.029 [−0.100, +0.039] (post hoc). No difference on condition, deadline
     (direct ahead under `match` only, −0.125 [−0.224, −0.034]), completion, or link F1
     (−0.030 [−0.126, +0.063]).
   - tracker vs. summarize-then-extract: no difference on any field (few shared records, e.g.
@@ -374,6 +402,56 @@ decision log #19: claim a difference only if the 95% CI excludes 0 under both ma
 - **DEV → TEST (RQ4), largest drops:** link F1 (direct −0.30, tracker −0.26), force accuracy
   (−0.17 to −0.22), MeetingBank owner accuracy (−0.21 to −0.38), and direct's recall (−0.16;
   the tracker's only −0.05).
+
+### TEST error analysis → `results/test/errors.md` (decision log #24–#25)
+
+Counts per run, `match` unless marked; the same patterns hold under `match2` (tables in the
+report).
+
+- **Gold vs. first passes:** of the 137 TEST gold records, 68 were in both annotators' first
+  passes, 65 in one, 4 in neither (written in adjudication).
+- **Missed records are mostly the ones the annotators disagreed on.** Miss rate on records both
+  annotators found: direct 0.28, tracker 0.24, summarize 0.69. On records only one annotator
+  found: 0.62 / 0.45 / 0.87. About two thirds of direct's and the tracker's misses (69%, 65%)
+  are records that only one annotator, or neither, had at first. So much of the recall gap is
+  genuine ambiguity, not extraction failure; the "agreed" misses (19 / 16 per run) are the
+  clear extraction failures.
+- **Which records are missed:** suggestions (miss rate 0.64 / 0.53), records owned by the team
+  (0.64 / 0.48) or an unknown owner (0.70 / 0.52); firm commitments the least (0.36 / 0.24).
+  The softer and less attributable a commitment is, the more often it is missed, which is
+  also where annotators disagree.
+- **Extra predictions are almost never invented.** Of direct's 44 and the tracker's 59 extra
+  predictions per run, only 1–2 match nothing at all (score < 0.4). Most are near misses
+  (55–59%: the same moment, described differently enough to fall under the threshold) or
+  duplicates (34–37%: a second record for a commitment already found, i.e. a split or an extra
+  version). 1–3 per run are contested (an annotator had them, adjudication dropped them). The
+  tracker's extras are mostly labeled "intention" (31 of 59). Together with the unsupported
+  rate, the systems' main precision problem is granularity (how a commitment is cut into
+  records), not hallucination.
+- **Owner errors:** for the tracker, 37 of its owner errors (3 runs) are AMI participants'
+  names instead of roles (direct: 10, as "Interface Designer Maarika"). With names mapped to
+  roles, named-owner accuracy is direct 0.85, tracker 0.83, summarize 0.73 (`match`; frozen:
+  0.80 / 0.66 / 0.72). Post hoc (decision log #25). The remaining kinds are small: real
+  owner given as unknown, role given as Team, and the reverse.
+- **Status errors:** direct often says "revised" where the gold says "completed" (14 pairs, 3
+  runs); the tracker and summarize-then-extract often say "active" where the gold says
+  "revised" (21, 29): they miss that a later version replaced the record.
+- **Revision links fail mostly because a version is missed, not because of linking.** Of the
+  44 gold links per run, direct misses one end of 64% and the tracker of 54%. Both ends found
+  but not linked (or linked elsewhere): direct 8%, tracker 19%. Most wrong predicted links
+  (22 / 27 per run) have an end that matches no gold record. So better record recall would
+  help links more than a better linking step.
+- **Long input:** on the longest document (ES2006, 21k words) direct predicts 50 records per
+  run for 68 gold (recall 0.54); the tracker predicts 86 (recall 0.77). On ES2007 (16k words)
+  0.52 vs. 0.57, on DEV's ES2010 (14k words) 0.71 vs. 0.71, and on the short MeetingBank
+  meetings direct is as good or better. Direct's recall does not fall in later meetings of a
+  series (ES2007c is its best meeting), so it is not a position effect; it reads the longest
+  series less thoroughly overall. Three long documents only: a hint, not a test.
+- **Examples** for the paper (random, seed 0, report §8): missed records both annotators had
+  (e.g. "I'll put the minutes in that project documents folder"), intention vs. firm
+  commitment ("And I will be uh talking to the bosses": system intention, gold firm), and a
+  revision both versions of which were found but not linked (emailing presentations → putting
+  them in the shared folder).
 
 ## Network and cost bookkeeping
 

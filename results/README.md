@@ -96,6 +96,12 @@ the midterm's hypothesis-(i) tests on like-for-like records, threshold sensitivi
 TEST for every metric. Every run is re-scored in memory and reproduces its `metrics.json`; at
 the frozen thresholds the comparisons equal `systems.md` exactly.
 
+`errors.md` / `errors.json` (`python -m src.error_analysis`, offline): the error analysis.
+Missed and extra records by category, split by whether the annotators' first passes agreed on
+the record (genuine ambiguity vs. extraction failure); owner, status and revision-link errors;
+a check of the AMI owner naming convention (participants' names vs. roles, post hoc); recall by
+document length; and random examples (seed 0) of each kind of error.
+
 ## `freeze/`
 
 `freeze.json` (machine-readable) and `freeze.md`: model and its settings, each system's prompt
