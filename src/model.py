@@ -15,6 +15,7 @@ with every response. Settings used from the config:
     model_kwargs      any extra request fields
 The API key is read from OPENROUTER_API_KEY (put it in .env).
 """
+import http.client
 import json
 import logging
 import os
@@ -102,10 +103,14 @@ class OpenRouterModel(_Logged):
                 if e.code not in RETRY_STATUS or k == tries - 1:
                     raise RuntimeError(f"OpenRouter HTTP {e.code}: {msg}") from None
                 log.warning("OpenRouter HTTP %s, retrying: %s", e.code, msg[:200])
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError,
+                    http.client.HTTPException, json.JSONDecodeError) as e:
+                # HTTPException covers a connection dropped while the body is read (IncompleteRead,
+                # seen once on Dec 8); a truncated body can also fail to parse. The lost response may
+                # still be billed by OpenRouter but is not in usage.json.
                 if k == tries - 1:
                     raise
-                log.warning("OpenRouter network error, retrying: %s", e)
+                log.warning("OpenRouter network error, retrying: %r", e)
             time.sleep(5 * 2 ** k)
 
     def __call__(self, uid, messages):

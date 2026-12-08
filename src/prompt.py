@@ -10,14 +10,23 @@ annotators share one definition.
                AMI series), so revisions can cross meetings
     direct_v4  v3 after error analysis of the first DEV runs (label unaccepted suggestions and
                group plans; a status change reported later is a new version)
-    direct_v5  final prompt: v4 after a second round (Project Manager assignments are firm
-               commitments; record each decision the team says it will make)
-    tracker_v1 the tracker's prompt: v4's label definitions, output as operations
+    direct_v5  v4 after a second round (Project Manager assignments are firm commitments; record
+               each decision the team says it will make); used for the model comparison
+    direct_v6  v5 + the MeetingBank owner convention, written by rewording the "Team" lines;
+               lost AMI Team plans, not used
+    direct_v7  final prompt: v5 + the same convention as one added bullet (a council
+               "we should..." with no named doer is "unknown", not "Team"); AMI text as in v5
+    tracker_v1 the tracker's first prompt (v6 label definitions, output as operations); one test run
+    tracker_v2 v7 label definitions + wait for a concrete task before creating a suggestion
+    tracker_v3 v2 + agenda talk and loose design ideas are not commitments; revise only when the
+               commitment itself changes
+    tracker_v4 final tracker prompt: v3 + presenting assigned work completes it (AMI); used with
+               1000-word windows
     summary_v1 step 1 of summarize-then-extract; step 2 uses the extraction prompt
 """
 import json
 
-PROMPT_VERSION = "direct_v5"   # default; config `prompt` overrides
+PROMPT_VERSION = "direct_v7"   # default; config `prompt` overrides
 
 EXAMPLE = {
     "commitment_id": "C001",
@@ -265,8 +274,36 @@ says it will make, and add a completed version when the team later makes it.""")
 ]
 SYSTEM_V5 = _apply(SYSTEM_V4, _V5_EDITS)
 
+# v6 = v5 + one owner convention found in the model comparison (results/model_selection/
+# findings.md): the annotators never use "Team" in MeetingBank, because there "we" can mean the
+# council, the city, staff or the public; a council "we should..." with no named doer is "unknown".
+# In AMI "we" is always the project team, so "Team" stays. Confirmed by the team on Dec 8.
+_V6_EDITS = [
+    ("""    - The whole group takes the task on together: "Team".""",
+     """    - The whole project team takes the task on together: "Team". Only in project meetings: in a
+      city council meeting "we" can mean the council, the city, staff or the public, so a
+      "we should..." or "we need to..." with no named doer has owner "unknown", not "Team"."""),
+    ("""Plans the whole group makes are intentions with owner "Team": "we need to decide on the
+battery",""",
+     """In project meetings, plans the whole team makes are intentions with owner "Team": "we need to
+decide on the battery","""),
+]
+SYSTEM_V6 = _apply(SYSTEM_V5, _V6_EDITS)
+
+# v7 = the same convention added without touching any AMI wording. v6 rewrote the two "Team" lines
+# and lost AMI Team plans (ES2010 F1 over 3 runs each: v5 0.83/0.78/0.75, v6 0.67/0.71/0.72; Team
+# first versions found 35 of 51 vs. 23 of 51), so v7 keeps v5's text and adds one bullet.
+_V7_EDITS = [
+    ("""    - The whole group takes the task on together: "Team".""",
+     """    - The whole group takes the task on together: "Team".
+    - In a city council meeting, a "we should..." or "we need to..." with no named doer has owner
+      "unknown", not "Team": there "we" can mean the council, the city, staff or the public."""),
+]
+SYSTEM_V7 = _apply(SYSTEM_V5, _V7_EDITS)
+
 PROMPTS = {"direct_v2": (SYSTEM, EXAMPLE), "direct_v3": (SYSTEM_V3, EXAMPLE_V3),
-           "direct_v4": (SYSTEM_V4, EXAMPLE_V3), "direct_v5": (SYSTEM_V5, EXAMPLE_V3)}
+           "direct_v4": (SYSTEM_V4, EXAMPLE_V3), "direct_v5": (SYSTEM_V5, EXAMPLE_V3),
+           "direct_v6": (SYSTEM_V6, EXAMPLE_V3), "direct_v7": (SYSTEM_V7, EXAMPLE_V3)}
 
 
 # Summarize-then-extract (C9). Step 1 is an ordinary meeting summary, written without knowing
@@ -286,10 +323,10 @@ def build_summary_messages(transcript):
             {"role": "user", "content": SUMMARY_USER.format(transcript=transcript.strip())}]
 
 
-# Structured incremental tracker (C10). Same label definitions as direct_v3; only the parts about
+# Structured incremental tracker (C10). Same label definitions as direct_v7; only the parts about
 # IDs, versions and output change, because the program assigns IDs and versions and the model
 # returns operations instead of records.
-TRACKER_VERSION = "tracker_v1"
+TRACKER_VERSION = "tracker_v4"
 TRACKER_OPS = """At each step you get the current records, a few earlier lines for context, and the NEW
 lines of the transcript. Return a JSON array of operations for what the NEW lines say:
   {"op": "create", "record": {"owner": ..., "action": ..., "object": ..., "commitment_force": ...,
@@ -343,9 +380,68 @@ _TRACKER_EDITS = [
 Return ONLY a JSON array of records. Return [] if there are none.""",
      "Do not guess. Only record commitments supported by the transcript.\n\n" + TRACKER_OPS),
 ]
-TRACKER_SYSTEM = _apply(SYSTEM_V5, _TRACKER_EDITS)
+TRACKER_SYSTEM_V1 = _apply(SYSTEM_V6, _TRACKER_EDITS)   # tracker_v1: one test run (King County)
+
+# tracker_v2: in the v1 test the tracker found 19 of 20 gold records but created 26 extra ones,
+# almost all vague council remarks labeled suggestions ("I think it's important that..."). Reading
+# a small window, it cannot tell whether a remark ever becomes a task, so it is told to wait.
+TRACKER_OPS_V2 = TRACKER_OPS.replace(
+    "- Return [] if the NEW lines create or change no commitment.",
+    """- Most windows hold no new commitment. Create a suggestion only for a specific task someone could
+  carry out (who would do what). Opinions, priorities, goals and thinking aloud ("I think it's
+  important that we reach children early", "we should follow the data", "we could target
+  older students") are not suggestions. If later lines turn the idea into a concrete request or
+  promise, create it then.
+- Return [] if the NEW lines create or change no commitment.""")
+assert TRACKER_OPS_V2 != TRACKER_OPS
+_TRACKER_EDITS_V2 = _TRACKER_EDITS[:-1] + [(_TRACKER_EDITS[-1][0],
+                                            _TRACKER_EDITS[-1][1].replace(TRACKER_OPS, TRACKER_OPS_V2))]
+TRACKER_SYSTEM_V2 = _apply(SYSTEM_V7, _TRACKER_EDITS_V2)
+
+# tracker_v3: in the first full DEV run of v2, AMI gave 139 records for 49 gold (precision 0.30):
+# agenda talk and loose design ideas became Team intentions/suggestions, and plans were revised
+# each time a detail was added (up to version 4).
+TRACKER_OPS_V3 = TRACKER_OPS_V2.replace(
+    "- Return [] if the NEW lines create or change no commitment.",
+    """- In project meetings, talk about the agenda or the steps of the project ("we're going to make a
+  project plan", "we'll do individual work and then meet again") and design ideas tossed around
+  ("we could make the logo yellow") are not commitments. Record a team plan when the team sets
+  itself a specific decision or task ("we need to decide on the battery").
+- Revise a record only when the commitment itself changes: who, what, when, or under what
+  condition. Do not revise it to add detail or because it is mentioned again.
+- Return [] if the NEW lines create or change no commitment.""")
+assert TRACKER_OPS_V3 != TRACKER_OPS_V2
+_TRACKER_EDITS_V3 = _TRACKER_EDITS[:-1] + [(_TRACKER_EDITS[-1][0],
+                                            _TRACKER_EDITS[-1][1].replace(TRACKER_OPS, TRACKER_OPS_V3))]
+# tracker_v4: v3 issued too few complete operations in AMI (7-8 vs. 14 gold completions; links F1
+# 0.19-0.31 vs. 0.60 for the direct baseline). There, completion is mostly implicit: at the next
+# meeting the person presents the work they were given, without saying "I've finished it".
+TRACKER_OPS_V4 = TRACKER_OPS_V3.replace(
+    "- Return [] if the NEW lines create or change no commitment.",
+    """- In project meetings, presenting or reporting on work that was assigned earlier (the Industrial
+  Designer presents the components design; Marketing reports the trend watching) means that task
+  is done: complete its record, with the presentation as evidence. Check the current records
+  for such tasks at the start of each meeting.
+- Return [] if the NEW lines create or change no commitment.""")
+assert TRACKER_OPS_V4 != TRACKER_OPS_V3
+_TRACKER_EDITS_V4 = _TRACKER_EDITS[:-1] + [(_TRACKER_EDITS[-1][0],
+                                            _TRACKER_EDITS[-1][1].replace(TRACKER_OPS, TRACKER_OPS_V4))]
+TRACKER_PROMPTS = {"tracker_v1": TRACKER_SYSTEM_V1, "tracker_v2": TRACKER_SYSTEM_V2,
+                   "tracker_v3": _apply(SYSTEM_V7, _TRACKER_EDITS_V3),
+                   "tracker_v4": _apply(SYSTEM_V7, _TRACKER_EDITS_V4)}
+TRACKER_SYSTEM = TRACKER_PROMPTS[TRACKER_VERSION]
 TRACKER_RETRY = ("Your previous response was not a valid JSON array. Return only the JSON array of "
                  "operations, with no other text.")
+
+
+def prompt_fingerprint(system, version):
+    """Short sha256 of the exact prompt text a system sends (recorded in each run's config.json
+    and in the freeze record, src/freeze.py)."""
+    import hashlib
+    parts = [TRACKER_PROMPTS[version or TRACKER_VERSION]] if system == "tracker" else [json.dumps(PROMPTS[version])]
+    if system == "summarize":
+        parts += [SUMMARY_SYSTEM, SUMMARY_USER, SUMMARY_SOURCE_NOTE]
+    return hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()[:16]
 
 
 def format_document(meetings):

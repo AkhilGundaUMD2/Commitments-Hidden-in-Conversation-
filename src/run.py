@@ -6,8 +6,8 @@
     python -m src.run --preset gpt-4o-mini --prompt direct_v2 --corpus meetingbank
     python -m src.run --preset luna-low --split test  # once, after the freeze
 
-A document is one MeetingBank meeting or one AMI series (src.load.documents). With prompt
-direct_v3 the model reads a whole document at once (meetings under "=== Meeting <ID> ==="
+A document is one MeetingBank meeting or one AMI series (src.load.documents). With prompts
+direct_v3 and later (final: direct_v7) the model reads a whole document at once (meetings under "=== Meeting <ID> ==="
 headers), so it can link revisions across meetings. direct_v2 is the midterm prompt: it reads
 one meeting at a time, as at the midterm.
 
@@ -23,7 +23,6 @@ Writes runs/<name>_<prompt>_<split>_<time>/:
     + the scoring outputs of src.score (metrics.json, per_doc.json, details.json, ...)
 """
 import argparse
-import hashlib
 import json
 import logging
 import re
@@ -36,8 +35,8 @@ from .load import documents, load_gold, load_transcripts
 from .match import grounding_score, norm
 from .model import BudgetExceeded, get_model, openrouter_credit, openrouter_prices
 from .parse import ParseError, parse_records
-from .prompt import (PROMPT_VERSION, PROMPTS, RETRY_MESSAGE, SUMMARY_VERSION, TRACKER_VERSION,
-                     build_messages, build_summary_messages, format_document)
+from .prompt import (PROMPT_VERSION, PROMPTS, RETRY_MESSAGE, SUMMARY_VERSION, TRACKER_PROMPTS, TRACKER_VERSION,
+                     build_messages, build_summary_messages, format_document, prompt_fingerprint)
 from .score import score_run, summary_lines
 from .tracker import run_doc_tracker
 
@@ -139,6 +138,10 @@ def main():
     ap.add_argument("--limit", type=int, help="only the first N documents")
     ap.add_argument("--max-cost", type=float, help="stop once this run has cost more than this (USD)")
     ap.add_argument("--name", help="run name (default: preset or model)")
+    ap.add_argument("--tracker-prompt", choices=sorted(TRACKER_PROMPTS),
+                    help=f"tracker prompt version (default: config, else {TRACKER_VERSION})")
+    ap.add_argument("--window-words", type=int, help="tracker window size in words (default: config, else 400)")
+    ap.add_argument("--context-words", type=int, help="tracker context in words (default: config, else 120)")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
@@ -150,19 +153,17 @@ def main():
     cfg["prompt"] = args.prompt or cfg.get("prompt") or PROMPT_VERSION
     cfg["system"] = args.system
     if args.system != "direct" and cfg["prompt"] == "direct_v2":
-        ap.error("summarize-then-extract and the tracker use the final label definitions (direct_v3)")
+        ap.error("summarize-then-extract and the tracker use the final label definitions, not direct_v2")
     if args.system == "summarize":
         cfg["summary_prompt"] = SUMMARY_VERSION
     if args.system == "tracker":
-        cfg["tracker_prompt"] = TRACKER_VERSION
-        cfg.setdefault("tracker_window_words", 400)
-        cfg.setdefault("tracker_context_words", 120)
+        cfg["tracker_prompt"] = args.tracker_prompt or cfg.get("tracker_prompt") or TRACKER_VERSION
+        cfg["tracker_window_words"] = args.window_words or cfg.get("tracker_window_words") or 400
+        cfg["tracker_context_words"] = args.context_words or cfg.get("tracker_context_words") or 120
     cfg["split"] = args.split
     # Fingerprint of the exact prompt text used, so every number can be tied to a prompt.
-    from . import prompt as P
-    parts = ([P.TRACKER_SYSTEM] if args.system == "tracker" else [json.dumps(PROMPTS[cfg["prompt"]])]) + \
-        ([P.SUMMARY_SYSTEM, P.SUMMARY_USER, P.SUMMARY_SOURCE_NOTE] if args.system == "summarize" else [])
-    cfg["prompt_sha256"] = hashlib.sha256("\n".join(parts).encode("utf-8")).hexdigest()[:16]
+    cfg["prompt_sha256"] = prompt_fingerprint(
+        args.system, cfg["tracker_prompt"] if args.system == "tracker" else cfg["prompt"])
     if args.max_cost is not None:
         cfg["max_cost"] = args.max_cost
     cfg["name"] = args.name or ("mock" if args.mock else args.preset or re.sub(r"[^\w.-]", "_", cfg["model"]))
@@ -183,7 +184,7 @@ def main():
     # is the extraction prompt), the tracker's prompt name already says "tracker".
     system = "summarize_" if args.system == "summarize" else ""
     if args.system == "tracker":
-        cfg["prompt"] = TRACKER_VERSION
+        cfg["prompt"] = cfg["tracker_prompt"]
     out_dir = Path(cfg.get("runs_dir", "runs")) / f"{cfg['name']}_{system}{cfg['prompt']}_{args.split}_{time.strftime('%Y%m%d_%H%M%S')}"
     raw_dir = out_dir / "raw"
     raw_dir.mkdir(parents=True)

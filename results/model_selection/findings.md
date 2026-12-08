@@ -2,7 +2,12 @@
 
 Hand-written on Dec 8 2026 from the numbers in `report.md` (generated) and the run folders it
 lists. All numbers are DEV (6 documents, 9 meetings, 87 gold records); TEST was not touched.
-Model decision (H6): **pending, recommendation below**.
+Model decision (H6): **luna-high, chosen by the team on Dec 8** (recommendation below).
+
+**After the comparison** (`results/dev_final/prompt_choice.md`, `results/paper_notes.md`): the
+`Team`/`unknown` issue below led to the final prompt `direct_v7`. Repeated luna-high runs also
+showed that the single v5 run in this report (F1 0.762) was at the top of its spread: 4 runs
+gave 0.700–0.762, mean 0.732. The other models' single runs have similar noise.
 
 ## Spend
 
@@ -91,7 +96,8 @@ The written rule (`data/gold/README.md`, rule 3) says "if the task is for the wh
 AMI (24 of 49). The models read the written rule and put `Team`. ★ Ask the annotators to
 confirm the convention ("in MeetingBank, a suggestion with no named doer has owner unknown").
 The gold is not changed; if confirmed, the prompt can say it and the paper's guideline
-description should say it.
+description should say it. **Update Dec 8:** the team confirmed it for MeetingBank only (in AMI
+"we" is always the project team, so `Team` stays); the final prompt `direct_v7` says so.
 
 ## Recommendation
 

@@ -3,11 +3,13 @@
 # Set the matching API key as an env var (OPENAI_API_KEY, ANTHROPIC_API_KEY, ...).
 # OpenRouter models are written openrouter/<id> and called directly (src/model.py), which
 # records the billed cost and reasoning tokens of every call; key: OPENROUTER_API_KEY in .env.
-model: openrouter/openai/gpt-4o-mini
-temperature: 0
-max_tokens: 16000
+# Chosen model (H6, Dec 8): gpt-6-luna, reasoning effort high = preset luna-high
+# (results/model_selection/findings.md). No temperature: reasoning models do not accept one.
+model: openrouter/openai/gpt-6-luna
+reasoning_effort: high
+max_tokens: 32000
 model_kwargs: {}
-prompt: direct_v5          # final; direct_v2 = midterm prompt (ablation); v3, v4 = DEV development steps
+prompt: direct_v7          # final; v2 = midterm (ablation); v3-v4, v6 = DEV steps; v5 = model comparison
 seed: 0                    # sent to the API; reasoning models take no temperature, so runs vary a little
 
 # Model settings for the model choice (C1). `python -m src.run --preset <name>` replaces the model
@@ -75,5 +77,10 @@ text_threshold: 80        # 0-100, field match for action/object/condition/deadl
 # before any system output was seen: results/match2_calibration/
 match2_threshold: 0.6
 match2_owner_weight: 0.2
+
+# Tracker (C10), tuned on DEV ES2010 (results/dev_final/tracker_choice.md): 1000-word windows with
+# 200 words of earlier context; prompt src.prompt.TRACKER_VERSION (tracker_v4).
+tracker_window_words: 1000
+tracker_context_words: 200
 
 runs_dir: runs

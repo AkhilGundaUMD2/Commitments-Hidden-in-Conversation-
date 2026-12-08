@@ -5,7 +5,7 @@
 src/           pipeline code (load, prompt, model, parse, match, match2, metrics, run, score,
                tracker)
                plus gold tools (agreement, validate_gold, build_gold) and experiments
-               (calibrate_match2, model_selection)
+               (calibrate_match2, model_selection, compare_runs, freeze, h5)
 data/
   meetingbank/ transcripts.json (pipeline), transcripts_txt/ (annotators), legacy_plain.json
   ami/         same layout plus raw/ QMSum files and series.json
@@ -62,16 +62,28 @@ python -m src.score runs/<run>                    # re-score a run (no API calls
 - `summarize`: a free-form summary per meeting, then the extraction prompt on the summaries only.
   Its evidence quotes the summary, so `match2` is the fair matcher for it.
 - `tracker`: reads the transcript a window of lines at a time (`tracker_window_words`, default
-  400) with the current records; the model proposes operations (create, revise, complete, cancel,
-  mark_uncertain), code validates them (schema, evidence in the new lines, target exists, real
-  change) and stores every version in SQLite (`<run>/tracker/<doc>.sqlite`, with every
-  operation and the reason for each rejection).
+  400, plus `tracker_context_words` of earlier lines) with the current records; the model
+  proposes operations (create, revise, complete, cancel, mark_uncertain), code validates them
+  (schema, evidence in the new lines, target exists, real change) and stores every version in
+  SQLite (`<run>/tracker/<doc>.sqlite`, with every operation and the reason for each
+  rejection). Options: `--tracker-prompt tracker_v3`, `--window-words 1000`, `--context-words 200`
+  (or the same keys in `config.yaml`).
+
+Before TEST: `python -m src.freeze write` records every setting and prompt fingerprint
+(`results/freeze/`); `python -m src.freeze check runs/<run>` confirms a run used them.
+H5 (human check of `match2`): `python -m src.h5 build <spec>`, fill in
+`results/h5/worksheet.csv`, then `python -m src.h5 score`.
 
 A **document** is one MeetingBank meeting or one whole AMI series (4 meetings), read in one go so
-revisions can cross meetings. Prompts (`src/prompt.py`): `direct_v5` (final), `direct_v2`
-(midterm, one meeting at a time), `direct_v3`/`direct_v4` (DEV development steps; see
-`results/model_selection/report.md`). Mock mode with the bundled sample transcript: set
+revisions can cross meetings. Prompts (`src/prompt.py`): `direct_v7` (final; tracker:
+`tracker_v2`), `direct_v5` (used for the model comparison), `direct_v2` (midterm, one meeting
+at a time), `direct_v3`/`v4`/`v6` (DEV development steps; see `results/paper_notes.md`). The
+default model is gpt-6-luna with reasoning effort high (`config.yaml`), so `python -m src.run`
+needs no `--preset`. Mock mode with the bundled sample transcript: set
 `transcripts_path: data/sample_transcripts.json`.
+
+Compare groups of runs (e.g. repeated runs, mean and range):
+`python -m src.compare_runs results/dev_final/prompt_choice.json` (spec format in the script).
 
 ## Outputs (`runs/<name>_<prompt>_<split>_<timestamp>/`)
 - `config.json`: settings, prompt version, OpenRouter prices at run time

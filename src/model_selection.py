@@ -208,8 +208,9 @@ def write_report(runs, cfg):
          "revisions can cross meetings. Predictions are put in the meeting where their evidence is found.",
          "- **Data:** DEV split (`config.yaml`): 5 MeetingBank meetings + AMI series ES2010 = 6 documents, "
          "9 meetings, 87 gold records, 18 gold revision links (17 cross-meeting). TEST was not touched.",
-         f"- **Prompts:** `{FINAL}` = final prompt, developed on DEV (section 0). `direct_v2` = midterm prompt, "
-         "unchanged, reading one meeting at a time. All versions are in `src/prompt.py`; each run's "
+         f"- **Prompts:** `{FINAL}` = the prompt frozen for this comparison, developed on DEV (section 0); the "
+         "final prompt adds one owner convention found here (`results/paper_notes.md`). `direct_v2` = midterm "
+         "prompt, unchanged, reading one meeting at a time. All versions are in `src/prompt.py`; each run's "
          "`config.json` records a fingerprint (`prompt_sha256`) of the exact text.",
          "- **Models:** OpenRouter presets in `config.yaml` (`model_presets`). Reasoning models get no temperature "
          "(they do not accept one); gpt-4o-mini runs at temperature 0. Seed 0 where supported. One run per "

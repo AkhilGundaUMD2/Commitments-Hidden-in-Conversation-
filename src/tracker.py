@@ -3,7 +3,8 @@
 The transcript is read in order, a window of lines at a time; for an AMI series the state
 carries over all four meetings. At each step the model sees the current records (latest version
 of each), a few earlier lines for context and the NEW lines, and proposes operations:
-create, revise, complete, cancel, mark_uncertain (prompt: src.prompt.TRACKER_SYSTEM).
+create, revise, complete, cancel, mark_uncertain (prompt: src.prompt.TRACKER_PROMPTS, chosen by
+config `tracker_prompt`, default TRACKER_VERSION).
 
 The model only proposes. This module decides what is stored (following Heck et al. 2023) and
 rejects, with a logged reason, any operation that:
@@ -28,7 +29,7 @@ import sqlite3
 
 from .match import grounding_score, norm
 from .parse import ParseError, extract_json_array
-from .prompt import TRACKER_RETRY, TRACKER_SYSTEM
+from .prompt import TRACKER_PROMPTS, TRACKER_RETRY, TRACKER_SYSTEM, TRACKER_VERSION
 from .schema import Commitment
 
 log = logging.getLogger(__name__)
@@ -257,11 +258,11 @@ def state_text(cur):
     return "\n".join(out)
 
 
-def window_messages(uid, k, n, cur, ctx, new):
+def window_messages(uid, k, n, cur, ctx, new, system=TRACKER_SYSTEM):
     user = (f"Meeting: {uid} (meeting {k} of {n})\n\nCurrent records:\n{state_text(cur)}\n\n"
             "Earlier lines (context only):\n" + ("\n".join(ctx) or "(start of meeting)") +
             "\n\nNEW lines:\n" + "\n".join(new) + "\n\nReturn the JSON array of operations for the NEW lines.")
-    return [{"role": "system", "content": TRACKER_SYSTEM}, {"role": "user", "content": user}]
+    return [{"role": "system", "content": system}, {"role": "user", "content": user}]
 
 
 def run_doc_tracker(doc, transcripts, tnorm, model, cfg, raw_dir):
@@ -278,7 +279,8 @@ def run_doc_tracker(doc, transcripts, tnorm, model, cfg, raw_dir):
         for ctx, new in windows(transcripts[uid], size, context):
             w_id += 1
             cur = store.latest()
-            messages = window_messages(uid, k, len(doc["uids"]), cur, ctx, new)
+            messages = window_messages(uid, k, len(doc["uids"]), cur, ctx, new,
+                                       TRACKER_PROMPTS[cfg.get("tracker_prompt", TRACKER_VERSION)])
             text = model(f"{doc['name']}#w{w_id}", messages)
             try:
                 ops = extract_json_array(text)
