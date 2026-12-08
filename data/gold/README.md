@@ -45,6 +45,9 @@ with this.
    - No name? Use the role, like `city staff` or `city manager`. In AMI just use the role
      (`Project Manager`).
    - If the task is for the whole group, put `Team`, even if nobody actually says "we".
+      - Except in MeetingBank: there "we" can mean the council, the city, staff or the public,
+       so a "we should..." or "we need to..." with no named doer gets `unknown`, not `Team`.
+       In AMI "we" is always the project team, so `Team` stays.
    - If it's 2 or 3 specific roles, list them alphabetically, like
      `Industrial Designer, Marketing, User Interface`.
    - A department or group with a name ("the committee", "Public Works") goes in as said,
