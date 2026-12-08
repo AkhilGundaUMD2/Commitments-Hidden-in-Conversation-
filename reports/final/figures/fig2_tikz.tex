@@ -1,0 +1,62 @@
+% Figure 2: the three systems (src/run.py, src/tracker.py). Same model, same label
+% definitions, same output schema; they differ in how they read the meetings.
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\footnotesize,
+    every node/.append style={execute at begin node={\hyphenpenalty=10000}},
+    >={Stealth[length=2mm]},
+    box/.style={draw=black!70, rounded corners=2pt, align=center, inner sep=4pt, minimum height=9mm},
+    llm/.style={box, fill=blue!9},
+    code/.style={box, fill=green!9},
+    data/.style={box, fill=black!4},
+    store/.style={box, fill=orange!12},
+    lane/.style={font=\small\bfseries, anchor=west},
+    arr/.style={->, thick, black!75},
+    note/.style={font=\scriptsize, text=black!65, align=center},
+  ]
+  % input
+  \node[data, text width=2.2cm, minimum height=4.6cm] (in) at (1.25, -2.35)
+    {\textbf{Transcript}\\[3pt] one council meeting, or a whole AMI series (4 meetings, up to 21k words)};
+
+  % lane titles
+  \node[lane] at (2.9, 0.75) {(a) direct};
+  \node[lane] at (2.9, -0.85) {(b) summarize-then-extract};
+  \node[lane] at (2.9, -2.75) {(c) tracker};
+
+  % (a) direct
+  \node[llm, text width=8.9cm] (a1) at (8.35, 0.05)
+    {\textbf{LLM}, one call: read the whole document, return all records with revision links};
+
+  % (b) summarize-then-extract
+  \node[llm, text width=2.5cm] (b1) at (4.15, -1.7) {\textbf{LLM}: summarize\\ each meeting};
+  \node[data, text width=2.7cm] (b2) at (7.35, -1.7) {summaries\\ (about 120--260 words each)};
+  \node[llm, text width=3.0cm] (b3) at (11.15, -1.7) {\textbf{LLM}: same extraction\\ prompt, on summaries only};
+  \draw[arr] (b1) -- (b2);
+  \draw[arr] (b2) -- (b3);
+
+  % (c) tracker
+  \node[data, text width=2.5cm] (c1) at (4.15, -3.75) {next window:\\ 1000 new words\\ + 200 of context};
+  \node[llm, text width=2.7cm] (c2) at (7.35, -3.75) {\textbf{LLM} proposes operations: create, revise, complete, cancel, mark uncertain};
+  \node[code, text width=3.0cm] (c3) at (11.15, -3.75) {\textbf{Code} validates: schema; evidence in transcript and new lines; target exists, not cancelled; real change};
+  \node[store, text width=2.3cm] (c4) at (14.8, -3.75) {\textbf{SQLite} store: each change a new version, never overwritten};
+  \node[note, text width=3.6cm] (c5) at (11.15, -5.12) {rejected: logged with the reason\\ (10 of 460 in 3 TEST runs)};
+  \draw[arr] (c1) -- (c2);
+  \draw[arr] (c2) -- (c3);
+  \draw[arr] (c3) -- node[above=1pt, note] {accept} (c4);
+  \draw[arr, black!50] (c3) -- (c5);
+  \draw[arr, dashed, orange!60!black] (c4.south) |- ++(0,-1.35) -| node[pos=0.25, below, note, text=orange!50!black] {current records (latest version of each)} (c2.south);
+
+  % from input to the three lanes
+  \draw[arr] (in.east |- a1) -- (a1);
+  \draw[arr] (in.east |- b1) -- (b1);
+  \draw[arr] (in.east |- c1) -- (c1);
+
+  % output
+  \node[data, text width=2.6cm, minimum height=4.6cm] (out) at (18.4, -2.35)
+    {\textbf{Versioned,\\ evidence-linked\\ records}\\[3pt] owner, action, object, force, condition, deadline, status, evidence quotes, \texttt{revision\_of}};
+  \draw[arr] (a1.east) -- (out.west |- a1);
+  \draw[arr] (b3.east) -- (out.west |- b3);
+  \draw[arr] (c4.east) -- (out.west |- c4);
+  \node[note, text width=3.2cm] at (14.85, -0.8) {(a), (b): parse JSON (one retry), check schema, place each record in the meeting its evidence is from};
+\end{tikzpicture}%
+}

@@ -177,6 +177,54 @@ way it came out)
     is the same on every run. Not covered by a test: real model calls (by design: they cost
     money and are not repeatable; the `--live` demo option runs one, not run here).
 
+**Writing the report** (Dec 8)
+
+27. **Report figures come from files, not retyped numbers.** The data plots (Figs. 3–5 and the
+    force confusion matrix) are drawn by `reports/final/figures/make_figures.py` from
+    `results/test/`; the script stops if the result files disagree with each other. Figs. 1–2
+    are TikZ (`figures/fig1_tikz.tex`, `fig2_tikz.tex`); Fig. 1's example (ES2006, C003) was
+    checked against the gold and the first TEST run of each system, and shows an honest oddity:
+    the evidence matcher pairs a *different* summarize-then-extract record with gold v1, and pairs
+    that system's (real) completion of the commitment with another gold record, so its predicted
+    link is not credited. PaperBanana (an image model) was tried for Figs. 1–2 for a side-by-side
+    comparison with TikZ: $1.97 of OpenRouter credit (key usage 2.404 → 4.379; about $0.62
+    left), 15 candidates, best two kept locally in the git-ignored `planning/paperbanana_candidates/` (not in the repo). Its
+    Fig. 1 shows a quote that is not in the transcript ("the Project Manager assigns roles") and
+    a simplified summarize-then-extract row; its Fig. 2 looks better than the TikZ one but writes
+    "Meeting a, b, c, etc." (a document is one council meeting or a 4-meeting series),
+    "Mark_Uncertain", and confusing revision_of arrows at the store. The paper uses TikZ for
+    both (every label checkable and editable) unless the authors choose otherwise; if a
+    PaperBanana image is used, the AI Use Statement must say so.
+28. **Bibliography rebuilt and checked entry by entry** (`reports/final/references.bib`, 35 entries;
+    notes in `reports/final/related_work_notes.md`): each against the paper's own record (ACL
+    Anthology, Crossref/DOI, arXiv, PubMed). Two choices: AMI cited as 2005 (the workshop year,
+    as QMSum and MeetingBank cite it; Springer printed the volume in 2006), and Lin et al. 2018
+    with all six authors, as the paper's own correction footnote asks. One related-work claim was
+    corrected while drafting: Heck et al. 2023 evaluate ChatGPT as a zero-shot tracker; they do
+    not propose the "model proposes, code stores" design, so the paper no longer credits them for it.
+29. **Per-system TEST F1 intervals in these notes were stale** (they predated the sorted-meeting
+    fix in `src/test_analysis.py`) and were corrected to `results/test/analysis.md`, which never
+    changed. Found by the figure script's cross-checks. Differences were 0.001–0.003 at the
+    interval ends; no verdict depends on them.
+30. **The draft was checked by two independent reviews** (a number trace of ~370 numbers against
+    `results/`, and a rubric/overclaiming review) and revised. Main changes: the template's
+    `[preprint]` option instead of `[accepted]` (which prints "Proceedings of ICML 2027", false
+    for a course report); the frozen named-owner result (direct better under both matchers) is
+    reported before the post-hoc name mapping, and the mapping's other effect (tracker better than
+    summarize-then-extract) is reported too; "does not beat" became "we detect no difference";
+    post-hoc analyses are labeled where they appear; unequal tuning and the adjudication rules in
+    the prompts (written with TEST meetings in view) are stated as limitations; calls, tokens and
+    total cost ($2.37 logged) are reported; reused software is listed; the midterm requirements
+    are tabulated (Appendix C). Corrections: API errors are *tried* up to 5 times (4 retries;
+    README fixed too); summaries are about 120–260 words (116–262 measured), not 120–250; the
+    earlier tracker issued 7–13 completions on ES2010, not "half"; in ES2006 direct's lowest
+    recall is the last meeting, so a position effect is not ruled out there.
+    The authors kept TikZ for both diagrams, and did not clear the two dropped items (synthetic
+    revision set, tracker ablation) with the instructor; the paper states them with the reasons.
+    Fig. 5(b)–(c) were recoloured from grays to the palette's slots 4–8 (validated for
+    colour-blind separation), so the kinds of outcome are easy to tell apart and never share a
+    hue with a system.
+
 ## Data and gold
 
 - **24 meetings, 224 gold records.** `DenverCityCouncil_06152020_20-0488` was labeled by both
@@ -190,8 +238,8 @@ way it came out)
 - **Adjudication process** (confirmed by the annotators, Dec 8): the first passes differed
   because the rules did not cover enough cases. After comparing their labels, the annotators
   wrote rules for the cases they had not thought of, agreed on the rules together, then revised
-  their labels to match. The time it took was not recorded (the plan estimated 3–5 hours
-  together); don't state a number.
+  their labels to match. The time it took was not measured: the paper gives the plan's
+  estimate, about 3–5 hours together, and calls it an estimate (decided Dec 8).
   → `data/gold/README.md`, `results/gold/report.md`.
 - **MeetingBank owner convention** (decided Dec 8; confirmed by the annotators, reason included): in MeetingBank, "we should..." or "we need
   to..." with no named doer gets owner `unknown`, because "we" can mean the council, the city,
@@ -395,9 +443,10 @@ decision log #19: claim a difference only if the 95% CI excludes 0 under both ma
 
 ### TEST secondary analyses → `results/test/analysis.md` (decision log #20–#23)
 
-- **Each system's F1, 95% CI (runs pooled):** direct 0.586 [0.534, 0.634] / `match2` 0.534
-  [0.466, 0.589]; tracker 0.634 [0.569, 0.686] / 0.553 [0.451, 0.619]; summarize 0.261
-  [0.181, 0.343] / 0.348 [0.277, 0.415].
+- **Each system's F1, 95% CI (runs pooled):** direct 0.586 [0.536, 0.634] / `match2` 0.534
+  [0.467, 0.588]; tracker 0.634 [0.568, 0.686] / 0.553 [0.453, 0.618]; summarize 0.261
+  [0.179, 0.342] / 0.348 [0.276, 0.412]. (Corrected Dec 8 to `analysis.md`; the earlier values
+  here predated the sorted-meeting fix in `src/test_analysis.py`.)
 - **Midterm hypothesis (i) is not supported.** It said the tracker would beat both baselines
   on F1 and on owner, condition, timing, revision and completion accuracy. On the gold records
   both systems matched:

@@ -10,13 +10,13 @@ src/           pipeline code (load, prompt, model, parse, match, match2, metrics
 data/
   meetingbank/ transcripts.json (pipeline), transcripts_txt/ (annotators), legacy_plain.json
   ami/         same layout plus raw/ QMSum files and series.json
-  gold/        gold.json (scored), annotations/annotator_{a,b}/, adjudicated/; see data/gold/README.md
+  gold/        gold.json (scored), annotations/annotator_{a,b}/, adjudicated/,
+               Annotation_Guide.pdf (label definitions; the rules in data/gold/README.md override it)
 runs/          one folder per run (metrics, details, raw model output)
 tests/         automated tests (python -m pytest)
 demo/          repeatable demo (python demo/demo.py)
 results/       numbers for the final report, one folder per analysis; see results/README.md
-annotation/    annotation guide
-reports/       proposal/, midterm/, final/ (ICML), shared references.bib
+reports/       proposal/, midterm/, final/ (ICML); each report has its own references.bib
 config.yaml    model, data and threshold settings
 ```
 
@@ -26,7 +26,8 @@ py -3.11 -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
-Put the API key in `.env` (git-ignored), e.g. `OPENAI_API_KEY=...`.
+Put the API key in `.env` (git-ignored): `OPENROUTER_API_KEY=...`. Only new model runs (and
+`demo.py --live`) need it; the tests, the offline demo and re-scoring the saved runs do not.
 
 ## Data
 MeetingBank transcripts come from `lytang/MeetingBank-transcript` on Hugging Face. It has
@@ -95,8 +96,8 @@ No API key or network: the model and the HTTP calls are replaced by fakes. What 
   operations, missing or ungrounded evidence, evidence outside the new lines, unknown or cancelled
   targets, changes that change nothing, and a model setting "revised" itself. Every version is
   kept (`<run>/tracker/<doc>.sqlite`), never overwritten.
-- **API errors:** rate limits, server errors, timeouts and dropped connections are retried up to 5
-  times (waits of 5, 10, 20, 40 s); other errors stop with the provider's message. A missing key
+- **API errors:** rate limits, server errors, timeouts and dropped connections are tried up to 5
+  times in all (waits of 5, 10, 20, 40 s between tries); other errors stop with the provider's message. A missing key
   fails at start-up.
 - **Output cut off** at `max_tokens`: logged as a warning; `usage.json` keeps each call's finish
   reason.

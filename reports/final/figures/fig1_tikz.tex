@@ -1,0 +1,79 @@
+% Figure 1: one gold commitment (ES2006, C003) through an AMI series, and what each system's
+% first TEST run produced under the evidence matcher (match). Content checked against
+% data/gold/gold.json and runs/luna-high-r1_*_test_* (predictions.json, re-scored).
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\footnotesize,
+    every node/.append style={execute at begin node={\hyphenpenalty=10000}},
+    >={Stealth[length=2.2mm]},
+    hdr/.style={font=\small\bfseries, anchor=south},
+    gold/.style={draw=black!70, fill=yellow!14, rounded corners=2pt, align=left,
+                 inner sep=4pt, anchor=north},
+    lab/.style={font=\small\bfseries, anchor=east, align=right},
+    sysbox/.style={rounded corners=2pt, align=left, inner sep=3pt, anchor=center,
+                   minimum height=6.5mm, text width=3.9cm},
+    hit/.style={sysbox, draw=green!45!black, fill=green!8},
+    miss/.style={sysbox, draw=red!55!black, dashed, fill=red!4, text=red!45!black},
+    loose/.style={sysbox, draw=orange!70!black, fill=orange!8},
+    rev/.style={->, thick, black!75},
+    link/.style={->, thick, green!45!black},
+  ]
+  % column centers: meetings a, b, c, d
+  \def\xa{4.35} \def\xb{7.55} \def\xc{10.85} \def\xd{15.6}
+
+  % meeting headers and column guides
+  \foreach \x/\m/\n in {\xa/ES2006a/meeting 1, \xb/ES2006b/meeting 2, \xc/ES2006c/meeting 3, \xd/ES2006d/meeting 4} {
+    \node[hdr] at (\x, 0.05) {\m\ {\mdseries\footnotesize(\n)}};
+  }
+  \foreach \x in {6.55, 8.6, 13.2} {
+    \draw[black!20, dashed] (\x, 0.4) -- (\x, -7.0);  % column guides
+  }
+
+  % gold row
+  \node[lab] at (2.0, -1.2) {Gold\\[-1pt]{\mdseries\footnotesize(adjudicated)}};
+  \node[gold, text width=3.75cm] (g1) at (\xa, -0.25) {%
+    \textbf{v1}\quad Marketing: evaluate product in detailed design\\
+    \textit{intention}\\[2pt]
+    {\itshape ``\ldots{} product evad-valuation in the detailed design''}};
+  \node[gold, text width=1.35cm, draw=black!25, fill=white, text=black!45, align=center] at (\xb, -0.7)
+    {not\\mentioned};
+  \node[gold, text width=3.9cm] (g2) at (\xc, -0.25) {%
+    \textbf{v2}\quad \textit{firm commitment}\\
+    deadline: ``before our next meeting''\\[2pt]
+    {\itshape ``the Marketing Expert is going to work on product evaluation.''}};
+  \node[gold, text width=3.75cm] (g3) at (\xd, -0.25) {%
+    \textbf{v3}\quad \textit{completed}\\[2pt]
+    {\itshape ``Basically, what I did was I went through all the like user requirements \ldots{} and like made a list of them.''}};
+
+  % revision links (a new version points to the version it revises)
+  \draw[rev] ([xshift=6mm]g2.south west) to[out=-120, in=-60] node[below, font=\scriptsize] {revision of} ([xshift=-6mm]g1.south east);
+  \draw[rev] ([xshift=6mm]g3.south west) to[out=-120, in=-60] node[below, font=\scriptsize] {revision of} ([xshift=-6mm]g2.south east);
+
+  % system rows (run 1 of each system, match)
+  \def\yd{-3.95} \def\yt{-5.1} \def\ys{-6.25}
+  \node[lab] at (2.0, \yd) {direct};
+  \node[lab] at (2.0, \yt) {tracker};
+  \node[lab] at (2.0, \ys) {summarize-\\[-1pt]then-extract};
+
+  % direct
+  \node[miss]  (d1) at (\xa, \yd) {$\times$ missed};
+  \node[hit]   (d2) at (\xc, \yd) {\checkmark\ firm commitment,\\ deadline ``in the meantime''};
+  \node[hit]   (d3) at (\xd, \yd) {\checkmark\ completed};
+  \draw[link] (d3.west) -- node[above, font=\scriptsize] {link \checkmark} (d2.east);
+
+  % tracker
+  \node[hit]   (t1) at (\xa, \yt) {\checkmark\ intention};
+  \node[hit]   (t2) at (\xc, \yt) {\checkmark\ firm commitment,\\ deadline ``In the meantime''};
+  \node[miss]  (t3) at (\xd, \yt) {$\times$ missed (v2 left \emph{active})};
+  \draw[link] (t2.west) -- node[above, font=\scriptsize] {link \checkmark} (t1.east);
+
+  % summarize-then-extract
+  \node[loose] (s1) at (\xa, \ys) {$\sim$ paired with a different record: team ``progress through design stages''};
+  \node[hit]   (s2) at (\xc, \ys) {\checkmark\ firm commitment};
+  \node[loose] (s3) at (\xd, \ys) {$\sim$ completion predicted, but paired with another gold record, so its link is not credited};
+
+  % legend
+  \node[anchor=west, font=\scriptsize, text=black!65] at (0.0, -7.3)
+    {First TEST run of each system, paired with the gold by the evidence matcher; \checkmark: the gold version was found, with the label shown. Green arrow: the predicted revision link matches the gold link.};
+\end{tikzpicture}%
+}
