@@ -20,11 +20,17 @@ COLS = [  # (header, function of (metrics, usage)) -> number
     ("P", lambda m: m["match"]["precision"]),
     ("R", lambda m: m["match"]["recall"]),
     ("F1", lambda m: m["match"]["f1"]),
+    ("P match2", lambda m: m["match2"]["precision"]),
+    ("R match2", lambda m: m["match2"]["recall"]),
     ("F1 match2", lambda m: m["match2"]["f1"]),
     ("F1 MB", lambda m: m["match"]["by_corpus"].get("meetingbank", {}).get("f1")),
     ("F1 AMI", lambda m: m["match"]["by_corpus"].get("ami", {}).get("f1")),
+    ("F1 MB match2", lambda m: m["match2"]["by_corpus"].get("meetingbank", {}).get("f1")),
+    ("F1 AMI match2", lambda m: m["match2"]["by_corpus"].get("ami", {}).get("f1")),
     ("Link F1", lambda m: m["match"]["revisions"]["f1"]),
+    ("Cross-meeting link R", lambda m: m["match"]["revisions"]["cross_meeting_recall"]),
     ("Owner acc", lambda m: m["match"]["fields"]["owner_relaxed_acc"]),
+    ("Named owner acc", lambda m: m["match"]["fields"]["named_owner_acc"]),
     ("Owner acc MB", lambda m: m["match"]["by_corpus"].get("meetingbank", {}).get("fields", {}).get("owner_relaxed_acc")),
     ("Force acc", lambda m: m["match"]["fields"]["force_acc"]),
     ("Status acc", lambda m: m["match"]["fields"]["status_acc"]),
@@ -42,7 +48,7 @@ def fmt(h, v):
         return f"{v:.0f}"
     if h == "Cost $":
         return f"{v:.3f}"
-    return f"{v:.3f}" if h in ("P", "R", "F1", "F1 match2", "F1 MB", "F1 AMI") else f"{v:.2f}"
+    return f"{v:.3f}" if h.startswith(("P", "R", "F1")) else f"{v:.2f}"
 
 
 def row_values(run):
@@ -119,9 +125,11 @@ def main():
                 else:
                     cells.append(f"**{fmt(h, statistics.mean(xs))}** ({fmt(h, min(xs))}–{fmt(h, max(xs))})")
             lines.append("| " + " | ".join([f"**{label}**", f"mean of {len(runs)}"] + cells) + " |")
-    lines += ["", "P / R / F1 use `match` (evidence + action/object); `F1 match2` uses owner + action + object. "
-              "Owner acc ignores case, punctuation and titles. Unsupported = predictions whose evidence is not "
-              "found in the document."]
+    lines += ["", "P / R / F1 use `match` (evidence + action/object); columns marked match2 use owner + action + "
+              "object. Link and field columns use `match` pairs. Cross-meeting link R = share of gold revision "
+              "links that cross meetings which the run recovers. Owner acc ignores case, punctuation and titles; "
+              "named owner acc counts only pairs whose gold owner is a named person, role or body (not "
+              "`unknown` or `Team`). Unsupported = predictions whose evidence is not found in the document."]
     if spec.get("paired"):
         lines += ["", "## Paired bootstrap over meetings (A − B)", "",
                   "| A | B | Matcher | F1 A | F1 B | A − B | 95% CI | p (two-sided) | Meetings |",

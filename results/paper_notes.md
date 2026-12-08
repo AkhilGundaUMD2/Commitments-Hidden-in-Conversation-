@@ -72,7 +72,9 @@ are in the sections below.
     freeze nothing changes: a TEST result that looks wrong is reported, not re-run, and a bug
     fixed after the freeze is reported as a fix. Each run records its git commit; for TEST
     runs the check confirms that `src/`, `config.yaml` and the gold were the frozen ones (added
-    in the pre-TEST check, Dec 8).
+    in the pre-TEST check, Dec 8). Before TEST, a mock dry run (no API calls; the mock echoes
+    the gold, so it shows nothing about the systems) put all three systems, the scoring, the
+    comparison table and the freeze check through all 15 TEST meetings without errors.
 17. **TEST: 3 runs of each system** (Dec 8, ~$0.50): mean and range, paired bootstrap over the
     15 TEST meetings, both matchers.
 18. **Output cap raised from 32,000 to 100,000 tokens before TEST** (Dec 8; freeze rewritten).
@@ -81,14 +83,20 @@ are in the sections below.
     saved only by the parse retry. ES2006 is 1.5× ES2010 (25.2k words, 68 gold records), so a
     cut-off answer there could lose half of the TEST gold. The cap only cuts output off, and the
     final DEV runs never reached it, so their results stand. The provider's maximum is 128,000.
-19. **TEST analysis plan, fixed before TEST** (Dec 8):
+19. **TEST analysis plan, fixed before TEST** (Dec 8; decision rule confirmed by the team):
     - Per system, mean (min–max) over 3 runs: P/R/F1 under both matchers, overall and per
-      corpus; revision-link F1; named-owner and status accuracy; cost.
+      corpus; revision-link F1 and cross-meeting link recall; named-owner and status accuracy;
+      cost. All are columns of `src/compare_runs.py` (the `match2` P/R, per-corpus `match2`,
+      cross-meeting and named-owner columns were added in the second pre-TEST check, before
+      any TEST run; the DEV tables were regenerated and none of their numbers changed).
     - All three pairs compared with the paired bootstrap over the 15 TEST meetings (10,000
       resamples, seed 0, runs pooled per meeting), under both matchers.
-    - A difference is claimed only if its 95% CI excludes 0 under **both** matchers; otherwise
-      we say no difference was detected. Three comparisons, no correction for multiple
-      comparisons (say so).
+    - **Decision rule (confirmed): a difference is claimed only if its 95% CI excludes 0 under
+      both matchers;** otherwise we say no difference was detected. Three comparisons, no
+      correction for multiple comparisons (say so).
+    - Revision links (44 gold links in TEST, 31 across meetings) are compared descriptively
+      only (mean and range over runs). No significance test is planned for them, so the paper
+      claims no difference in links, only describes them.
     - *Caveats to state:* TEST gold is 80% AMI (109 of 137 records; DEV: 56%), so overall
       numbers mostly reflect AMI; MeetingBank TEST is small (28 records in 7 meetings, one with
       a single record) and noisy. AMI meetings in a series are one document and not
