@@ -1,0 +1,564 @@
+{
+  "provenance": {
+    "git_head": "69970b1",
+    "uncommitted": false,
+    "records": 224,
+    "gold_path": "data/gold/gold.json",
+    "gold_sha256": "b9e9a618232570f266c0f4933968237b042c8083ef5eacf8dbff85a031e755f9",
+    "midterm_sha256": "772d535251e6ba4352c9c54048493d1489821a1b9920d60723cf014b05251daf",
+    "excluded": [
+      "DenverCityCouncil_06152020_20-0488"
+    ],
+    "splits": {
+      "dev": [
+        "DenverCityCouncil_06192017_17-0498",
+        "DenverCityCouncil_07082019_19-0296",
+        "DenverCityCouncil_11302015_15-0868",
+        "KingCountyCC_07012019_2019-0245",
+        "LongBeachCC_05172022_22-0515",
+        "ES2010"
+      ],
+      "test": [
+        "AlamedaCC_07072015_2015-1793",
+        "AlamedaCC_12032019_2019-7447",
+        "AlamedaCC_12202016_2016-3633",
+        "DenverCityCouncil_03292022_22-0278",
+        "DenverCityCouncil_04062020_20-0262",
+        "KingCountyCC_07202022_2022-0197",
+        "SeattleCityCouncil_09242018_Res 31841",
+        "ES2006",
+        "ES2007"
+      ]
+    }
+  },
+  "dataset": {
+    "DEV MeetingBank": {
+      "files": 5,
+      "meetings": 5,
+      "words": 11408,
+      "records": 38,
+      "commitments": 38,
+      "records_per_1k_words": 3.33,
+      "meetings_without_records": [],
+      "revisions": 0,
+      "cross_meeting_revisions": 0,
+      "commitments_with_revisions": 0,
+      "longest_chain": 1,
+      "force": {
+        "suggestion": 23,
+        "intention": 6,
+        "conditional_promise": 1,
+        "firm_commitment": 8
+      },
+      "status": {
+        "proposed": 23,
+        "active": 13,
+        "revised": 0,
+        "completed": 2,
+        "cancelled": 0,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 12,
+        "unknown": 26
+      },
+      "uncertainty_true": 7,
+      "deadline_set": 8,
+      "condition_set": 2,
+      "evidence_spans_per_record": 1.29
+    },
+    "DEV AMI": {
+      "files": 1,
+      "meetings": 4,
+      "words": 14390,
+      "records": 49,
+      "commitments": 31,
+      "records_per_1k_words": 3.41,
+      "meetings_without_records": [],
+      "revisions": 18,
+      "cross_meeting_revisions": 17,
+      "commitments_with_revisions": 15,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 2,
+        "intention": 21,
+        "conditional_promise": 0,
+        "firm_commitment": 26
+      },
+      "status": {
+        "proposed": 2,
+        "active": 8,
+        "revised": 18,
+        "completed": 20,
+        "cancelled": 1,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "team": 24,
+        "ami_role": 23,
+        "person_or_role": 2
+      },
+      "uncertainty_true": 0,
+      "deadline_set": 1,
+      "condition_set": 1,
+      "evidence_spans_per_record": 2.18
+    },
+    "TEST MeetingBank": {
+      "files": 7,
+      "meetings": 7,
+      "words": 9700,
+      "records": 28,
+      "commitments": 23,
+      "records_per_1k_words": 2.89,
+      "meetings_without_records": [],
+      "revisions": 5,
+      "cross_meeting_revisions": 0,
+      "commitments_with_revisions": 3,
+      "longest_chain": 3,
+      "force": {
+        "suggestion": 16,
+        "intention": 1,
+        "conditional_promise": 2,
+        "firm_commitment": 9
+      },
+      "status": {
+        "proposed": 9,
+        "active": 11,
+        "revised": 5,
+        "completed": 3,
+        "cancelled": 0,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 20,
+        "unknown": 8
+      },
+      "uncertainty_true": 8,
+      "deadline_set": 8,
+      "condition_set": 3,
+      "evidence_spans_per_record": 1.5
+    },
+    "TEST AMI": {
+      "files": 2,
+      "meetings": 8,
+      "words": 37303,
+      "records": 109,
+      "commitments": 70,
+      "records_per_1k_words": 2.92,
+      "meetings_without_records": [],
+      "revisions": 39,
+      "cross_meeting_revisions": 31,
+      "commitments_with_revisions": 29,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 13,
+        "intention": 33,
+        "conditional_promise": 5,
+        "firm_commitment": 58
+      },
+      "status": {
+        "proposed": 8,
+        "active": 25,
+        "revised": 39,
+        "completed": 36,
+        "cancelled": 1,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "ami_role": 64,
+        "team": 33,
+        "person_or_role": 9,
+        "unknown": 3
+      },
+      "uncertainty_true": 1,
+      "deadline_set": 25,
+      "condition_set": 6,
+      "evidence_spans_per_record": 2.61
+    },
+    "DEV total": {
+      "files": 6,
+      "meetings": 9,
+      "words": 25798,
+      "records": 87,
+      "commitments": 69,
+      "records_per_1k_words": 3.37,
+      "meetings_without_records": [],
+      "revisions": 18,
+      "cross_meeting_revisions": 17,
+      "commitments_with_revisions": 15,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 25,
+        "intention": 27,
+        "conditional_promise": 1,
+        "firm_commitment": 34
+      },
+      "status": {
+        "proposed": 25,
+        "active": 21,
+        "revised": 18,
+        "completed": 22,
+        "cancelled": 1,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 14,
+        "unknown": 26,
+        "team": 24,
+        "ami_role": 23
+      },
+      "uncertainty_true": 7,
+      "deadline_set": 9,
+      "condition_set": 3,
+      "evidence_spans_per_record": 1.79
+    },
+    "TEST total": {
+      "files": 9,
+      "meetings": 15,
+      "words": 47003,
+      "records": 137,
+      "commitments": 93,
+      "records_per_1k_words": 2.91,
+      "meetings_without_records": [],
+      "revisions": 44,
+      "cross_meeting_revisions": 31,
+      "commitments_with_revisions": 32,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 29,
+        "intention": 34,
+        "conditional_promise": 7,
+        "firm_commitment": 67
+      },
+      "status": {
+        "proposed": 17,
+        "active": 36,
+        "revised": 44,
+        "completed": 39,
+        "cancelled": 1,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 29,
+        "unknown": 11,
+        "ami_role": 64,
+        "team": 33
+      },
+      "uncertainty_true": 9,
+      "deadline_set": 33,
+      "condition_set": 9,
+      "evidence_spans_per_record": 2.38
+    },
+    "All MeetingBank": {
+      "files": 12,
+      "meetings": 12,
+      "words": 21108,
+      "records": 66,
+      "commitments": 61,
+      "records_per_1k_words": 3.13,
+      "meetings_without_records": [],
+      "revisions": 5,
+      "cross_meeting_revisions": 0,
+      "commitments_with_revisions": 3,
+      "longest_chain": 3,
+      "force": {
+        "suggestion": 39,
+        "intention": 7,
+        "conditional_promise": 3,
+        "firm_commitment": 17
+      },
+      "status": {
+        "proposed": 32,
+        "active": 24,
+        "revised": 5,
+        "completed": 5,
+        "cancelled": 0,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 32,
+        "unknown": 34
+      },
+      "uncertainty_true": 15,
+      "deadline_set": 16,
+      "condition_set": 5,
+      "evidence_spans_per_record": 1.38
+    },
+    "All AMI": {
+      "files": 3,
+      "meetings": 12,
+      "words": 51693,
+      "records": 158,
+      "commitments": 101,
+      "records_per_1k_words": 3.06,
+      "meetings_without_records": [],
+      "revisions": 57,
+      "cross_meeting_revisions": 48,
+      "commitments_with_revisions": 44,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 15,
+        "intention": 54,
+        "conditional_promise": 5,
+        "firm_commitment": 84
+      },
+      "status": {
+        "proposed": 10,
+        "active": 33,
+        "revised": 57,
+        "completed": 56,
+        "cancelled": 2,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "team": 57,
+        "ami_role": 87,
+        "person_or_role": 11,
+        "unknown": 3
+      },
+      "uncertainty_true": 1,
+      "deadline_set": 26,
+      "condition_set": 7,
+      "evidence_spans_per_record": 2.47
+    },
+    "All": {
+      "files": 15,
+      "meetings": 24,
+      "words": 72801,
+      "records": 224,
+      "commitments": 162,
+      "records_per_1k_words": 3.08,
+      "meetings_without_records": [],
+      "revisions": 62,
+      "cross_meeting_revisions": 48,
+      "commitments_with_revisions": 47,
+      "longest_chain": 4,
+      "force": {
+        "suggestion": 54,
+        "intention": 61,
+        "conditional_promise": 8,
+        "firm_commitment": 101
+      },
+      "status": {
+        "proposed": 42,
+        "active": 57,
+        "revised": 62,
+        "completed": 61,
+        "cancelled": 2,
+        "uncertain": 0
+      },
+      "owner_category": {
+        "person_or_role": 43,
+        "unknown": 37,
+        "team": 57,
+        "ami_role": 87
+      },
+      "uncertainty_true": 16,
+      "deadline_set": 42,
+      "condition_set": 12,
+      "evidence_spans_per_record": 2.15
+    }
+  },
+  "per_file": [
+    {
+      "split": "dev",
+      "corpus": "meetingbank",
+      "file": "DenverCityCouncil_06192017_17-0498",
+      "meetings": 1,
+      "words": 2393,
+      "records": 1,
+      "revisions": 0
+    },
+    {
+      "split": "dev",
+      "corpus": "meetingbank",
+      "file": "DenverCityCouncil_07082019_19-0296",
+      "meetings": 1,
+      "words": 290,
+      "records": 1,
+      "revisions": 0
+    },
+    {
+      "split": "dev",
+      "corpus": "meetingbank",
+      "file": "DenverCityCouncil_11302015_15-0868",
+      "meetings": 1,
+      "words": 957,
+      "records": 6,
+      "revisions": 0
+    },
+    {
+      "split": "dev",
+      "corpus": "meetingbank",
+      "file": "KingCountyCC_07012019_2019-0245",
+      "meetings": 1,
+      "words": 5260,
+      "records": 20,
+      "revisions": 0
+    },
+    {
+      "split": "dev",
+      "corpus": "meetingbank",
+      "file": "LongBeachCC_05172022_22-0515",
+      "meetings": 1,
+      "words": 2508,
+      "records": 10,
+      "revisions": 0
+    },
+    {
+      "split": "dev",
+      "corpus": "ami",
+      "file": "ES2010",
+      "meetings": 4,
+      "words": 14390,
+      "records": 49,
+      "revisions": 18
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "AlamedaCC_07072015_2015-1793",
+      "meetings": 1,
+      "words": 1428,
+      "records": 6,
+      "revisions": 2
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "AlamedaCC_12032019_2019-7447",
+      "meetings": 1,
+      "words": 1093,
+      "records": 4,
+      "revisions": 2
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "AlamedaCC_12202016_2016-3633",
+      "meetings": 1,
+      "words": 1159,
+      "records": 5,
+      "revisions": 0
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "DenverCityCouncil_03292022_22-0278",
+      "meetings": 1,
+      "words": 1127,
+      "records": 5,
+      "revisions": 0
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "DenverCityCouncil_04062020_20-0262",
+      "meetings": 1,
+      "words": 1020,
+      "records": 1,
+      "revisions": 0
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "KingCountyCC_07202022_2022-0197",
+      "meetings": 1,
+      "words": 2557,
+      "records": 5,
+      "revisions": 1
+    },
+    {
+      "split": "test",
+      "corpus": "meetingbank",
+      "file": "SeattleCityCouncil_09242018_Res 31841",
+      "meetings": 1,
+      "words": 1316,
+      "records": 2,
+      "revisions": 0
+    },
+    {
+      "split": "test",
+      "corpus": "ami",
+      "file": "ES2006",
+      "meetings": 4,
+      "words": 21337,
+      "records": 68,
+      "revisions": 24
+    },
+    {
+      "split": "test",
+      "corpus": "ami",
+      "file": "ES2007",
+      "meetings": 4,
+      "words": 15966,
+      "records": 41,
+      "revisions": 15
+    }
+  ],
+  "first_pass_vs_gold": {
+    "meetingbank": {
+      "gold": 66,
+      "in_both": 14,
+      "in_neither": 0,
+      "A": {
+        "records": 59,
+        "matched": 58,
+        "force_same": 0.966,
+        "status_same": 1.0,
+        "owner_same": 0.948,
+        "f1_vs_gold": 0.928
+      },
+      "B": {
+        "records": 23,
+        "matched": 22,
+        "force_same": 0.818,
+        "status_same": 0.864,
+        "owner_same": 0.5,
+        "f1_vs_gold": 0.494
+      }
+    },
+    "ami": {
+      "gold": 158,
+      "in_both": 90,
+      "in_neither": 4,
+      "A": {
+        "records": 171,
+        "matched": 144,
+        "force_same": 0.924,
+        "status_same": 0.847,
+        "owner_same": 0.958,
+        "f1_vs_gold": 0.875
+      },
+      "B": {
+        "records": 118,
+        "matched": 100,
+        "force_same": 0.91,
+        "status_same": 0.97,
+        "owner_same": 0.88,
+        "f1_vs_gold": 0.725
+      }
+    },
+    "overall": {
+      "gold": 224,
+      "in_both": 104,
+      "in_neither": 4,
+      "A": {
+        "records": 230,
+        "matched": 202,
+        "force_same": 0.936,
+        "status_same": 0.891,
+        "owner_same": 0.955,
+        "f1_vs_gold": 0.89
+      },
+      "B": {
+        "records": 141,
+        "matched": 122,
+        "force_same": 0.893,
+        "status_same": 0.951,
+        "owner_same": 0.811,
+        "f1_vs_gold": 0.668
+      }
+    }
+  }
+}
