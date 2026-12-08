@@ -5,7 +5,7 @@
 src/           pipeline code (load, prompt, model, parse, match, match2, metrics, run, score,
                tracker)
                plus gold tools (agreement, validate_gold, build_gold) and experiments
-               (calibrate_match2, model_selection, compare_runs, freeze)
+               (calibrate_match2, model_selection, compare_runs, freeze, test_analysis)
 data/
   meetingbank/ transcripts.json (pipeline), transcripts_txt/ (annotators), legacy_plain.json
   ami/         same layout plus raw/ QMSum files and series.json

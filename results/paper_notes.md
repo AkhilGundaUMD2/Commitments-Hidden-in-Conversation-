@@ -106,6 +106,33 @@ are in the sections below.
     - A run that fails for an API or network reason is re-run and the failure reported; a
       completed run is never replaced.
 
+**After TEST: secondary analyses** (Dec 8; `python -m src.test_analysis` →
+`results/test/analysis.md`; offline, no run or score changed, every result reported whichever
+way it came out)
+
+20. **We computed everything the midterm report promised beyond record F1:** all field
+    accuracies and κ, the force confusion matrix (RQ1), evidence P/R/F1 (RQ2), completion and
+    revisions by kind of change (RQ3), and DEV vs. TEST for every metric (RQ4). Why: the midterm
+    committed to these, and graders check the final report against it. They are secondary: the
+    primary claims stay those of #19. Cancellation (RQ3) can't be measured: TEST has one
+    cancelled record.
+21. **Evidence P/R/F1 is computed on `match2` pairs only.** `match` pairs records partly by
+    evidence overlap, so evidence F1 on its pairs would be inflated. Quotes are mapped to the
+    transcript sentences they cover (a sentence counts if the aligned quote covers at least a
+    third of the shorter of the two); all 137 TEST gold records map to at least one sentence.
+    Not meaningful for summarize-then-extract, which quotes its summaries.
+22. **The midterm's hypothesis (i) is tested as a secondary analysis, on like-for-like
+    records.** The midterm planned paired tests for owner, condition, timing, revision and
+    completion accuracy. A system's field accuracy is normally measured on its own matched
+    pairs, which differ between systems, so the tests compare **only the gold records both
+    systems matched**. Links are tested under both matchers. Same decision rule as #19. This
+    supersedes the "links described only" line in #19: the midterm had planned a test, so we
+    ran it, and report it as secondary.
+23. **Robustness checks added after TEST**, and labeled as such: every comparison re-run with
+    both thresholds at 0.5 and 0.7 (frozen: 0.6), and a 95% CI on each system's own F1 (runs
+    pooled). Uncertainty accuracy is reported but flagged as unreliable, since the annotators'
+    own κ on it was ≈ 0.
+
 ## Data and gold
 
 - **24 meetings, 224 gold records.** `DenverCityCouncil_06152020_20-0488` was labeled by both
@@ -285,8 +312,8 @@ decision log #19: claim a difference only if the 95% CI excludes 0 under both ma
   status accuracy 0.82 vs. 0.71 (force equal, 0.73).
 - **Revision links are hard for every system:** link F1 0.30 / 0.27 / 0.06, cross-meeting link
   recall 0.37 / 0.32 / 0.04 (direct / tracker / summarize), far below DEV (direct 0.60,
-  tracker 0.53). Described only (decision log #19). The tracker, built to follow commitments
-  over time, does not link revisions better than reading the whole series at once.
+  tracker 0.53). The tracker, built to follow commitments over time, does not link revisions
+  better than reading the whole series at once (secondary test below: no difference).
 - **Summarize-then-extract is far behind even under `match2`** (0.347): the summaries drop
   commitments (`match2` recall 0.30). Its status accuracy is 0.43.
 - **DEV → TEST (`match` F1):** direct 0.687 → 0.585, tracker 0.670 → 0.634, summarize 0.351 →
@@ -305,6 +332,48 @@ decision log #19: claim a difference only if the 95% CI excludes 0 under both ma
   validation layer guarantees properties more than it catches errors.
 - **Cost and time per run:** direct $0.045, ~8 min; summarize $0.039, ~7 min; tracker $0.096,
   ~18 min. TEST total $0.540 (9 runs).
+
+### TEST secondary analyses → `results/test/analysis.md` (decision log #20–#23)
+
+- **Each system's F1, 95% CI (runs pooled):** direct 0.586 [0.534, 0.634] / `match2` 0.534
+  [0.466, 0.589]; tracker 0.634 [0.569, 0.686] / 0.553 [0.451, 0.619]; summarize 0.261
+  [0.181, 0.343] / 0.348 [0.277, 0.415].
+- **Midterm hypothesis (i) is not supported.** It said the tracker would beat both baselines
+  on F1 and on owner, condition, timing, revision and completion accuracy. On the gold records
+  both systems matched:
+  - tracker vs. direct: **direct is better on named-owner accuracy** (0.80 vs. 0.65; −0.154
+    [−0.300, −0.034] / −0.152 [−0.309, −0.018]); no difference on condition, deadline
+    (direct ahead under `match` only, −0.125 [−0.224, −0.034]), completion, or link F1
+    (−0.030 [−0.126, +0.063]).
+  - tracker vs. summarize-then-extract: no difference on any field (few shared records, e.g.
+    6 for completion). Link F1 0.27 vs. 0.06: the CI excludes 0 under `match` (+0.207 [+0.087,
+    +0.266]) but just not under `match2` (+0.126 [−0.002, +0.211]), so by the rule no claim.
+- **Force (RQ1):** the main confusion is intention ↔ firm commitment. Direct labels 24 of 58
+  gold intentions firm, and 21 of 129 firm commitments intentions (tracker: 16 of 66, 28 of
+  153). Conditional promises are rare (7 gold) and mostly missed (recall 0.31–0.60). κ force
+  vs. gold 0.53–0.57 for direct and tracker (annotators with each other: 0.70).
+- **Completion (RQ3):** of the 39 completed gold records, direct and the tracker find ~60%
+  and give the right status to ~75% of those, so ~45% end to end; summarize-then-extract 4%.
+  Cancellation can't be measured (1 record).
+- **Revisions by kind of change (RQ3), described only (small counts):** completion links (23)
+  found by direct 52% of the time vs. tracker 38%. Deadline changes (14): the link is found
+  ~30% of the time, but the new deadline is right only 5%. Reassignments: 2 links, too few.
+  Force changes (11): tracker 24%, direct 3%. No clear tracker advantage on any kind of change
+  except force changes (deadline changes: 33% vs. 29%, within noise for 14 links).
+- **Evidence (RQ2), on `match2` pairs:** direct and tracker cite at least one of the gold's
+  sentences in ~80% of matched pairs; evidence P 0.63 / 0.60, R 0.39 / 0.40, F1 0.48 / 0.48.
+  Recall is lower than precision: systems quote fewer sentences than the annotators do.
+  Together with the unsupported rate (direct 0.04, tracker 0.00), the answer to RQ2 is that
+  the quotes are real and mostly point at the right place, but are incomplete.
+- **Field accuracies (`match` pairs, mean of runs), direct / tracker / summarize:** force 0.73
+  / 0.73 / 0.64, status 0.82 / 0.71 / 0.43, named owner 0.80 / 0.66 / 0.72, action 0.54 / 0.59
+  / 0.36, object 0.66 / 0.63 / 0.72, deadline 0.74 / 0.68 / 0.56, condition 0.96 / 0.93 /
+  0.90. Action is the weakest field everywhere (wording differs from the gold).
+- **Threshold sensitivity:** the three verdicts are the same at 0.5, 0.6 and 0.7. F1 levels
+  move a lot (direct `match` F1 0.661 / 0.586 / 0.510), the conclusions don't.
+- **DEV → TEST (RQ4), largest drops:** link F1 (direct −0.30, tracker −0.26), force accuracy
+  (−0.17 to −0.22), MeetingBank owner accuracy (−0.21 to −0.38), and direct's recall (−0.16;
+  the tracker's only −0.05).
 
 ## Network and cost bookkeeping
 

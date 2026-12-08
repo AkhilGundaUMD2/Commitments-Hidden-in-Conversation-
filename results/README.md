@@ -89,6 +89,13 @@ bootstrap over meetings under both matchers). The analysis plan and decision rul
 before TEST (`paper_notes.md`, decision log #19); the results and verdicts are summarized in
 `paper_notes.md`. TEST is not re-run.
 
+`analysis.md` / `analysis.json` (`python -m src.test_analysis`, offline): the secondary analyses
+the midterm promised plus robustness checks: each system's F1 with a CI, every field accuracy
+and κ, the force confusion matrix, completion, revisions by kind of change, evidence P/R/F1,
+the midterm's hypothesis-(i) tests on like-for-like records, threshold sensitivity, and DEV vs.
+TEST for every metric. Every run is re-scored in memory and reproduces its `metrics.json`; at
+the frozen thresholds the comparisons equal `systems.md` exactly.
+
 ## `freeze/`
 
 `freeze.json` (machine-readable) and `freeze.md`: model and its settings, each system's prompt
