@@ -137,8 +137,8 @@ def main():
           "## Caveats", "",
           "- The reference is itself automatic. Pairs that score 0.6-0.7 under the evidence matcher "
           "are sometimes two different commitments (see `results/agreement/report.md`).",
-          "- The setting is checked again on system output during DEV tuning (H5: yes/no on "
-          "borderline match2 pairs)."]
+          "- The setting was not re-checked by people on system output (decided Dec 8): it was frozen "
+          "before TEST as set here, and the paper reports both matchers."]
     (out / "report.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"best: owner_weight {best['owner_weight']}, threshold {best['threshold']}, "
           f"pair F1 {best['all_pair_f1']} (P {best['all_pair_precision']}, R {best['all_pair_recall']})")

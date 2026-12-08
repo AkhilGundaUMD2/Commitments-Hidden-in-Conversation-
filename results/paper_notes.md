@@ -4,6 +4,76 @@ A running list of what the paper must say, with where the numbers and evidence l
 hand as the work happens; newest decisions are dated. ★ = ask the annotators to confirm or
 elaborate before it goes in the paper.
 
+## Decision log (for the discussion and limitations sections)
+
+Every choice that shaped the results: what we did, why, and what it costs. Details and numbers
+are in the sections below.
+
+**Data and gold**
+1. **No calibration round before annotation;** the rules were settled during adjudication
+   instead. *Cost:* the first-pass agreement (record F1 0.574) was measured with the draft guide,
+   before the rules were final; say so when reporting it.
+2. **The midterm gold counts as annotator A's first pass** for those meetings; B labeled them
+   blind. Keeps the earlier work and still gives two independent passes. The midterm gold is
+   kept unchanged as `gold_midterm.json`, so midterm runs stay reproducible.
+3. **Denver 06152020 dropped from the gold** (Dec 8): it was never adjudicated. It stays in the
+   agreement numbers, since both annotators labeled it. *Cost:* 24 gold meetings, not 25.
+4. ★ **Owner of "we should..." (Dec 8):** `unknown` in MeetingBank, `Team` in AMI. In a council,
+   "we" can mean the council, the city, staff or the public; in AMI it is always the project
+   team. The gold already followed this, so nothing was re-annotated; it is now written in
+   `data/gold/README.md` (rule 3) and in the final prompt.
+5. **Synthetic revision set dropped** (Dec 8). AMI gives 62 real gold revisions, 48 across
+   meetings, which answers the "no revisions in the data" feedback with real data. *Cost:* no
+   controlled set where the revision types are known by construction.
+
+**Evaluation**
+
+6. **A document is one MeetingBank meeting or a whole AMI series** (4 meetings), because 48 of
+   the 62 gold revisions cross meetings. Scoring is still per meeting.
+7. **Evidence counts as supported anywhere in the document** (found during DEV): AMI records
+   quote several meetings (a task set in meeting a, reported done in meeting c).
+8. **Two matchers, both reported.** `match2` (owner + action + object, no evidence) answers the
+   professor's point that evidence matching is unfair to summarize-then-extract, which quotes
+   its summaries. It was calibrated on the annotators' first passes only, before any system
+   output existed.
+9. **No human check of the matchers on system output** (Dec 8; the planned "H5" was dropped).
+   Both matchers are automatic and imperfect. A human check would only matter if it led us to
+   change a threshold, and changing one after seeing system output would be tuning on the
+   output. Instead, the settings come from the human calibration, were frozen before TEST, and
+   the conclusions are checked under both matchers (on DEV they rank the systems the same way).
+   *Limitation:* we don't measure how often either matcher agrees with people on system output.
+   (A blind y/n worksheet of 119 borderline DEV pairs was built and is in commit `d1ffa2d`.)
+10. **Every setting is run 3 times;** report the mean and range, and a paired bootstrap that
+    pools the runs per meeting. gpt-6-luna takes no temperature, and identical runs differ by
+    ±0.03–0.07 F1, so single-run differences of a few points are noise.
+
+**Model and prompts**
+
+11. **gpt-6-luna, reasoning effort high, for all three systems** (Dec 8). It had the best DEV F1
+    in a one-run comparison of six models (0.762), at 1/7 the cost of the runner-up (terra,
+    0.741). The top four overlap within noise. One model for all systems means differences come
+    from the system design. *Caveat:* the prompt was developed with the luna models.
+12. **Final prompt `direct_v7` instead of `direct_v5`** (Dec 8): the prompt should state the
+    team's labeling convention (#4). MeetingBank owner accuracy 0.26 → 0.83. *Cost:* `match` F1
+    −0.045 (p = 0.03); no difference under `match2`.
+13. **`direct_v6` rejected:** rewording the two `Team` lines lost AMI team plans, so v7 adds one
+    bullet and leaves the AMI text alone. Small wording changes move results; worth a sentence.
+14. **Tracker: `tracker_v4`, 1000-word windows + 200 words of context** (Dec 8). Each of the 4
+    prompt versions fixed one error pattern seen on DEV. On ES2010 (with `tracker_v3`),
+    1000-word windows were both better than 400 (F1 0.62 vs. 0.60) and cheaper.
+15. **Summarize-then-extract got no system-specific tuning** (summary prompt `summary_v1`
+    unchanged; extraction uses the direct prompt), while direct went through 5 prompt versions
+    and the tracker 4 plus the window size. *Caveat:* part of its gap may be tuning effort.
+
+**TEST protocol**
+
+16. **Freeze before TEST** (Dec 8, `results/freeze/`): model, prompt fingerprints, tracker
+    windows, scoring thresholds, gold hash. Every TEST run is checked against it. After the
+    freeze nothing changes: a TEST result that looks wrong is reported, not re-run, and a bug
+    fixed after the freeze is reported as a fix.
+17. **TEST: 3 runs of each system** (Dec 8, ~$0.50): mean and range, paired bootstrap over the
+    15 TEST meetings, both matchers.
+
 ## Data and gold
 
 - **24 meetings, 224 gold records.** `DenverCityCouncil_06152020_20-0488` was labeled by both
@@ -21,8 +91,8 @@ elaborate before it goes in the paper.
 - ★ **MeetingBank owner convention** (decided Dec 8): in MeetingBank, "we should..." or "we need
   to..." with no named doer gets owner `unknown`, because "we" can mean the council, the city,
   staff or the public. In AMI "we" is always the project team, so it stays `Team`. The gold
-  already followed this (0 `Team` owners in DEV MeetingBank gold, 26 `unknown`); the written rule
-  in `data/gold/README.md` (rule 3) is to get a sub-bullet saying so (a human edit).
+  already followed this (0 `Team` owners in DEV MeetingBank gold, 26 `unknown`); a sub-bullet
+  under rule 3 in `data/gold/README.md` now says so (a human edit).
 
 ## Evaluation
 
@@ -39,8 +109,10 @@ elaborate before it goes in the paper.
   `match` understates it; `match2` is the fair matcher for that system.
 - **CIs:** bootstrap over meetings (1000 resamples, seed 0). Planned for TEST: paired bootstrap
   over meetings (10,000 resamples) on system differences.
-- **H5 (pending):** a human says yes/no, blind, on 119 borderline `match2` pairs from the final
-  DEV runs of all three systems → `results/h5/` (worksheet, then `python -m src.h5 score`).
+- **Matchers were frozen before TEST** as calibrated (`results/freeze/freeze.md`); no human
+  check on system output (decision log #9). Robustness argument for the paper: the system
+  ranking is the same under both matchers (DEV: direct ≈ tracker ≫ summarize under `match` and
+  `match2`; check again on TEST).
 
 ## Prompt development (DEV only)
 

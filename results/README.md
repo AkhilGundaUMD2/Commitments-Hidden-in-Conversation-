@@ -5,7 +5,9 @@ it can be regenerated; the only hand-written files are `paper_notes.md` and the 
 files. Raw system outputs stay in `runs/`.
 
 **Start with `paper_notes.md`:** a running list of what the paper must say, with pointers to
-the numbers below. ★ marks items to confirm with the annotators.
+the numbers below, and a **decision log** (every design and protocol choice, why it was made,
+and what it costs) for the discussion and limitations sections. ★ marks items to confirm with
+the annotators.
 
 | Folder | What | Made by | Status |
 |---|---|---|---|
@@ -14,7 +16,7 @@ the numbers below. ★ marks items to confirm with the annotators.
 | `match2_calibration/` | How `match2` (owner + action + object, no evidence) was set, on human data only; inter-annotator F1 under both matchers | `python -m src.calibrate_match2` | done |
 | `model_selection/` | Model choice and midterm-vs-final prompt ablation (C1), baseline on DEV, with measured cost | `python -m src.model_selection` | done |
 | `dev_final/` | After the model choice: final prompt (v5 vs. v6 vs. v7), tracker development, and the three final systems on DEV (3 runs each, paired bootstrap) | `python -m src.compare_runs results/dev_final/<spec>.json` | done |
-| `h5/` | Human check of `match2` on borderline pairs from the final DEV runs (worksheet to fill in) | `python -m src.h5 build` / `score` | waiting for answers |
+| `freeze/` | Every setting and prompt fingerprint the TEST runs must use (frozen Dec 8) | `python -m src.freeze write` / `check` | frozen |
 
 ## `agreement/`
 
@@ -78,7 +80,9 @@ Each table has a spec (`<name>.json`: the run folders, grouped, plus notes) and 
 | `tracker_choice` | Tracker prompt `v1`-`v4` and window size (400 vs. 1000 words), and the decision (`v4`, 1000) |
 | `systems` | **The three final systems on DEV**, 3 runs each, with paired bootstrap over meetings |
 
-## `h5/`
+## `freeze/`
 
-See `h5/README.md`: how to fill in `worksheet.csv` (y/n per pair, blind), then
-`python -m src.h5 score` writes `report.md`.
+`freeze.json` (machine-readable) and `freeze.md`: model and its settings, each system's prompt
+and prompt fingerprint (sha256 of the exact prompt text), tracker window settings, scoring
+thresholds, the gold file's sha256, and the TEST meetings. The frozen code is the commit that
+adds these files. `python -m src.freeze check runs/<run>` fails if a run differs in any of them.

@@ -8,7 +8,7 @@ Outputs in the run folder:
     metrics.json            all metrics below, for both matchers, overall and per corpus
     per_doc.json            counts per document (MeetingBank meeting / AMI series) and meeting
     details.json            every prediction with its grounding score, pairs and field results
-    borderline_match2.csv   match2 pairs near the threshold, for the human check (H5)
+    borderline_match2.csv   match2 pairs near the threshold (error analysis)
 
 Unit: a document is one MeetingBank meeting or one AMI series. Records are paired within the
 same meeting, with each matcher:

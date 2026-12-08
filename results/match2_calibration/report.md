@@ -31,4 +31,4 @@ Precision and recall per setting and per corpus are in `grid.csv`.
 ## Caveats
 
 - The reference is itself automatic. Pairs that score 0.6-0.7 under the evidence matcher are sometimes two different commitments (see `results/agreement/report.md`).
-- The setting is checked again on system output during DEV tuning (H5: yes/no on borderline match2 pairs).
+- The setting was not re-checked by people on system output (decided Dec 8): it was frozen before TEST as set here, and the paper reports both matchers.
