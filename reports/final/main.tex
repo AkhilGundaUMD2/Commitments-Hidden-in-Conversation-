@@ -74,7 +74,7 @@ extra predictions are near misses or duplicates rather than invented commitments
 \section{Introduction}
 %======================================================================
 
-``I'll send the minutes after the meeting.'' Commitments like this one are what meetings
+``I'll send the minutes [the meeting notes] after the meeting.'' Commitments like this one are what meetings
 produce, and they are easy to lose: they are spread over turns, stated with different strength
 (a suggestion is not a promise), and they change. Deadlines move, owners change, and a task set
 in one meeting is reported done in the next, often without anyone saying ``done''. A useful
@@ -528,18 +528,27 @@ hint, not a test.
 TEST is small: 15 meetings, two AMI series hold 80\% of its records, and meetings of one series
 are not independent, so the intervals are somewhat too narrow. We used one proprietary model
 through an API, which may change or be retired; its runs are not exactly repeatable, and three
-runs per system show the spread. The prompts were developed with this model family. The
-prompts include the labeling rules the annotators wrote during adjudication, which covered all
-meetings, TEST included; no system output on TEST was seen before the freeze, but the
-guideline the prompts encode was finalized with TEST meetings in view. First-pass agreement was
+runs per system show the spread. The prompts, developed with this model family, include the
+labeling rules the annotators wrote during adjudication, which covered all meetings, TEST
+included; no system output on TEST was seen before the freeze, but these rules were finalized
+with TEST meetings in view. First-pass agreement was
 measured under the draft guide. The matchers are fuzzy and were not checked by people on system
 output (\cref{fig:example} shows a loose pairing); reporting both, and checking other
-thresholds, limits but does not remove this. The uncertainty labels were not reliable enough to
-use. Two extensions planned at the midterm were dropped: a synthetic set of revisions, because
+thresholds, limits but does not remove this. Two extensions planned at the midterm were dropped: a synthetic set of revisions, because
 the AMI series gave enough real ones, and an ablation of the tracker's components, which was cut
 for time before TEST; the window-size comparison on DEV is the only component comparison
 (\cref{app:decisions}). MeetingBank's official pages state different licenses; our use fits the
 most restrictive of them (\cref{app:licenses}).
+
+\textbf{What might make the tracker better than direct.} The tracker sees each current record
+as one line without its evidence quotes, so it must recognize a later version from a short label
+written meetings earlier; showing it the quotes, or a whole meeting at a time, would test whether
+this is why it ties direct. A pass at the end of each meeting could merge duplicate records
+(about a third of the extra predictions) and link versions found but not linked (19\% of gold
+links for the tracker), and writing owners as the roles the gold uses rather than participants'
+names would close most of the tracker's lower named-owner accuracy (0.66 vs.\ 0.80;
+\cref{sec:results}). Its design should matter most when a series no longer fits in one prompt,
+which none of ours do; we have not tested any of these changes.
 
 %======================================================================
 \section{Conclusion}

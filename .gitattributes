@@ -1,0 +1,3 @@
+# The TEST freeze (results/freeze/freeze.json) records the sha256 of the gold file as checked
+# out on Windows, with CRLF line endings. Check it out with CRLF on every OS so the hash matches.
+data/gold/gold.json text eol=crlf

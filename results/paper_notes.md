@@ -188,7 +188,7 @@ way it came out)
     that system's (real) completion of the commitment with another gold record, so its predicted
     link is not credited. PaperBanana (an image model) was tried for Figs. 1–2 for a side-by-side
     comparison with TikZ: $1.97 of OpenRouter credit (key usage 2.404 → 4.379; about $0.62
-    left), 15 candidates, best two kept locally in the git-ignored `planning/paperbanana_candidates/` (not in the repo). Its
+    left), 15 candidates, best two kept locally until TikZ was chosen, then deleted (Dec 10; never in the repo). Its
     Fig. 1 shows a quote that is not in the transcript ("the Project Manager assigns roles") and
     a simplified summarize-then-extract row; its Fig. 2 looks better than the TikZ one but writes
     "Meeting a, b, c, etc." (a document is one council meeting or a 4-meeting series),
