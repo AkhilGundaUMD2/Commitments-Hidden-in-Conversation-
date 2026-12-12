@@ -22,7 +22,7 @@ config.yaml    model, data and threshold settings
 
 ## Setup
 ```
-py -3.11 -m venv .venv
+py -3.11 -m venv .venv          # macOS/Linux: python3.11 -m venv .venv 
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
